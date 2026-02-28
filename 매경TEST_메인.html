@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5; color: #1a1a1a; line-height: 1.6; min-height: 100vh;
+  }
+  .hero {
+    background: linear-gradient(135deg, #1a73e8 0%, #4a9af5 100%);
+    padding: 48px 20px 40px; text-align: center; color: #fff;
+  }
+  .hero h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+  .hero .subtitle { font-size: 15px; opacity: 0.85; margin-top: 8px; }
+  .hero .total-badge {
+    display: inline-block; background: rgba(255,255,255,0.2);
+    padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-top: 16px;
+  }
+  .container { max-width: 640px; margin: 0 auto; padding: 24px 16px 40px; }
+  .section-title { font-size: 16px; font-weight: 700; color: #555; margin-bottom: 14px; padding-left: 4px; }
+  .card-grid { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+  .subject-card {
+    display: flex; align-items: center; background: #fff; border-radius: 16px;
+    padding: 18px 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    cursor: pointer; transition: all 0.2s ease; text-decoration: none; color: inherit;
+  }
+  .subject-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+  .subject-card:active { transform: translateY(0); }
+  .card-icon {
+    width: 48px; height: 48px; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0; margin-right: 16px;
+  }
+  .card-info { flex: 1; }
+  .card-info .name { font-size: 16px; font-weight: 700; color: #222; margin-bottom: 2px; }
+  .card-info .count { font-size: 13px; color: #888; }
+  .card-arrow { font-size: 18px; color: #ccc; margin-left: 8px; }
+  .cat-biz { background: #e8f4fd; }
+  .cat-econ { background: #e8fde8; }
+  .cat-fin { background: #fdf3e8; }
+  .footer { text-align: center; padding: 20px; font-size: 12px; color: #bbb; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">마추다 기출문제 모음</div>
+  <div class="total-badge">총 1,229문항 · 9개 테마</div>
+</div>
+<div class="container">
+  <div class="section-title">경영</div>
+  <div class="card-grid">
+    <a class="subject-card" href="1_경영일반.html"><div class="card-icon cat-biz">📋</div><div class="card-info"><div class="name">경영 일반</div><div class="count">45문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="2_경영전략.html"><div class="card-icon cat-biz">🎯</div><div class="card-info"><div class="name">경영 전략</div><div class="count">79문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="3_마케팅.html"><div class="card-icon cat-biz">📣</div><div class="card-info"><div class="name">마케팅</div><div class="count">63문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="4_인사조직.html"><div class="card-icon cat-biz">👥</div><div class="card-info"><div class="name">인사조직</div><div class="count">63문항</div></div><div class="card-arrow">›</div></a>
+  </div>
+  <div class="section-title">재무·회계</div>
+  <div class="card-grid">
+    <a class="subject-card" href="5_재무.html"><div class="card-icon cat-fin">💰</div><div class="card-info"><div class="name">재무</div><div class="count">107문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="6_회계.html"><div class="card-icon cat-fin">📊</div><div class="card-info"><div class="name">회계</div><div class="count">51문항</div></div><div class="card-arrow">›</div></a>
+  </div>
+  <div class="section-title">경제</div>
+  <div class="card-grid">
+    <a class="subject-card" href="7_경제_거시경제.html"><div class="card-icon cat-econ">🌐</div><div class="card-info"><div class="name">거시경제</div><div class="count">323문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="8_경제_미시경제.html"><div class="card-icon cat-econ">🔬</div><div class="card-info"><div class="name">미시경제</div><div class="count">410문항</div></div><div class="card-arrow">›</div></a>
+    <a class="subject-card" href="9_경제_국제경제.html"><div class="card-icon cat-econ">🌍</div><div class="card-info"><div class="name">국제경제</div><div class="count">88문항</div></div><div class="card-arrow">›</div></a>
+  </div>
+</div>
+<div class="footer">매경TEST 테마별 풀이 · machuda.kr 기출</div>
+</body>
+</html>

@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 마케팅(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">마케팅(마추다) · 총 63문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 33번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">소비자의 구매의사 결정단계는 &#39;문제의 인식 → 정보탐색 → 대안의 평가 → 구매 → 구매 후 행동&#39;으로 이루어져 있다. 이 중 구매 단계에서 가장 큰 영향을 미치는 촉진(promotion) 수단은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 5)" data-num="1">① 광고, PR</li>
+    <li onclick="checkAnswer('card0', 2, 5)" data-num="2">② 광고, 인적 판매</li>
+    <li onclick="checkAnswer('card0', 3, 5)" data-num="3">③ PR, 판매촉진</li>
+    <li onclick="checkAnswer('card0', 4, 5)" data-num="4">④ PR, 인적 판매</li>
+    <li onclick="checkAnswer('card0', 5, 5)" data-num="5">⑤ 인적 판매, 판매촉진</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">광고와 PR은 인지도와 선호도 제고에 유리하고, 판매촉진과 인적 판매는 직접 구매에 유리한 촉진 방법이다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 63</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 34번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">다음 중 시장세분화에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 2)" data-num="1">① 접근 가능성이 좋아야 한다.</li>
+    <li onclick="checkAnswer('card1', 2, 2)" data-num="2">② 세분화된 시장은 작을수록 좋다.</li>
+    <li onclick="checkAnswer('card1', 3, 2)" data-num="3">③ 세분시장 내에서는 동질성이 극대화돼야 한다.</li>
+    <li onclick="checkAnswer('card1', 4, 2)" data-num="4">④ 소비자를 나누는 절대적 기준과 방법이 존재하지 않는다.</li>
+    <li onclick="checkAnswer('card1', 5, 2)" data-num="5">⑤ 시장이 이질적인 경우 시장세분화는 마케팅 비용의 효율성을 높여준다.</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">세분화된 시장을 결정할 때에는 시장 자체에 충분한 규모의 시장이 있어야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 63</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 54번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">아래와 같은 제품수명주기상 B구간에 있는 산업에서의 상황에 대한 설명으로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:12.347334100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 2)" data-num="1">① 투자를 중단하고 비용은 최소화하여 현금유입을 극대화하는 수확전략을 추구하는 기업들이 늘어난다.</li>
+    <li onclick="checkAnswer('card2', 2, 2)" data-num="2">② 산업 전체의 매출액이 지속적으로 늘기 때문에 신규 진입자가 생겨도 기업간 경쟁이 극도로 치열해지지는 않는다.</li>
+    <li onclick="checkAnswer('card2', 3, 2)" data-num="3">③ 글로벌 관점에서 보면, 이 단계에 있는 제품의 생산은 인건비가 싼 후발개도국이 주로 담당한다.</li>
+    <li onclick="checkAnswer('card2', 4, 2)" data-num="4">④ 기업들이 생산설비나 마케팅에 대한 공격적인 투자를 꺼리고 신사업 개발에 적극적으로 나서게 된다.</li>
+    <li onclick="checkAnswer('card2', 5, 2)" data-num="5">⑤ 신제품에 대해 빠르게 반응하는 조기 선택자(early adaptor)들을 중심으로 제한적인 규모로 시장이 형성된다.</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">B구간은 제품수명주기 중 성장기를 말한다. 산업의 성장기에는 지속적으로 커지는 시장 규모에 의해 신규 진입에 따른 압력을 상당 정도 흡수할 수 있어 기업 간 경쟁강도가 아주 높아지지는 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 63</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 89번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">폴로, 월마트, 맥도널드, 스타벅스 등과 같은 세계 유력 브랜드들이 한국에선 힘을 못쓴다. 대신 빈폴, 이마트, 롯데리아, 카페베네 등 토종 브랜드들이 이들 외국 브랜드를 제치고 압도적인 시장점유율을 과시하고 있다. 유통업계에서 한국 고유의 브랜드들이 강한 이유로 가장 적합하지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 3)" data-num="1">① 신속한 의사결정</li>
+    <li onclick="checkAnswer('card3', 2, 3)" data-num="2">② 고객불만 관리 등 감성경영</li>
+    <li onclick="checkAnswer('card3', 3, 3)" data-num="3">③ 글로벌 아웃소싱을 통한 원가절감</li>
+    <li onclick="checkAnswer('card3', 4, 3)" data-num="4">④ 최적의 위치를 선점하는 입지전략</li>
+    <li onclick="checkAnswer('card3', 5, 3)" data-num="5">⑤ 한국 소비자의 기호에 맞는 제품 개발</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">세계 일류브랜드는 글로벌 아웃소싱을 통한 원가절감에서 경쟁우위를 갖는다. 하지만 한국에서는 시장점유율 1위를 차지하기 힘들다. 한국 고유의 브랜드들이 강하기 때문이다. 토종 브랜드가 성공하는 이유로는 사업성이 있다면 매우 공격적인 전략을 구사하는 신속한 의사결정, 고객불만관리 등의 감성경영, 최적의 위치를 선점하는 입지전략, 그리고 한국 고객의 기호에 맞는 제품 개발 등을 꼽을 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 63</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 92번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">최근 기업들은 자사의 브랜드 가치를 높이기 위해 다방면으로 노력을 기울이고 있는데 이처럼 브랜드가 중요시되는 이유로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 4)" data-num="1">① 브랜드 로열티가 기업 이익률 제고의 원천이 되고 있기 때문에</li>
+    <li onclick="checkAnswer('card4', 2, 4)" data-num="2">② 여러 브랜드들이 동일한 장소에서 경쟁하는 경우가 많기 때문에</li>
+    <li onclick="checkAnswer('card4', 3, 4)" data-num="3">③ 소비패턴이 기능성 위주에서 상징성을 중시하는 형태로 변해가고 있기 때문에</li>
+    <li onclick="checkAnswer('card4', 4, 4)" data-num="4">④ 제품을 구매하도록 설득하고 제품의 기능적 정보를 불특정 다수에게 알릴 수 있기 때문에</li>
+    <li onclick="checkAnswer('card4', 5, 4)" data-num="5">⑤ 인터넷 등 정보통신 발달로 구매방식의 주도권이 공급자에서 소비자로 이전되고 있기 때문에</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">제품을 구매하도록 설득하고 제품에 대한 정보를 소비자에게 알리게 하는 것은 촉진수단 중 광고에 대한 설명이다. 강력한 브랜드는 일반적으로 잠재 경쟁자의 시장진입을 억제하고 경쟁우위를 확보하는 데 기여한다. 또 브랜드 확장의 기회와 유통채널에 대한 영향력을 높여준다. 브랜드는 제품에 프리미엄 가격과 높은 마진을 실현할 수 있게 하는 역할을 하기도 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 63</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 93번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">다음 중 제품수명주기에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:18.115629800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 2)" data-num="1">① A 시기에는 초기 고가전략과 침투가격전략 두 종류의 신제품 가격전략이 있다.</li>
+    <li onclick="checkAnswer('card5', 2, 2)" data-num="2">② B 시기 제품은 초기 모형으로 한정되어 있으므로 촉진활동은 소비자에게 신제품을 인지시키는 데 중점을 두어야 한다.</li>
+    <li onclick="checkAnswer('card5', 3, 2)" data-num="3">③ C 시기는 경쟁제품이 출현하여 시장에 정착되는 때이므로 판매성장률의 둔화를 막아야 한다.</li>
+    <li onclick="checkAnswer('card5', 4, 2)" data-num="4">④ 수요가 감소하는 D 시기에는 취약제품을 제품라인에서 제거해야 한다.</li>
+    <li onclick="checkAnswer('card5', 5, 2)" data-num="5">⑤ 제품수명주기의 각 단계에서 마케팅 믹스의 각각에 대한 탄력성에 따라서 마케팅 믹스의 효과도 다르게 나타난다.</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">A 도입기의 가격정책은 신제품의 가격수준에 따라 고소득층을 타깃으로 하는 초기고가(skimming pricing)전략과 침투가격(penetration pricing)전략이 있다. 도입기에는 경쟁자의 수가 적고, 제품도 기본형으로 한정되어 있으므로 촉진활동은 소비자에게 신제품을 인지시키는 데 중점을 두어야 한다. 이를 위해서는 사용 구매를 유도함으로써 신제품을 체험하게 하여 기본적인 수요를 자극하는 방향으로 전개되어야 한다. B 성장기에는 수요 증가에 따른 시장점유의 극대화가 중요하며, 애프터 서비스와 금융, 보장 서비스 등의 보다 포괄적인 제품 개념으로 발전시켜야 한다. 성숙기의 마케팅 전략 중 하나는 자사 상표자의 사용률(usage rates)을 높이는 전략이 필요하다. 쇠퇴기에는 취약 제품을 제거하지 않고 계속 유지할 경우 경영에 부담을 주는 부정적 측면이 크다. 도입기에는 유통의 탄력성은 높고 광고 및 판촉의 탄력성은 별로 높지 않고, 성장기에는 광고의 효과가 크게 나타난다. C 성숙기에는 가격에 민감한 구매자에 대한 경쟁이 심화되고, D 쇠퇴기에는 품질이나 포장과 같은 제품정책의 탄력성도 높아지는 경향이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 63</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 96번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">공연관 관람료를 시간별로 각기 다르게 가격을 설정하는 전략을 가격차별이라고 부른다. 가격차별은 생산자 혹은 판매자가 동일한 재화에 대해 서로 다른 가격을 설정하여 판매하는 것을 의미하는데, 다음 중 가격차별화에 대한 설명으로 가장 거리가 먼 것은? (* 유보가격: 소비자가 제품을 구매하기 위하여 기꺼이 지불하려는 가격으로 주관적 평가액을 의미)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 2)" data-num="1">① 기업은 가격차별화 전략을 시행함으로써 이익을 증대시킬 수 있다.</li>
+    <li onclick="checkAnswer('card6', 2, 2)" data-num="2">② 표적시장 소비자들의 유보가격*이 같을 때, 가격차별화 전략의 효과는 커진다.</li>
+    <li onclick="checkAnswer('card6', 3, 2)" data-num="3">③ 시행할 가격차별화 정책이 법적으로 하자가 없어야 한다.</li>
+    <li onclick="checkAnswer('card6', 4, 2)" data-num="4">④ 가격차별화 전략을 실시하는 데 투입되는 원가는 이로 인하여 얻을 수 있는 수익의 증가를 초과하면 안 된다.</li>
+    <li onclick="checkAnswer('card6', 5, 2)" data-num="5">⑤ 소비자 자신이 가격차별화 정책으로 인하여 더 비싸게 제품을 구매하였다는 사실을 알았을 때 생길 수 있는 악감정이 최소화되어야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 가격차별화 전략을 시행함으로써 이익을 증대시키고자 한다. 그렇게 하기 위해서는 몇 가지 선결조건이 있다. 우선, 표적시장의 소비자들이 서로 다른 유보가격을 갖고 있어야 가격차별화 전략을 사용할 수 있다. 예를 들어 생필품에 비해 사치품에 대한 소비자들의 유보가격은 차이가 많이 나기 때문에 사치품에 대한 가격차별화 전략을 시행할 인센티브가 기업에는 크다고 할 수 있다. 그리고 소비자가 차별화된 가격에 대해 혼란을 느껴서는 안 된다. 예를 들어 영화관은 모든 소비자에게 저렴하게 영화를 볼 수 있는 조조할인의 기회를 주었기 때문에, 소비자는 조조할인이 존재한다는 사실을 알고도 저녁에 영화를 상대적으로 비싼 가격에 관람하기로 선택하였으므로 감정이 상하지는 않을 것이다. 또한 공정거래법에 저촉되는 거래 상대방에 대한 부당한 차별화는 삼가야 한다. 예를 들어 정당한 사유가 없다면, 판매업자가 소매상을 상대로 부당하게 가격을 차별화하여 제품을 팔 수 없다. 그 밖의 가격차별화 정책을 시행함으로써 재정거래(arbitrage transaction)로 이득을 보는 사람 또는 기업이 없도록 하여야 한다. 그래서 지역별 가격차별화를 할 경우, 각 지역의 특성과 시기에 따라서 제품 가격을 다르게 책정하는 경향이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 63</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 125번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">아래 글을 읽고 &#39;소녀시대&#39;에서 유추할 수 있는 브랜드 전략의 특징과 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:23.741246500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 4)" data-num="1">① 신제품이라도 고객들은 브랜드 경험을 통해서 무엇을 제공받는지 이해하기 쉽다.</li>
+    <li onclick="checkAnswer('card7', 2, 4)" data-num="2">② 여러 다양한 사업환경에서 적극적으로 활용되어 소비 창출의 기회를 증대시킨다.</li>
+    <li onclick="checkAnswer('card7', 3, 4)" data-num="3">③ 신뢰를 받은 특정 브랜드는 같은 브랜드의 신제품 판매에도 그 신뢰도를 이어갈 수 있다.</li>
+    <li onclick="checkAnswer('card7', 4, 4)" data-num="4">④ 한 제품이 시장에서 성과를 보이지 못할 경우에도 시장 철수가 쉽고, 타 상품 라인에 미치는 영향이 적다.</li>
+    <li onclick="checkAnswer('card7', 5, 4)" data-num="5">⑤ 다양한 카테고리에서 한 브랜드의 인지도가 증가하면 다른 시장환경 속에 있는 타 상품 라인의 인지도를 증대시킬 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">보기는 ‘소녀시대’의 브랜드에 대한 설명이다. ‘소녀시대’라는 강력한 통합브랜드를 활용하여 각 멤버들은 개별활동을 좀 더 효율적으로 할 수 있다. ④는 개별 브랜드 전략에 대한 설명이다. 통합브랜드 전략의 경우 한 제품의 실패는 다른 제품 라인에 부정적인 영향을 미치고 철수를 어렵게 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 63</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 126번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">다음을 읽고 &#39;잭 트라우트&#39;가 언급한 개념으로 가장 적합한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:23.978675" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 3)" data-num="1">① 혁신(Innovation)</li>
+    <li onclick="checkAnswer('card8', 2, 3)" data-num="2">② 재창조(Reinventing)</li>
+    <li onclick="checkAnswer('card8', 3, 3)" data-num="3">③ 리포지셔닝(Repositioning)</li>
+    <li onclick="checkAnswer('card8', 4, 3)" data-num="4">④ 가치혁신(Value innovation)</li>
+    <li onclick="checkAnswer('card8', 5, 3)" data-num="5">⑤ 세그멘테이션(Segmentation)</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">보기는 리포지셔닝(Repositioning)에 대한 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 63</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 134번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">다음의 기존 제품과 기존 시장, 신제품과 신시장 요소들을 종합 분석해 기업의 성장전 략을 파악하는 앤소프 매트릭스(Ansoff matrix)다. 각 부분에 해당하는 사례로 올바르 게 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:26.017733100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 1)" data-num="1">① A, B</li>
+    <li onclick="checkAnswer('card9', 2, 1)" data-num="2">② B, C</li>
+    <li onclick="checkAnswer('card9', 3, 1)" data-num="3">③ C, D</li>
+    <li onclick="checkAnswer('card9', 4, 1)" data-num="4">④ A, D</li>
+    <li onclick="checkAnswer('card9', 5, 1)" data-num="5">⑤ B, D</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">음악만 듣는 용도의 mp3에 영상을 볼 수 있는 제품을 출시하여 사람들에게 어필한 것은 신상품을 기존시장에 진출시키는 것으로 엔소프 매트릭스 상의 B에 해당하고, 직장인 대상의 숙취해소 드링크제품을 대학생의 MT나 단체모임용으로 판촉 행사를 벌이는 것은 기존상품을 신시장으로 진출시키는 C에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 63</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 136번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">다음의 내용을 가장 잘 설명하고 있는 마케팅원리는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:26.651175200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 3)" data-num="1">① 제품의 가격은 일반적으로 소비자가 인지하는 가치에 의해 가격을 결정해야 한다.</li>
+    <li onclick="checkAnswer('card10', 2, 3)" data-num="2">② 성공적인 포지셔닝을 통해서 소비자가 느끼는 제품의 상대적 위치를 경쟁자와 구분 시켜야 한다.</li>
+    <li onclick="checkAnswer('card10', 3, 3)" data-num="3">③ 시장기회를 파악하기 위해서는 제품이나 서비스의 편익, 사용량, 경험, 상표 충성도 등에 대한 소비자의 태도나 반응을 조사해야 한다.</li>
+    <li onclick="checkAnswer('card10', 4, 3)" data-num="4">④ 신제품이 성공적으로 시장에 진입하고 효과적인 마케팅이 이루어지기 위해서는 확고한 포지셔닝을 위해 언제나 일관적인 마케팅 믹스전략이 필요하다.</li>
+    <li onclick="checkAnswer('card10', 5, 3)" data-num="5">⑤ 시장 세분화는 고객의 특성 중 연령, 성별, 가족 규모, 소득, 종교 등 객관적으로 쉽게 측정될 수 있는 것을 기준으로 삼아야 정확한 구분을 할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">보기는 행태적 변수를 통한 타깃팅이 주효했다는 내용으로, 시장 세분화를 위해서는 소비자행동과 관련이 깊은 행태변수들을 주목해야 한다는 점을 시사한다. 단순 인구통계학적 시장 세분화는 수요 패턴이나 편익의 변화를 제대로 읽을 수 없다. 행태적 변수를 통한 상관관계를 정확히 짚어야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 63</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 214번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">다음은 제품수명주기와 관련된 설명이다. 설명 중 빈칸 (가)와 (나)에 적합한 개념으로 짝지어진 것은 어느 것인지 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:42.067075300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 5)" data-num="1">① (가) 성숙기, (나) 확산거점</li>
+    <li onclick="checkAnswer('card11', 2, 5)" data-num="2">② (가) 포화기, (나) 기술적 갭</li>
+    <li onclick="checkAnswer('card11', 3, 5)" data-num="3">③ (가) 성숙기, (나) 기술적 갭</li>
+    <li onclick="checkAnswer('card11', 4, 5)" data-num="4">④ (가) 포화기, (나) 캐즘(Chasm)</li>
+    <li onclick="checkAnswer('card11', 5, 5)" data-num="5">⑤ (가) 성숙기, (나) 캐즘(Chasm)</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">제품 수명주기에 대한 문제다. 제품은 인간의 생애와 비슷하게 일정한 수명이 있다. 일반적으로 제품은 새로 시장에 도입되는 도입기, 수요가 증가하기 시작하는 성장기, 경쟁이 치열해지고 수요가 포화상태에 이르는 성숙기, 그리고 마지막으로 쇠퇴기의 순환을 갖는다. 그러나 도입기와 성장기 사이에는 커다란 틈이 존재하는데, 도입되는 많은 제품들이 이 틈을 넘지 못하고 중도에 많이 도태되기도 한다. 특히 인터넷 비즈니스에서 이런 현상이 심한데, 이는 뛰어난 기술이라도 일반인들이 쉽게 사용하기까지는 시간이 걸리기 때문이다. 이 틈을 캐즘(Chasm)이라고 한다. 캐즘이란 원래 지질학 용어로 지층 사이에 큰 틈이나 협곡이 생긴 것을 말하는데, 벤처기업의 경우 계속해서 성장하는 것이 아니라 성장하다 단절이 생기는 것을 피할 수 없다는 뜻으로 빗대어 이른 말이다.</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 63</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 238번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">다음 중 소비자 입장에서 인터넷 마케팅의 장점과 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 4)" data-num="1">① 제품에 관한 정보검색이 용이하다.</li>
+    <li onclick="checkAnswer('card12', 2, 4)" data-num="2">② 여러 제품을 다양하게 검토할 수 있다.</li>
+    <li onclick="checkAnswer('card12', 3, 4)" data-num="3">③ 장소에 구애받지 않고 쉽게 주문 가능하다.</li>
+    <li onclick="checkAnswer('card12', 4, 4)" data-num="4">④ 제품수령 후 불만시정 및 피해 구제가 직접구매보다 손쉽다.</li>
+    <li onclick="checkAnswer('card12', 5, 4)" data-num="5">⑤ 판촉사원의 설득이나 판매노력에 부담감을 가질 필요가 없다.</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">인터넷을 통해서 소비자들은 오프라인보다 더욱 다양한 제품 정보를 손쉽게 검색할 수 있다. 오프라인 구매는 물리적 장소에 크게 영향을 받지만 온라인 환경은 장소의 구애를 받지 않고 주문이 가능하다. 또한 판매사원에 대한 부담감이 없기 때문에 구매자는 검토하는 데 충분한 시간을 가질 수 있다. 그러나 구매 후 시정 사항이나 불만사항은 온라인 환경과 비교하여 절차가 더 복잡하고 간접적이어서 피해구제가 직접구매 때보다 더 어렵다는 단점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 63</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 247번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">다음 중 온라인 환경에서 구전(口傳)의 특징과 가장 거리가 먼 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 2)" data-num="1">① 가상의 공간에서 이루어진다.</li>
+    <li onclick="checkAnswer('card13', 2, 2)" data-num="2">② 정보가 익명보다는 지인을 통해 전달된다.</li>
+    <li onclick="checkAnswer('card13', 3, 2)" data-num="3">③ 방대한 양의 정보에 대한 접근이 가능하다.</li>
+    <li onclick="checkAnswer('card13', 4, 2)" data-num="4">④ 전파되는 속도가 오프라인보다 훨씬 빠르다.</li>
+    <li onclick="checkAnswer('card13', 5, 2)" data-num="5">⑤ 문자나 사진중심의 메시지 전달형태를 띠고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">온라인 구전 마케팅의 경우 정보전달이 익명의 사람을 통해서 이루어지고, 오프라인의 경우 구전이 지인을 통해서 이루어진다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 63</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 248번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">시장세분화의 장점에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 1)" data-num="1">① 규모의 경제를 극대화할 수 있다.</li>
+    <li onclick="checkAnswer('card14', 2, 1)" data-num="2">② 시장의 기회를 쉽게 포착할 수 있다.</li>
+    <li onclick="checkAnswer('card14', 3, 1)" data-num="3">③ 시장의 수요에 빠르게 대응할 수 있다.</li>
+    <li onclick="checkAnswer('card14', 4, 1)" data-num="4">④ 경쟁기업에 대해 차별화를 꾀할 수 있다.</li>
+    <li onclick="checkAnswer('card14', 5, 1)" data-num="5">⑤ 마케팅 비용의 효율성을 높여주는 방법이다.</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">시장세분화를 통해 최소의 마케팅 노력으로 최대 효과를 추구할 수 있다. 각각의 세분시장의 욕구와 이들을 표적으로 하는 상품을 대응시켜 새로운 시장기회를 포착할 수 있고, 전체시장이 아닌 세분시장에서는 수요를 쉽게 파악하고 신속하게 대처할 수 있다. 규모의 경제 극대화는 비차별화 마케팅의 주요 목적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 63</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 249번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">기업입장에서 브랜드의 효익으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 2)" data-num="1">① 경쟁우위를 구축할 수 있게 한다.</li>
+    <li onclick="checkAnswer('card15', 2, 2)" data-num="2">② 원가우위의 경쟁력을 달성하게 한다.</li>
+    <li onclick="checkAnswer('card15', 3, 2)" data-num="3">③ 법적으로 보호를 받아 차별화할 수 있다.</li>
+    <li onclick="checkAnswer('card15', 4, 2)" data-num="4">④ 브랜드 확장을 통해 성장기회를 제공한다.</li>
+    <li onclick="checkAnswer('card15', 5, 2)" data-num="5">⑤ 잘 구축되면 쉽게 모방될 수 없는 자원이다.</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">잘 구축된 브랜드는 기업의 경쟁우위로서 경쟁자와 차별화를 가능하게 한다. 쉽게 모방이 될 수 없고, 법적으로 보호도 받을 수 있기 때문에 기업의 중요한 무형자원 중의 하나다. 제품 품질의 판단기준은 소비자 입장에서 상표의 이점이라고 할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 63</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 253번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">다음의 상황들과 관련 있는 마케팅전략은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:44.636003300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 2)" data-num="1">① 세그먼테이션(Segmentation)</li>
+    <li onclick="checkAnswer('card16', 2, 2)" data-num="2">② 포지셔닝(Positioning)</li>
+    <li onclick="checkAnswer('card16', 3, 2)" data-num="3">③ 타깃팅(Targeting)</li>
+    <li onclick="checkAnswer('card16', 4, 2)" data-num="4">④ 유통(Placement)</li>
+    <li onclick="checkAnswer('card16', 5, 2)" data-num="5">⑤ 고객만족(Customer satisfaction)</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">어떤 제품이 소비자의 마음에 인식되고 있는 모습, 마케팅전략 상에서는 상품의 특성 및 경쟁상품과의 관계, 자사의 기업 이미지 등 각종 요소를 평가·분석하여 그 상품을 시장에 있어서 특정한 위치에 설정하는 일을 말한다. 포지셔닝은 오늘날의 마케팅 및 광고전략 수립의 기본 전제로서 고려해야 하는 사항인데, 경쟁이 가속화되어 광고 등의 정보가 과잉상태에 이르러 상품·기업의 이미지 혹은 그 자체 간 잠재소비자에게 인식되기가 힘들기 때문이다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 63</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 255번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">중국시장 진출을 계획 중인 A사의 직원들이 아래와 같은 신문기사를 접한 이후의 회의 내용이다. 기사와 관련하여 가장 잘못된 이해를 하고 있는 사람은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:45.079524" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 2)" data-num="1">① 철수: 중국시장에 바로 진출해야 합니다. 자국기업보다 외국기업 제품을 선호하는 분위기는 우리에게도 좋은 기회가 될 것 같습니다.</li>
+    <li onclick="checkAnswer('card17', 2, 2)" data-num="2">② 영수: 좀 더 신중하게 생각해야 될 것 같아요. 중국인들의 반기업정서는 자칫 사업실패를 야기할 수 있습니다. 동남아 지역으로 진출은 어떤가요?</li>
+    <li onclick="checkAnswer('card17', 3, 2)" data-num="3">③ 종철: 우리 제품도 브랜드 아이덴티티(Identity)를 수립해야 합니다. 특정 아이덴티티에 집중해서 포지셔닝해야 합니다</li>
+    <li onclick="checkAnswer('card17', 4, 2)" data-num="4">④ 영희: 브랜드 관리에 대한 통제력을 높이기 위해서도 그린필드형(Greenfield)의 직접투자가 좋을 것 같습니다.</li>
+    <li onclick="checkAnswer('card17', 5, 2)" data-num="5">⑤ 길동: 중국기업의 브랜드관리 능력은 아직까지 높지 않은 것 같습니다. 브랜드관리 능력을 향상시키면 승산이 있어 보입니다.</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">기사의 내용은 중국인들의 외국산 브랜드 선호현상과 명품 브랜드라고 하더라도 자국산 브랜드가 되면 선호도가 떨어진다는 내용이다. 내용에 따르면 중국소비자들이 아직은 자국산의 신뢰도가 높지 않고 외국산 브랜드를 선호하기 때문에 중국 진출을 노리는 기업에게는 좋은 기회가 될 수 있다. 단, 철저한 브랜드 관리로 중국시장에서 프리미엄 브랜드로 포지셔닝하는 것이 중요하다는 것도 예측할 수 있다. 외국산 브랜드 선호현상을 단순한 반기업정서로 이해하는 것은 내용을 잘못 이해했다고 할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 63</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 267번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">김위찬·르네 마보안 교수의 블루오션 전략에서 고객으로 전환시킬 수 있는 &#39;비고객&#39;과 관련된 설명이다. 다음 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 2)" data-num="1">① 타깃상품을 거부하는 고객층을 주목해야 한다.</li>
+    <li onclick="checkAnswer('card18', 2, 2)" data-num="2">② 구매자들이 두는 가치보다 시장의 고객세분화에 초점을 맞추어야 한다.</li>
+    <li onclick="checkAnswer('card18', 3, 2)" data-num="3">③ 비고객을 찾는 것이 가치혁신을 달성하는 데 중요한 역할을 한다.</li>
+    <li onclick="checkAnswer('card18', 4, 2)" data-num="4">④ 한 번도 목표고객으로 삼지 않았거나 잠재고객으로도 고려하지 않은 고객층도 중요하다.</li>
+    <li onclick="checkAnswer('card18', 5, 2)" data-num="5">⑤ 표적시장 내 가장자리에서 업계의 공급품을 최소한으로 소비하지만, 정식적으로는 비고객인 대상을 찾아야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">블루오션전략에서 비고객은 자사의 상품을 거부하는 고객층, 고객군으로 고려하지 않았던 고객층, 최소한도로 자사 제품을 사용하는 고객층이다. 기업은 이 고객층에 초점을 맞추어 새로운 개념의 제품과 서비스를 만들어서 이 고객들을 끌어 모을 수 있는 시장을 만들어야 한다. 고객세분화에 초점을 맞추기보다는 구매자들이 가치를 두는 공통점에 집중해야 기존 고객을 뛰어넘는 새로운 고객층을 발견할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 63</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 269번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">다음의 내용과 관련된 설명 중 가장 올바른 설명을 하는 사람은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:47.814557200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 3)" data-num="1">① 재호: 다국적 기업은 전체의 이익증대를 위해서 범세계적인 시스템을 유지하고 해외 자회사의 활동을 통합한다.</li>
+    <li onclick="checkAnswer('card19', 2, 3)" data-num="2">② 성실: 세계적으로 욕구와 욕망이 동질화됨으로써 소위 시장의 범세계화 현상이 일어나고 있다.</li>
+    <li onclick="checkAnswer('card19', 3, 3)" data-num="3">③ 지숙: 상이한 문화권 사람들은 사고방식과 가치관이 다르기 때문에 한 국가에서 성공한 전략을 효과적으로 타 문화권 시장으로 이전하는 데 장애요인이 있다.</li>
+    <li onclick="checkAnswer('card19', 4, 3)" data-num="4">④ 범수: 비록 사용언어가 나라마다 다르더라도 판매책자, 판매원 훈련, 광고, 촉진 등을 현지시장에 적응시킬 경우 훨씬 경제적으로 현지마케팅 활동을 수행할 수 있다.</li>
+    <li onclick="checkAnswer('card19', 5, 3)" data-num="5">⑤ 재관: 규모의 경제효과를 충분히 활용할 수 있게 해야 가격 경쟁력이 생기므로 범세계적인 기업이 등장할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">중국에 진출한 기업들이 브랜드 명을 한자 그대로 사용하면서 중국어로 특별한 의미가 없어 현지인에게 각인되지 못하고 실패한 경우가 많다. 중국은 외래어를 그대로 받아들이지 않고 스스로의 언어로 바꿔 사용하는 현지의 특성이 있기 때문이다. 이 사례는 기업이 표준화 전략이 아니라 현지의 독특한 문화 적응형 마케팅이 필요한 경우다. 규모의 경제성을 범세계적으로 누리기 위해 현지 문화를 간과한 전략은 간혹 현지의 문화적 장벽으로 인하여 실패할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 63</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 277번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">쇠퇴기에 접어든 산업의 상황에 대한 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:49.612803" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 3)" data-num="1">① ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card20', 2, 3)" data-num="2">② ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card20', 3, 3)" data-num="3">③ ㉡, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card20', 4, 3)" data-num="4">④ ㉡, ㉣, ㉤</li>
+    <li onclick="checkAnswer('card20', 5, 3)" data-num="5">⑤ ㉢, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">쇠퇴기에 접어든 산업에는 일반적으로 해당 산업에서 철수하려는 기업이 대부분이지만 이와 반대로 시장을 장악하려는 기업도 존재한다. 일단 산업에서 철수하기 위해서는 신속한 철수를 위해 철수장벽이 높지 않아야 유리하다. 또 이 시기에는 성장률이 하락하는 시기이고 대부분의 기업들이 철수를 하기 때문에 신규투자와 같은 확대전략을 사용하는 기업은 많지 않고, 산업 내 인수·합병 등의 구조조정이 많이 일어난다. 그러나 시장 지배 기업의 경우 시장을 장악하기 위해서 가격인하 등을 통해 경쟁자들을 일시에 무너뜨리기도 한다. 이 단계는 제품의 가격이 거의 표준화되기 때문에 생산비 절감을 위해 글로벌 관점에서 선진국 기업들의 생산설비가 후진국으로 이전되기도 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 63</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 283번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">온라인 환경을 제외한 오프라인 환경에서 공급자(기업)가 소비자와 직접유통경로를 구 축할 때 고려해야 하는 사항으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 4)" data-num="1">① 기업의 규모가 클수록</li>
+    <li onclick="checkAnswer('card21', 2, 4)" data-num="2">② 제품의 부패가능성이 높을수록</li>
+    <li onclick="checkAnswer('card21', 3, 4)" data-num="3">③ 경쟁업체가 차별화를 시도할수록</li>
+    <li onclick="checkAnswer('card21', 4, 4)" data-num="4">④ 소비자의 지리적 분산 정도가 클수록</li>
+    <li onclick="checkAnswer('card21', 5, 4)" data-num="5">⑤ 제품의 표준화 정도가 높지 않을수록</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">오프라인 환경에서 기업은 그 규모가 클수록, 제품의 부패가능성이 높을수록, 경쟁업체와 차별화가 필요할수록, 제품이 표준화되지 않을수록, 마지막으로 소비자의 지리적 분산 정도가 작을수록 간접유통(중간상이 존재하는)보다는 직접유통을 더 고려해야 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 63</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 284번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">시장 세분화 및 타깃팅(Targeting) 전략에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 1)" data-num="1">① 세분화 변수로 편익과 같은 행위적 변수보다 인구통계적 변수를 쓰는 것이 낫다.</li>
+    <li onclick="checkAnswer('card22', 2, 1)" data-num="2">② 각 세분집단의 고객은 해당 마케팅 활동에 서로 다르게 반응하는 것이 바람직하다.</li>
+    <li onclick="checkAnswer('card22', 3, 1)" data-num="3">③ 각 세분집단은 표적시장으로 선택할 수 있을 정도의 크기와 수익성을 갖고 있어야 한다.</li>
+    <li onclick="checkAnswer('card22', 4, 1)" data-num="4">④ 각 세분집단을 평가할 때는 각 세분집단의 매력도뿐 아니라 해당 기업의 목표와 자원을 고려해야 한다.</li>
+    <li onclick="checkAnswer('card22', 5, 1)" data-num="5">⑤ 세분시장별로 차별화된 마케팅 프로그램을 수행하기 위해서는 자원이 필요하기 때문에 세분집단의 수를 너무 많이 설정하는 것은 바람직하지 않다.</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">②, ③, ⑤는 효과적인 세분화를 위한 조건을 설명한 것으로 모두 올바르다. 마찬가지로 ④는 타깃팅의 가장 중요한 원칙이라 할 수 있다. 반면 ①의 세분화 변수에 대한 설명은 올바르지 않다. 대표적인 시장 세분화 변수에는 지리적 변수(도시, 우편번호 등), 인구통계적 변수(나이, 성별, 직업 등), 사이코그래픽 변수(취미 등의 라이프스타일 변수), 행위적 변수(제품에 대한 태도, 사용빈도, 편익 등)가 있다. 마케팅 관리자는 보통 각 세분 집단에 속한 고객의 구매행위가 동질적인 방식으로 시장을 세분화하기 원한다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 63</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1096번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">아래는 제품수명주기를 나타낸 것이다. 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:16.926511500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 4)" data-num="1">① A에 속한 기업들은 신제품에 대한 소비자들의 인지를 높이는 마케팅 활동을 적극적 으로 해야 한다.</li>
+    <li onclick="checkAnswer('card23', 2, 4)" data-num="2">② A에서 B로 넘어가려면 신제품이 대중화되지 못해 수요가 정체되는 캐즘을 넘어야 한다.</li>
+    <li onclick="checkAnswer('card23', 3, 4)" data-num="3">③ B에서는 산업의 매출이 급속하게 증가하여 경쟁자들이 나타나게 된다.</li>
+    <li onclick="checkAnswer('card23', 4, 4)" data-num="4">④ C에서는 많은 경쟁자들이 존재하여 치열한 경쟁을 하고 판매성장률이 증가한다.</li>
+    <li onclick="checkAnswer('card23', 5, 4)" data-num="5">⑤ D는 소비자들의 욕구 변화, 새로운 신제품 출시 등에 의해서 나타나게 된다.</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">사람의 생애주기처럼 제품도 시장에 도입되어 폐기되기까지의 과정을 거치는데 이를 제품수명주기라고 한다. 제품수명주기는 도입기, 성장기, 성숙기, 쇠퇴기의 단계를 포함한다. A는 도입기로 기업들은 신제품에 대한 소비자들의 인지를 높이는 것을 마케팅 활동의 목적으로 한다. 도입기에서 성장기(B)로 가기 위해서는 신제품이 소비자들에게 대중화되지 못해 수요가 정체되거나 줄어드는 현상인 캐즘(Chasm)을 넘어서야 한다. 캐즘을 넘어서 B(성장기)에 들어선 신제품은 도입기와 달리 매출이 급증하게 되며 경쟁자들이 출현하게 된다. 가장 많은 매출이 발생하는 성숙기(C)는 가장 많은 경쟁자들이 존재, 경쟁이 매우 치열하다. 그러나 성장기보다 판매성장률이 둔화된다. 쇠퇴기(D)는 소비자들의 욕구가 변화한 경우, 기존과 다른 신제품이 출시되는 경우, 사회가 변화하는 경우 등으로 인해 나타난다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 63</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1097번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">아래 사례 (가)와 (나)에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:17.115977100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 2)" data-num="1">① (가)는 잡지뿐만 아니라 신문, 라디오, TV 등의 매체를 활용할 수 있다.</li>
+    <li onclick="checkAnswer('card24', 2, 2)" data-num="2">② (가)가 (나)보다 수단에 따른 판매 증진 효과를 정확하게 측정하기에 더 용이하다.</li>
+    <li onclick="checkAnswer('card24', 3, 2)" data-num="3">③ (가)가 (나)보다 광범위하게 분산되어 있는 많은 소비자에게 커뮤니케이션하기에 더 유리하다.</li>
+    <li onclick="checkAnswer('card24', 4, 2)" data-num="4">④ (나)가 (가)보다 단기적인 판매 증대에 더 효과적이다.</li>
+    <li onclick="checkAnswer('card24', 5, 2)" data-num="5">⑤ (나)는 광고와 인적 판매 등과 함께 활용하면 더 효과적이다.</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">마케팅믹스 중의 하나인 프로모션(촉진)은 광고, PR, 판매촉진, 인적 판매, 직접 마케팅을 포함한다. (가)는 IT TRAND 잡지 지면에 드론 상품이 광고된 사례고, (나)는 유통 매장인 MK 슈퍼에서 하나 구매 시 하나를 더 제공하는 판매촉진을 나타낸 사례다. 광고는 매스미디어(라디오, TV, 신문, 잡지)와 뉴미디어(온라인, 모바일 등)를 활용할 수 있다. 광고는 이러한 매체들을 통해 지역적으로 널리 분산돼 있는 소비자들에게 내용을 전달할 수 있다. 그러나 광고는 광고에 따른 판매 증진의 효과를 정확히 측정하기 어렵다. 소비자들이 광고로 인해 바로 구매를 할 수도 있지만 기억하고 있다가 나중에 생각하여 구매를 하게 되는 것과 같은 이월 효과가 있어서 광고에 따른 직접적인 판매효과를 측정하는 것은 어렵다. 반면에 판매촉진은 즉각적인 소비자 구매를 촉진하기 위한 수단으로 소비자를 대상으로 한 소비자 판촉과 중간상을 대상으로 한 중간상 판촉으로 나눌 수 있다. 소비자들을 대상으로 하는 판촉은 가격할인과 같은 가격 판매촉진과 보너스 팩, 사은품, 경품행사와 같이 추가적인 것을 제공하는 비가격 판매촉진이 있다. 중간상 판촉으로는 인센티브, 콘테스트, 판매원 파견, 판촉물 제공 등이 있다. 판매촉진은 단기적이고 판매효과가 구체적으로 나타나기 때문에 상대적으로 촉진 수단에 따른 판매효과 측정이 용이하다. 그리고 판매촉진은 IMC(Integrated Marketing Communication) 측면으로 광고, 인적 판매와 같은 촉진 수단들과 함께 활용되면 판매에 더 긍정적인 효과를 가질 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 63</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1098번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">아래 사례와 같은 행사로 인해 나타날 수 있는 현상으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:17.303883800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 4)" data-num="1">① 행사에 참여한 기업들의 매출은 크게 증가할 것이다.</li>
+    <li onclick="checkAnswer('card25', 2, 4)" data-num="2">② 높은 가격으로 인해 구매를 하지 못한 소비자들의 구매가 촉진될 것이다.</li>
+    <li onclick="checkAnswer('card25', 3, 4)" data-num="3">③ 소비자들이 행사 기간 중 대량 구매를 하여 행사 종료 후의 기업 매출은 감소할 것이다.</li>
+    <li onclick="checkAnswer('card25', 4, 4)" data-num="4">④ 이런 행사에 자주 참여하는 기업들은 가격 – 품질 연상효과를 갖기 쉽다.</li>
+    <li onclick="checkAnswer('card25', 5, 4)" data-num="5">⑤ 소비자들은 특정 제품을 구매하기 위해 방문한 소매점에서 다른 제품도 구매할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">블랙프라이데이 같은 행사는 참여 기업들과 소비자들에게 다양한 영향을 미칠 수 있다. 행사에 참가한 기업들은 낮은 가격으로 제품을 많이 판매해서 매출이 증가하게 된다. 이전에 높은 가격으로 인해 구매하지 못했던 소비자들은 저렴하게 구매를 할 수 있게 된다. 소비자들은 할인 상품인 모니터를 사러갔다가 노트북 가방과 같은 다른 제품들을 추가 구매할 가능성이 있다. 부정적 측면으로 소비자들이 할인을 할 때 많은 양을 구매하여 행사를 하지 않을 때 구매를 하지 않을 수 있다. 그래서 행사 이후 기업 매출은 감소할 것이다. 가격할인 행사를 자주 하는 기업들의 제품은 ‘할인’, ‘저렴’과 같은 이미지를 갖게 되어 가격 – 품질 연상효과를 갖기 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 63</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1099번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">아래 사례의 A기업과 B기업의 브랜드 전략에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:17.500498700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 3)" data-num="1">① 두 기업은 신제품에 대한 마케팅 비용을 절감할 수 있다.</li>
+    <li onclick="checkAnswer('card26', 2, 3)" data-num="2">② 두 기업의 모 브랜드는 다른 기업들이 모방하기 어려운 자원이다.</li>
+    <li onclick="checkAnswer('card26', 3, 3)" data-num="3">③ A기업이 B기업보다 신제품 실패로 인한 모 브랜드의 위험이 더 적다.</li>
+    <li onclick="checkAnswer('card26', 4, 3)" data-num="4">④ A기업이 B기업보다 모 브랜드 이미지에 대한 경쟁우위를 더 가질 수 있다.</li>
+    <li onclick="checkAnswer('card26', 5, 3)" data-num="5">⑤ B기업이 A기업보다 브랜드 확장에 따른 신제품 성공 가능성이 더 적다.</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업은 세탁세제에 관한 사업을 하고 있으며, 최근에 기존 브랜드와 관련된 섬유유연제 제품에 기존의 브랜드인 콘소미(모 브랜드)를 활용한 사례다. B기업은 기존의 우유 브랜드인 베르디(모 브랜드)를 관련이 없는 유아용 물놀이 장난감에 활용한 사례다. 기존의 브랜드(모 브랜드)를 활용하는 브랜드확장전략은 신제품에 대한 소비자들의 인지를 높이는 노력을 줄여주는 효과가 있다. A기업과 B기업의 모 브랜드는 다른 기업들의 브랜드와 다른, 모방할 수 없는 이미지를 가진 고유한 브랜드로 중요한 자원이 된다. A기업은 관련된 상품으로의 브랜드 확장이기 때문에 모 브랜드의 이미지가 더 강화되는 경쟁우위를 가질 수 있다. 하지만 신제품 실패에 따른 부정적인 전이효과는 관련된 브랜드로의 확장일 때 더 크다. 그래서 신제품의 성공 가능성이 상대적으로 관련된 상품일 때 더 높다. B기업은 우유의 신선한, 건강한 이미지의 브랜드를 아이들 장난감에 활용하여 자사만의 고유한 브랜드 가치가 희석될 수 있다. 그래서 상대적으로 관련성이 적은 B기업이 A기업보다 성공할 가능성이 적다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 63</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1100번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">A기업은 커피믹스 시장에 진출하기 위해 조사를 하였고 아래와 같이 표적시장을 선정하였다. A기업이 수행한 전략에 관한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:17.753676" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 1)" data-num="1">① 규모의 경제효과를 극대화할 수 있다.</li>
+    <li onclick="checkAnswer('card27', 2, 1)" data-num="2">② 마케팅 비용의 효율성을 높일 수 있다.</li>
+    <li onclick="checkAnswer('card27', 3, 1)" data-num="3">③ 전체 시장을 제품 속성과 편익을 고려하여 세분화하였다.</li>
+    <li onclick="checkAnswer('card27', 4, 1)" data-num="4">④ 표적시장에 맞는 마케팅믹스를 통한 집중화 마케팅 전략을 할 것이다.</li>
+    <li onclick="checkAnswer('card27', 5, 1)" data-num="5">⑤ 접근 가능성, 충분한 규모, 측정 가능성, 차별적 반응 등을 고려하여 표적시장을 선 정했을 때 성공할 가능성이 높다.</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">그림은 시장세분화와 타깃팅을 나타낸 것으로 시장세분화는 이질적 욕구를 가진 다양한 소비자들이 포함된 전체 시장을 특정 상품에 대한 비슷한 욕구, 태도, 의견, 행동 등을 가지는 소비자들로 묶어서 시장을 나누는 과정이다. A기업은 전체 시장(커피믹스)을 프림이라는 제품 속성과 건강함이라는 편익을 통해서 세분화하였고 세분시장 중에서 프림이 없고 건강한 성분을 넣은 커피믹스 시장을 표적시장으로 선정하였기 때문에 특정 세분시장에 마케팅믹스를 실행하는 집중화 마케팅 전략을 수행할 것이다. 표적시장에 맞게 기업이 마케팅믹스를 수행하기 때문에 마케팅 비용의 효율성이 높다. A기업이 세분시장을 접근 가능성, 규모, 측정 가능성, 차별적 반응을 고려하여 표적시장으로 선정했을 때 성공가능성이 높다. 반면에 전체 시장을 타깃으로 하지 않았기 때문에 규모의 경제효과를 얻기는 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 63</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1101번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">아래 사례의 가격전략에 관한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:17.958912300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 3)" data-num="1">① 소비자들의 유보 가격이 높을수록 효과적이다.</li>
+    <li onclick="checkAnswer('card28', 2, 3)" data-num="2">② 가격 차별화를 통해서 이익을 증대시킬 수 있다.</li>
+    <li onclick="checkAnswer('card28', 3, 3)" data-num="3">③ 세부 좌석별로 같은 수요를 가질수록 효과적인 전략이다.</li>
+    <li onclick="checkAnswer('card28', 4, 3)" data-num="4">④ 세부 좌석별에 따른 물리적 위치의 차이와 품질의 차이가 존재해야 효과적이다.</li>
+    <li onclick="checkAnswer('card28', 5, 3)" data-num="5">⑤ 기존 콘서트를 참여한 소비자들의 준거 가격은 70,000원이 될 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">아이돌 그룹 OOO의 콘서트는 과거와 달리 좌석에 대한 가격을 차별화한 전략으로 이를 통해 이익을 증대시키고자 하는 것이다. 소비자들이 지불할 수 있는 최대의 금액인 유보 가격이 높을수록 기존의 가격(70,000)보다 높아진 가격(120,000, 100,000, 90,000)에 대하여 소비자들이 구매할 수 있기 때문에 효과적이다. 소비자들이 동일한 서비스(콘서트)임에도 차별적인 가격을 지불하기 위해서는 좌석별로 제공하는 가치, 품질이 달라야 하고 이는 물리적 위치에 차이가 있을수록 효과적이다. 그리고 소비자들이 좌석에 따라 다른 수요를 가질수록 이러한 차별화된 가격이 효과적이다. 앞자리에 대한 수요가 더 많아야 더 많은 가격을 지불하고 구매하기 때문에, 세부 좌석별로 다른 수요를 가져야 가격 차별화가 효과적인 것이다. 그리고 기존에 구매한 고객들은 자식이 경험했던 70,000원의 가격이 준거 가격이 되어 새로운 가격을 판단할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 63</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1102번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">다음 중 제품의 특성 및 경쟁 제품과의 관계, 자사의 이미지 등을 고려하여 자사의 제품을 소비자의 마음속에 특정하게, 유리한 위치에 인식되도록 하는 과정은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 4)" data-num="1">① 로열티(Loyalty)</li>
+    <li onclick="checkAnswer('card29', 2, 4)" data-num="2">② 업셀링(Upselling)</li>
+    <li onclick="checkAnswer('card29', 3, 4)" data-num="3">③ 타깃팅(Targeting)</li>
+    <li onclick="checkAnswer('card29', 4, 4)" data-num="4">④ 포지셔닝(Positioning)</li>
+    <li onclick="checkAnswer('card29', 5, 4)" data-num="5">⑤ 디마케팅(Demarketing)</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">기업이 소비자의 마음속에 경쟁사에 비해 유리한 위치나 차별적인 가치를 갖도록 하는 과정을 포지셔닝이라고 한다. 이때 기업들은 자사의 이미지나 제품의 특성, 경쟁 제품과의 관계 등을 고려하여 차별적인 가치나 유리한 위치를 결정한다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 63</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1103번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">중간상 또는 유통망을 통해서 가질 수 있는 이점에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 5)" data-num="1">① 제조업자는 자사의 핵심 업무에 더 집중할 수 있다.</li>
+    <li onclick="checkAnswer('card30', 2, 5)" data-num="2">② 제조업자는 최종 소비자와 거래하는 총 거래의 수를 줄일 수 있다.</li>
+    <li onclick="checkAnswer('card30', 3, 5)" data-num="3">③ 제조업자는 최종 소비자들과 경쟁자에 관한 정보를 획득할 수 있다.</li>
+    <li onclick="checkAnswer('card30', 4, 5)" data-num="4">④ 최종 소비자들은 구매에 있어서 시간, 장소, 소유의 효용을 얻을 수 있다.</li>
+    <li onclick="checkAnswer('card30', 5, 5)" data-num="5">⑤ 제조업자는 최종 소비자들에게 동일한 정보와 커뮤니케이션을 제공할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">제조업자와 최종 소비자가 중간상 또는 유통망이 있음으로 인해 가질 수 있는 이점에 대한 설명이다. 중간상은 제조업자와 최종 소비자 사이에서 거래 기능과 소비자들에게 거래를 촉진하는 기능, 그리고 소비자와 경쟁 상품에 관한 정보를 제조업자에게 전달하거나 소비자들에게 정보를 제공하는 기능을 한다. 제조업자가 직접 최종 소비자들에게 판매하지 않고 중간상을 활용함으로써 거래의 총수가 줄어들고 자사의 업무를 분업할 수 있으며, 핵심역량에 더 집중할 수 있는 이점이 있다. 소비자의 경우에는 시간, 장소, 소유에 있어서 효용을 갖게 된다. 그러나 기업이 직접 최종 소비자들에게 상품에 대한 전달과 커뮤니케이션을 할 수 없기 때문에 중간상에 따라서 최종 소비자들에게 전달되는 내용이나 커뮤니케이션이 달라질 수 있다는 한계가 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 63</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1104번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">상품의 패키지로부터 고급스러움을 느낀 소비자가 해당 상품에 대한 품질과 전반적인 평가를 고품질, 우수하다고 여기는 것처럼, 어떤 대상에 대해 가지는 특성이 관련 없는 다른 특성이나 전반적인 평가 또는 태도에 영향을 미치는 효과는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 1)" data-num="1">① 후광(Halo)효과</li>
+    <li onclick="checkAnswer('card31', 2, 1)" data-num="2">② 최근(Recency)효과</li>
+    <li onclick="checkAnswer('card31', 3, 1)" data-num="3">③ 대조(Contrast)효과</li>
+    <li onclick="checkAnswer('card31', 4, 1)" data-num="4">④ 투사(Projection)효과</li>
+    <li onclick="checkAnswer('card31', 5, 1)" data-num="5">⑤ 피그말리온(Pygmalion)효과</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">어떤 대상에 대한 특성이 관련이 없거나 전반적인 평가나 태도에 영향을 주는 것을 후광효과 또는 헤일로효과라고 한다. 이는 작은 하나의 특징을 가지고 전반적인 평가나 해석을 하는 것으로 머리 스타일이 단정하면 ‘이 사람은 융통성이 없을 것이다’와 같이 평가하는 것도 사례가 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 63</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1254번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">아래 나타나 제품수명주기에서 C 단계의 특징으로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:45.123192800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 3)" data-num="1">① 경쟁자가 급격히 증가하므로 시장점유율 확대에 주력해야 한다.</li>
+    <li onclick="checkAnswer('card32', 2, 3)" data-num="2">② 선택적 유통경로를 활용해 가장 강력한 시장에만 집중해야 한다.</li>
+    <li onclick="checkAnswer('card32', 3, 3)" data-num="3">③ 브랜드 및 부가서비스 다양화로 대체 구매 수요를 확보해야 한다.</li>
+    <li onclick="checkAnswer('card32', 4, 3)" data-num="4">④ 판매 감소에 따른 이익의 감소를 막기 위해 비용을 최소화해야 한다.</li>
+    <li onclick="checkAnswer('card32', 5, 3)" data-num="5">⑤ 적극적인 마케팅 활동으로 제품에 대한 소비자의 인지를 높여야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">제품수명주기란 제품이 시장에 진출한 시기부터 폐기되기까지의 과정을 말한다. 제품수명주기는 도입기, 성장기, 성숙기, 쇠퇴기의 단계로 구분되며, 기업은 단계별 특성에 따라 전략을 수립한다. 그래프에서 A는 도입기, B는 성장기, C는 성숙기, D는 쇠퇴기를 나타낸다. 새로운 제품의 유통이 시작되는 도입기를 지나 시장이 확대되고 급격히 성장하는 성장기를 거치면, 성숙기에 접어든다. 이때, 시장은 포화상태에 이르러 많은 수의 경쟁자가 존재하며, 소비자 대부분은 이미 제품을 인지하고 있다. 이 단계에서는 제품의 기능적 차별화를 달성하기 어려워지므로 가격경쟁이나, 부가서비스 제공, 브랜드 다양화를 통한 대체 구매 수요를 확보하는 전략을 취해야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 63</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1255번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">아래는 한화생명이 진행하는 판매촉진 사례를 나타낸다. 다음 중 (가)와 (나)에 대한 올바른 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:45.312143400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 4)" data-num="1">① (가)는 대중의 반응에 즉각적인 대응이 가능한 방식이다.</li>
+    <li onclick="checkAnswer('card33', 2, 4)" data-num="2">② (나)는 즉각적인 판매 증진 효과를 유발할 수 있는 방식이다.</li>
+    <li onclick="checkAnswer('card33', 3, 4)" data-num="3">③ (가)는 지역적으로 소비자들이 밀집된 경우 전달력이 높은 방식이다.</li>
+    <li onclick="checkAnswer('card33', 4, 4)" data-num="4">④ (나)는 기업이 아닌 매체 스스로 기업이나 제품 정보를 전달하는 방식이다.</li>
+    <li onclick="checkAnswer('card33', 5, 4)" data-num="5">⑤ (가)와 (나)는 메시지를 개인화함으로써 정확한 촉진 효과 측정이 가능한 방식이다.</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">(가)는 신문, 잡지, 온라인 등을 이용해 소비자에게 정보를 제공하는 광고 사례이고, (나)는 사회공헌적 이벤트를 통해 소비자와 우호적인 관계를 형성하는 PR 사례다. 광고는 대표적인 유료 커뮤니케이션 활동으로, 소비자에게 정보를 제공하고 구매를 설득하는 등 영리적인 목적성이 강한 수단이다. 매체를 통해 전파할 수 있으므로 지역적으로 소비자가 분산된 경우 전달력이 높다. 그러나 큰 비용이 소요되고, 일방적인 의사전달로 소비자의 주의를 끄는 데 실패할 가능성이 있다. PR은 비영리적인 형태의 커뮤니케이션 활동으로, 기업이 직접 상품에 대한 정보를 제공하지 않는다. 대중 혹은 이해관계자들과의 호의적인 관계 형성에 도움이 되는 우호적인 정보가 뉴스나 블로그 등에 노출되는 방식으로, 광고나 판매촉진 등과 결합하면 효율성을 극대화할 수도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 63</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1256번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">아래 A 전자가 생산하는 제품과 해당 시장에 대한 적절하지 않은 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:45.545509100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 2)" data-num="1">① B2C 기업에 비해 고객 수가 적다.</li>
+    <li onclick="checkAnswer('card34', 2, 2)" data-num="2">② 상품의 표준화가 가능하므로 원가를 절감할 수 있다.</li>
+    <li onclick="checkAnswer('card34', 3, 2)" data-num="3">③ 소비재에 비해 수요에 대한 가격 변동이 비탄력적이다.</li>
+    <li onclick="checkAnswer('card34', 4, 2)" data-num="4">④ 고객과 밀접하고 지속적인 관계를 형성하는 것이 중요하다.</li>
+    <li onclick="checkAnswer('card34', 5, 2)" data-num="5">⑤ 구매의사결정과정이 복잡하므로 고객사 내부의 다양한 부서가 구매 과정에 참여한다.</li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">A 전자가 생산하는 B2B용 공조 설비는 제조업자나 유통업자 등 조직 구매자를 대상으로 하는 산업재다. B2C 기업보다 고객 수가 현저히 적으며, 소수의 구매자가 거래액과 판매량 대부분을 차지하므로 고객사와 밀접하고 지속적인 관계를 형성해야 한다. 한편, 산업재는 표준화가 어려우므로 고객사의 개별적 니즈에 맞추는 솔루션적 성격을 띤다. 또한, 소비재에 비해 수요 변동폭이 크고, 비탄력적이며, 구매의사결정 시 고객사 내부의 다양한 부서가 참여한다.</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 63</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1257번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">아래 사례와 같은 마케팅 전략의 특징으로 적절하지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:45.836894400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 5)" data-num="1">① 기존 브랜드에 새로운 이미지를 추가할 수 있다.</li>
+    <li onclick="checkAnswer('card35', 2, 5)" data-num="2">② 소비자의 변화하는 니즈에 쉽게 대응할 수 있다.</li>
+    <li onclick="checkAnswer('card35', 3, 5)" data-num="3">③ 예상치 못한 제품의 조합으로 소비자의 관심을 유발할 수 있다.</li>
+    <li onclick="checkAnswer('card35', 4, 5)" data-num="4">④ 협업 제품 간 타깃 고객층이 유사하면 시너지 효과를 극대화할 수 있다.</li>
+    <li onclick="checkAnswer('card35', 5, 5)" data-num="5">⑤ 브랜드의 시장 지위가 강할 때보다 약할 때 협업 시너지 효과를 키울 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">두 사례는 서로 다른 업종의 기업이나 상품들이 협업하는 마케팅 기법인 하이브리드 마케팅Hybrid Marketing을 나타낸다. 하이브리드 마케팅을 통해 기업은 소비자에게 신선하고 새로운 이미지를 전달할 수 있고, 주의와 관심을 유발할 수 있다. 또한, 다른 업종 간 협업이 다양한 소비자의 니즈를 충족시키는 데도 도움이 된다. 이러한 마케팅 기법은 협업하는 기업이나 제품의 영향력이 낮을 때보다 높을 때 상대적으로 큰 시너지 효과를 창출할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 63</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1258번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">A사는 인스턴트 라면 시장에 진출하기 위해 시장 조사를 실시하여 아래의 (다)를 표적 시장으로 선정했다. 다음 중 A사가 수행한 전략에 대한 올바른 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:46.091684900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 2)" data-num="1">① 규모의 경제효과 극대화로 비용 효율성을 높일 수 있다.</li>
+    <li onclick="checkAnswer('card36', 2, 2)" data-num="2">② 마케팅 비용을 절감할 수 있어 규모가 작은 중소기업에 효과적이다.</li>
+    <li onclick="checkAnswer('card36', 3, 2)" data-num="3">③ 표적 시장에 맞는 차별화 마케팅을 통해 다양한 소비자들의 욕구충족에 효과적이다.</li>
+    <li onclick="checkAnswer('card36', 4, 2)" data-num="4">④ 시장을 제품 속성과 편익을 기준으로 세분화해 환경변화의 영향을 최소화할 수 있다.</li>
+    <li onclick="checkAnswer('card36', 5, 2)" data-num="5">⑤ 표적 시장 선정 시 경쟁자가 많더라도 시장 규모가 큰 시장을 선택해야 성공 가능성이 크다.</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">시장세분화는 특정 제품에 대해 이질적 욕구를 가진 소비자가 포함된 전체 시장을 욕구, 태도, 의견, 행동 등에서 동질성을 가지는 소비자로 묶어 시장을 나누는 과정을 말한다. 해당 사례에서 A사는 전체 라면시장을 제품속성(면 상태)과 편익(칼로리)을 기준으로 세분화했다. (가)~(라)의 세분시장 가운데 (다)를 표적시장으로 선정했으므로, 해당 시장에만 집중하는 집중화 마케팅 전략을 수행할 것이다. 이러한 전략은 표적 시장에 맞는 단일한 마케팅믹스를 수행하기 때문에 비용 효율성이 높아 자원이나 역량이 적은 중소기업에 효과적이다. 한편, 표적 시장을 선정할 때 접근 가능성, 규모, 측정 가능성, 차별적 반응 등을 고려해야 성공 가능성을 높일 수 있다. 시장 규모가 크더라도 경쟁자가 많다면 매출을 창출하기 어렵다. 또한, 전체 시장을 타깃으로 하지 않기 때문에 규모의 경제효과를 높이기는 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 63</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1259번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">아래 나타난 A 구단의 멤버십 정책에 대한 적절하지 않은 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:46.318879600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 2)" data-num="1">① 소비자들의 유보 가격이 높을수록 효과적이다.</li>
+    <li onclick="checkAnswer('card37', 2, 2)" data-num="2">② 소비자들의 등급별 수요가 동일할수록 효과적이다.</li>
+    <li onclick="checkAnswer('card37', 3, 2)" data-num="3">③ 소비자들의 가격 민감도가 서로 다를 때 효과적이다.</li>
+    <li onclick="checkAnswer('card37', 4, 2)" data-num="4">④ 등급별 혜택의 내용과 규모에 차이가 존재할 때 효과적이다.</li>
+    <li onclick="checkAnswer('card37', 5, 2)" data-num="5">⑤ 기존 회원들이 지난해 지불했던 연회비가 많을수록 효과적이다.</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">구단은 멤버십 등급제 시행으로 연회비를 차별화하고 있다. 이때, 기존 연회비(10만원)보다 고가인 골드, 플래티넘 등급 가입을 위해서는 유보가격이 높아야 한다. 또한, 등급별 혜택이 상이하고, 소비자가 등급에 따른 차별적 수요를 가질 때 가격 차별 전략이 효과적이다. 한편, 준거가격이 높을수록 가격에 대한 민감도가 낮아지므로, 기존 연회비가 높을수록 가격 상승에 대한 저항이 크지 않다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 63</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1260번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">아래와 같은 방식으로 구매의사결정이 이루어지는 소비자의 문제해결유형은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:46.545531900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 4)" data-num="1">① 인과적(Causal) 문제해결</li>
+    <li onclick="checkAnswer('card38', 2, 4)" data-num="2">② 제한적(Limited) 문제해결</li>
+    <li onclick="checkAnswer('card38', 3, 4)" data-num="3">③ 직관적(Intuitive) 문제해결</li>
+    <li onclick="checkAnswer('card38', 4, 4)" data-num="4">④ 포괄적(Extensive) 문제해결</li>
+    <li onclick="checkAnswer('card38', 5, 4)" data-num="5">⑤ 일상적(Routinized) 문제해결</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">소비자가 대상에 대해 고관여도를 가지는 경우, 위와 같이 포괄적 문제해결을 한다. 일반적으로 소비자는 구매 시 ‘문제 인식-정보탐색-대안평가-구매-구매 후 행동’의 과정을 거치는데, 대상에 대한 소비자의 관여도가 높을수록 의사결정이나 행동에 더 많은 시간과 자원이 소요된다. 관여도란 제품이나 구매 등 특정 대상에 대한 개인의 중요성이나 관련성의 정도를 의미하는 개념으로, 고관여도는 상대적으로 낮은 구매 빈도, 고가, 차별적 기능 및 디자인, 높은 구매 위험 등을 특징으로 하는 제품에서 주로 발생한다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 63</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1261번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">다음 중 제조업자나 최종 소비자들이 중간상 또는 유통망을 통해서 거래할 경우 가질 수 있는 이점으로 가장 적절하지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 5)" data-num="1">① 제조업자는 내부역량을 핵심 업무에 더 집중할 수 있다.</li>
+    <li onclick="checkAnswer('card39', 2, 5)" data-num="2">② 제조업자는 최종 소비자들과 거래하는 수를 줄일 수 있다.</li>
+    <li onclick="checkAnswer('card39', 3, 5)" data-num="3">③ 제조업자는 최종 소비자들이나 경쟁자들에 대한 정보를 획득할 수 있다.</li>
+    <li onclick="checkAnswer('card39', 4, 5)" data-num="4">④ 최종 소비자들은 구매 과정에서 시간이나 장소, 소유의 효용을 얻을 수 있다.</li>
+    <li onclick="checkAnswer('card39', 5, 5)" data-num="5">⑤ 제조업자는 최종 소비자들에게 일관된 정보와 커뮤니케이션을 제공할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">중간상은 제조업자와 최종 소비자 사이에서 거래 기능과 소비자의 거래를 촉진하는 기능, 그리고 소비자와 경쟁 상품에 관한 정보를 제조업자에게 전달하거나 소비자에게 정보를 제공하는 기능을 한다. 제조업자가 직접 최종 소비자에게 판매하지 않고 중간상을 활용함으로써 제조업자의 전체 거래 수가 줄어들고, 자사의 업무를 분업할 수 있다. 또한, 자사의 역량을 핵심 업무에 더 집중할 수 있는 이점이 있다. 소비자의 경우, 중간상을 통해 거래함으로써 시간, 장소, 소유에 있어서 효용을 갖게 된다. 그러나 기업이 직접 최종 소비자에게 상품을 전달하거나 커뮤니케이션을 할 수 없으므로 중간상의 성격이나 역할에 따라서 최종 소비자에게 전달되는 내용이나 커뮤니케이션이 달라질 수 있다는 한계가 있다. 즉, 일관된 정보와 커뮤니케이션을 제공하기 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 63</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1262번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">아래 기사에서 동국제약이 추진한 마케팅 전략의 근거가 되는 소비자 행동적 특징으로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:46.725985800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 1)" data-num="1">① 후광(Halo) 효과</li>
+    <li onclick="checkAnswer('card40', 2, 1)" data-num="2">② 최근(Recency) 효과</li>
+    <li onclick="checkAnswer('card40', 3, 1)" data-num="3">③ 바넘(Barnum) 효과</li>
+    <li onclick="checkAnswer('card40', 4, 1)" data-num="4">④ 투사(Projection) 효과</li>
+    <li onclick="checkAnswer('card40', 5, 1)" data-num="5">⑤ 빈발(Frequency) 효과</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">후광효과는 사물이나 사람을 평가할 때 나타나는 오류를 일컫는 심리학 용어로, 어떤 사물이나 사람에 대한 일반적인 견해가 그 대상의 구체적인 특성 평가에 영향을 미치는 현상을 말한다. 마케팅에서는 주로 제품이나 브랜드 등에 대한 소비자의 태도 및 평가와 관련해 나타난다. 해당 기사에서 동국제약은 잇몸약 전문 브랜드로서 인사돌이 갖는 평판을 이용해 구강제품으로 시장을 확장하고 있으므로, 소비자의 후광효과를 근거로 전략을 시행한 사례에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 63</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1263번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">아래 사례에서 A 마트를 이용하는 K 씨의 고객생애가치는 얼마인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2025-06-07T15:37:52.377534" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 2)" data-num="1">① 29만원</li>
+    <li onclick="checkAnswer('card41', 2, 2)" data-num="2">② 34만원</li>
+    <li onclick="checkAnswer('card41', 3, 2)" data-num="3">③ 40만원</li>
+    <li onclick="checkAnswer('card41', 4, 2)" data-num="4">④ 94만원</li>
+    <li onclick="checkAnswer('card41', 5, 2)" data-num="5">⑤ 100만원</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">고객생애가치는 기업이 충성고객으로부터 얻는 이익흐름의 현재가치로, 한 명의 고객이 특정한 상품을 평생 구매하여 해당 기업에 제공하는 이익의 총합으로 나타낸다. 해당 사례에서 A마트 마진이 40%이고, 고객 1명에 대한 획득비용이 2만 원이다. 따라서 첫 해 소비액 중 12만 원을 벌었고, 2만 원을 소비했으므로, 총 10만 원이 남았다. 다음 해에는 소비액 중 20만 원을 벌었고, 2만 원을 소비했으므로, 18만 원이 남았으며, 세 번째 해에는 총 6만 원이 남았다. 이때, 총 CLV는 34만원(10만원+18만원+6만원)이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 63</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1297번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">다음 중 하나의 제품이나 서비스 또는 회사를 소비자의 인식 속에 특정 이미지로 자리 잡게 하는 전략을 일컫는 마케팅 개념은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 3)" data-num="1">① 업셀링</li>
+    <li onclick="checkAnswer('card42', 2, 3)" data-num="2">② 디마케팅</li>
+    <li onclick="checkAnswer('card42', 3, 3)" data-num="3">③ 포지셔닝</li>
+    <li onclick="checkAnswer('card42', 4, 3)" data-num="4">④ 자극마케팅</li>
+    <li onclick="checkAnswer('card42', 5, 3)" data-num="5">⑤ 세그멘테이션</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">포지셔닝에 대한 내용이다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 63</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3004번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">다음은 직접마케팅의 장단점을 설명한 것이다. 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 5)" data-num="1">① 직접마케팅을 통해 전달하려는 메시지를 고객별로 차별화할 수 있다.</li>
+    <li onclick="checkAnswer('card43', 2, 5)" data-num="2">② 직접마케팅은 종종 소비자의 프라이버시를 침해할 가능성이 있다.</li>
+    <li onclick="checkAnswer('card43', 3, 5)" data-num="3">③ 대중마케팅에 비해 직접마케팅은 그 효과를 측정하기가 쉽다.</li>
+    <li onclick="checkAnswer('card43', 4, 5)" data-num="4">④ 직접마케팅을 통해 고객이 원하는 시간에 접근할 수 있다.</li>
+    <li onclick="checkAnswer('card43', 5, 5)" data-num="5">⑤ 직접마케팅은 고객과의 장기적 관계 구축이 어렵다는 문제점이 있다.</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">최근 마케팅의 큰 변화 중 하나는 대중마케팅(mass marketing)에 비해 직접마케팅(direct marketing)의 중요성이 상대적으로 커진 점을 들 수 있다. 텔레비전, 라디오, 신문, 잡지 광고 등으로 대표되는 대중마케팅은 표적시장 고객에게 표준화된 메시지를 전달하고 표준화된 제품을 판매하는 마케팅 방식을 말한다. 반면 직접마케팅은 표적시장 고객을 일대일로 접근하는 마케팅 방식으로 대인판매, 우편주문판매, 카탈로그, 텔레마케팅, 온라인마케팅 등을 그 예로 들 수 있다. 최근 직접마케팅 매체가 빠르게 성장하는 데는 여러 이유가 있다. 첫째, 여성의 적극적인 노동시장 참여, 교통 체증, 주차의 어려움, 번잡한 상점 계산대 등으로 상점보다 집에서 제품을 구매하려는 소비자가 증대한 점을 들 수 있다. 둘째, 시장의 비대중화(demassification)로 독특한 선호도를 갖고 있는 소비자 수가 증대한 점이다. 직접마케팅의 가장 큰 특징은 개별 고객의 선호에 따라 제품, 광고, 가격 등 마케팅 방식을 차별화할 수 있다는 점이다. 그리고 직접마케팅의 이와 같은 장점을 극대화하기 위해선 고객 정보를 축적하고 활용해야 한다. 고객 개인별로 정보를 축적하면 마케팅 캠페인 효과의 유무를 개인별로 측정할 수 있기 때문에 마케팅 비용의 낭비를 최소화할 수 있다는 장점이 있다. 또한 고객별 구매 관련 정보를 축적함으로써 고객과의 장기적인 관계 구축이 용이해진다. 반면 고객 개인 정보 축적에 따른 프라이버시 문제를 야기할 가능성이 있다는 단점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 63</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3005번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">마케팅 연구자가 수행하려는 프로젝트에 대해 충분히 이해하지 못하는 경우 어떤 연구디자인을 사용하는 것이 타당한가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 2)" data-num="1">① 인과관계 연구디자인(causal research design)</li>
+    <li onclick="checkAnswer('card44', 2, 2)" data-num="2">② 탐색적 연구디자인(exploratory research design)</li>
+    <li onclick="checkAnswer('card44', 3, 2)" data-num="3">③ 시계열적 디자인(time-series design)</li>
+    <li onclick="checkAnswer('card44', 4, 2)" data-num="4">④ 횡단면 디자인(cross sectional design)</li>
+    <li onclick="checkAnswer('card44', 5, 2)" data-num="5">⑤ 결론적 연구디자인(conclusive research design)</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">마케팅 조사에서 보통 사용하는 연구디자인(research design)에는 크게 탐색적 연구(exploratory research), 기술적 연구(descriptive research), 인과관계 연구(causal research)의 세 종류가 있다. 탐색적 연구는 조사목표나 가설에 대한 명확한 이해가 부족한 경우 수행하는 연구다. 탐색적 연구의 연구 결과는 잠정적이고 후속 연구가 필요한 경우가 대부분이다. 또한 필요한 정보가 명확히 정의되지 않은 상태에서 조사를 수행하기 때문에 조사과정의 체계가 잘 잡혀 있지 않고 데이터 분석은 정성적 기법을 사용하는 경우가 많다. 탐색적 연구의 예로는 전문가 조사, 파일럿 조사, 이차적 데이터 분석, 표적집단 면접법(focus group interview 또는 FGI) 등을 들 수 있다. 기술적 연구를 인과관계 연구와 합해 결론적 연구(conclusive research)라 한다. 결론적 연구는 특정 가설을 검증하거나 특정 관계를 규명하는 일을 목표로 한다. 필요한 정보가 사전에 명확히 정해져 있기 때문에 조사과정은 체계가 잡혀 있고, 데이터 분석도 정량적인 기법을 주로 사용한다. 결론적 연구의 연구결과는 보통 마케팅 의사결정에 직접 사용한다. 기술적 연구는 마케팅 연구에서 가장 널리 사용하는 연구로 시장 특성을 묘사하거나 마케팅 변수간 관계를 규명하기 위해 활용하는 연구다. 인과관계 연구는 어떤 마케팅 현상의 원인과 결과, 그 인과관계 존재 여부를 검증하기 위한 연구다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 63</div>
+
+<div class="card" id="card45">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3022번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">46.</div>
+    <div class="q-text">시장 세분화와 차별화 전략이 광범위하게 사용되는 시기는 제품수명곡선(product life cycle)상에서 어떤 시기인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:02.984735100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card45', 1, 3)" data-num="1">① 도입기(introductory stage)</li>
+    <li onclick="checkAnswer('card45', 2, 3)" data-num="2">② 성장기(growth stage)</li>
+    <li onclick="checkAnswer('card45', 3, 3)" data-num="3">③ 성숙기(maturity stage)</li>
+    <li onclick="checkAnswer('card45', 4, 3)" data-num="4">④ 쇠퇴기(decline stage)</li>
+    <li onclick="checkAnswer('card45', 5, 3)" data-num="5">⑤ 안정기(stabilization stage)</li>
+    </ul>
+    <div class="answer-result" id="card45-result"></div>
+  </div>
+  <div class="explanation" id="card45-expl">
+    <div class="label">해설</div>
+    <div class="text">생산자는 신제품을 내놓으면서 그 제품이 시장에서 오랫동안 잘 판매되길 바란다. 그러나 어떤 제품도 시장에서 영원히 살아남을 수는 없다. 제품도 인간과 같이 태어나서 죽는 필연적 과정을 거친다는 것이다. 성공적인 제품의 수명주기(product life cycle)는 그림과 같이 도입기, 성장기, 성숙기, 쇠퇴기의 네 단계를 거친다. 도입기에는 대부분 소비자가 신제품에 대해 모르거나 구매 경험이 없다. 그러므로 신제품을 소비자에게 알리는 정보 제공형 광고를 하거나 소비 경험을 체험할 수 있도록 무료 샘플을 배포하기도 한다. 성장기는 제품에 대한 긍정적인 입소문이 퍼지면서 판매가 급속히 신장되는 시기다. 시장잠재력을 확인한 경쟁자가 대거 시장 진입을 시도하기 때문에 되도록 자사 제품의 특징을 강조하는 설득형 광고에 주력하는 것이 좋다. 성숙기에는 시장 규모가 더 이상 커지지 않기 때문에 시장점유율 유지가 마케팅 전략의 핵심이라 할 수 있다. 성장이 정체되면서 공급과잉 현상이 발생하고 기업 간 치열한 가격경쟁을 경험한다. 치열한 가격경쟁을 최소화하기 위해 시장세분화 전략이나 제품차별화 전략을 사용하는 것이 좋다. 쇠퇴기는 대체산업 발전으로 시장이 축소되는 시기다. 제품수명을 연장하는 방법을 도출하는 것이 쇠퇴기의 핵심 마케팅 전략이다.</div>
+  </div>
+</div>
+<div class="page-indicator">46 / 63</div>
+
+<div class="card" id="card46">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3023번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">47.</div>
+    <div class="q-text">광고(advertising)와 판매 촉진(sales promotion)에 관한 설명 중 가장 올바르지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card46', 1, 4)" data-num="1">① 광고는 보통 신문, 잡지, 라디오, 텔레비전 등 매스미디어를 통해 집행된다.</li>
+    <li onclick="checkAnswer('card46', 2, 4)" data-num="2">② 판매 촉진은 크게 소비자 판촉(consumer promotion)과 중간상 판촉(trade promotion)으로 나뉜다.</li>
+    <li onclick="checkAnswer('card46', 3, 4)" data-num="3">③ 광범위하게 분산되어 있는 많은 고객에게 신속하게 접근하기 위해선 판매 촉진보다 광고가 유리하다.</li>
+    <li onclick="checkAnswer('card46', 4, 4)" data-num="4">④ 광고는 판매 촉진에 비해 판매 증진 효과를 정확히 측정하기 용이하다.</li>
+    <li onclick="checkAnswer('card46', 5, 4)" data-num="5">⑤ 단기적인 판매 증대를 위해선 광고보다 판매 촉진이 효과적이다.</li>
+    </ul>
+    <div class="answer-result" id="card46-result"></div>
+  </div>
+  <div class="explanation" id="card46-expl">
+    <div class="label">해설</div>
+    <div class="text">매출 증진 등을 위해 기업이 활용할 수 있는 두 가지 대표적인 촉진(promotion) 도구로 광고와 판매 촉진이 있다. 광고는 전통적으로 여러 촉진 도구 중 가장 중요하게 취급되던 수단이다. 광고는 주로 신문, 잡지, 라디오, TV 등 매스미디어를 통해 이뤄지기 때문에 지역적으로 널리 분산돼 있는 고객에게 신속하게 내용을 전달하는 데 적절한 수단이다. 그러나 광고는 그 효과를 정확히 측정하기 어렵다는 단점을 갖고 있다. 즉 매스미디어 특성상 일부 고객만 선별해 광고하는 것이 어렵다는 것이다. 또한 소비자는 광고 내용을 기억하기 때문에 광고에 따른 판매 효과는 장기적이다. 반면 판매 촉진은 소비자 구매 또는 판매원 효율성을 단기적으로 증진할 목적으로 제공되는 추가 인센티브 형태를 가진 촉진 도구다. 판매 촉진 효과는 단기적이고 그 효과가 크기 때문에 효과 측정이 상대적으로 용이하다. 판매 촉진은 크게 소비자를 대상으로 한 소비자 판촉(consumer promotion)과 중간상을 대상으로 한 중간상 판촉(trade promotion)으로 나눌 수 있다. 쿠폰, 리베이트, 보너스 팩, 세일, 경품행사, 사은품 등이 대표적인 소비자 판촉 수단이라면 중간상 판촉으로는 인센티브, 콘테스트, 판매원 파견, 판촉물 제공 등이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">47 / 63</div>
+
+<div class="card" id="card47">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3044번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">48.</div>
+    <div class="q-text">아래 사례를 읽고 A전자가 생산하는 제품과 해당 시장에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:06.493508100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card47', 1, 2)" data-num="1">① B2C 기업에 비해 고객 수가 적다.</li>
+    <li onclick="checkAnswer('card47', 2, 2)" data-num="2">② 상품의 표준화가 가능해 원가를 절감시킬 수 있다.</li>
+    <li onclick="checkAnswer('card47', 3, 2)" data-num="3">③ 고객과 밀접하고 지속적인 관계 형성이 중요하다.</li>
+    <li onclick="checkAnswer('card47', 4, 2)" data-num="4">④ 소비재에 비해 수요에 대한 가격 변동폭이 비탄력적이다.</li>
+    <li onclick="checkAnswer('card47', 5, 2)" data-num="5">⑤ 구매 의사결정이 복잡해 고객사 조직 내부의 다양한 부서가 구매 과정에 참여한다.</li>
+    </ul>
+    <div class="answer-result" id="card47-result"></div>
+  </div>
+  <div class="explanation" id="card47-expl">
+    <div class="label">해설</div>
+    <div class="text">A전자가 생산하는 B2B용 공조 설비는 산업재이다. 산업재는 개인 소비자가 아닌 조직 구매자(제조업자, 유통업자 등)를 대상으로 하는 재화이다. B2B 기업은 B2C 기업에 비해 고객 수가 현저히 적다. 그리고 소수의 구매자들이 거래액과 판매량의 절대 다수를 차지한다. 따라서 고객사와 밀접하고 지속적인 관계 형성이 매우 중요하다. &#39;산업재의 복잡성&#39;으로 B2B 마케팅의 주된 대상인 산업재는 표준화되지 않는다. 그리고 고객사의 개별적인 니즈에 맞춰야 하는 솔루션적 성격을 띤다. B2B 수요는 고객사의 최종 고객 수요에 따라 발생하는 파생적 성격을 갖고 이는 소비재에 비해 변동폭이 심하고 비탄력적인 특성을 지닌다. 또한 산업재 구매 의사결정은 고객사 조직 내부의 다양한 부서가 구매 과정에 참여한다.</div>
+  </div>
+</div>
+<div class="page-indicator">48 / 63</div>
+
+<div class="card" id="card48">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3060번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">49.</div>
+    <div class="q-text">아래 기사와 같은 마케팅 전략에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:09.382958500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card48', 1, 5)" data-num="1">① 기존 브랜드에 새로운 이미지를 추가 할 수 있다.</li>
+    <li onclick="checkAnswer('card48', 2, 5)" data-num="2">② 변화하는 고객들의 니즈(Needs)에 대응하기 쉽다.</li>
+    <li onclick="checkAnswer('card48', 3, 5)" data-num="3">③ 예상치 못한 상품의 조합으로 소비자의 관심을 유발할 수 있다.</li>
+    <li onclick="checkAnswer('card48', 4, 5)" data-num="4">④ 각 상품의 타깃 고객층이 유사할수록 시너지 효과가 더 클 것이다.</li>
+    <li onclick="checkAnswer('card48', 5, 5)" data-num="5">⑤ 시장 지위가 강한 브랜드보다 약한 브랜드와 협업할 때 시너지 효과가 더 클 것이다.</li>
+    </ul>
+    <div class="answer-result" id="card48-result"></div>
+  </div>
+  <div class="explanation" id="card48-expl">
+    <div class="label">해설</div>
+    <div class="text">위 기사는 서로 다른 업종의 기업이나 상품들이 협업하는 마케팅 기법인 하이브리드 마케팅(hybrid marketing)에 관한 내용이다. 하이브리드 마케팅을 통해 기업들은 소비자들에게 신선하고 새로운 이미지를 전달할 수 있고 주의와 관심을 끌 수 있다. 그리고 다른 업종 간 협업이 다양한 소비자 니즈를 충족시킬 수 있다. 이러한 하이브리드 마케팅은 협업하는 기업들이 타깃으로 하는 소비자가 유사할수록 더 큰 시너지 효과를 낼 수 있다. 또한 브랜드 파워나 영향력이 낮은 기업·제품보다 높은 기업·제품과 협업하는 것이 상대적으로 더 큰 시너지 효과를 창출할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">49 / 63</div>
+
+<div class="card" id="card49">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3061번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">50.</div>
+    <div class="q-text">다음 중 가격차별 전략과 가장 거리가 먼 사례는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card49', 1, 3)" data-num="1">① 극장에서 조조할인을 실시할 때</li>
+    <li onclick="checkAnswer('card49', 2, 3)" data-num="2">② 10개 이상 구매 시 10% 할인 행사를 할 때</li>
+    <li onclick="checkAnswer('card49', 3, 3)" data-num="3">③ 식료품 가게에서 무 100개를 한정 판매할 때</li>
+    <li onclick="checkAnswer('card49', 4, 3)" data-num="4">④ 전력 수요가 많은 시간대에 전기료를 할증할 때</li>
+    <li onclick="checkAnswer('card49', 5, 3)" data-num="5">⑤ 자동차의 수출품과 내수품의 가격이 다를 때</li>
+    </ul>
+    <div class="answer-result" id="card49-result"></div>
+  </div>
+  <div class="explanation" id="card49-expl">
+    <div class="label">해설</div>
+    <div class="text">가격차별이란 동일한 상품을 구입자에 따라 다른 가격으로 판매하는 것을 의미한다. 가격차별이 성립되기 위해서는 기업은 수요의 가격탄력성을 바탕으로 시장을 구분할 수 있어야 하며 시장 간에 재판매가 불가능해야 한다는 전제조건이 필요하다. 판매 수량에 따른 할인가격 적용은 대표적인 2급 가격차별 사례다. ③은 시장에서 초과 수요가 발생하면 시행하는 한정판매(선착순판매) 제도다.</div>
+  </div>
+</div>
+<div class="page-indicator">50 / 63</div>
+
+<div class="card" id="card50">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3101번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">51.</div>
+    <div class="q-text">제품은 관여도와 브랜드 차이에 따라 아래 그림의 ㉠~㉣ 영역으로 구분할 수 있다. 관여도란 소비자가 특정 제품에 대해 중요하게 생각하는 정도를 의미한다. 아래 그림의 ㉠~㉣에 대한 올바른 설명을 |보기|에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:14.465779500" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:19:48.955117" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card50', 1, 3)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card50', 2, 3)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card50', 3, 3)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card50', 4, 3)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card50', 5, 3)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card50-result"></div>
+  </div>
+  <div class="explanation" id="card50-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠영역은 관여도는 낮지만 브랜드 차이는 높은 영역이다. 이런 영역에 속해 있는 제품군들은 기본적으로 소비자들이 제품 사용에 불만족은 없어도 다양한 변화를 추구하려는 태도를 보인다. 대표적인 사례로 샴푸나 세제류 제품을 들 수 있다. ㉣의 경우는 반대로 관여도는 높지만 브랜드별 차이가 거의 없는 경우이다. 주로 가전제품이 이 영역에 속할 수 있다. 소비자는 제품을 구매할 때 어떤 브랜드를 선택할지 어려움을 느낄 수 있고 구매 후에도 선택에 대한 확신보다는 갈등을 느낄 가능성이 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">51 / 63</div>
+
+<div class="card" id="card51">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3111번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">52.</div>
+    <div class="q-text">다음 중 특정 지역의 선호나 개인의 취향 등을 반영하는 마케팅이 가장 효과적인 시장은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card51', 1, 3)" data-num="1">① 경쟁이 없고 선호가 다양한 시장</li>
+    <li onclick="checkAnswer('card51', 2, 3)" data-num="2">② 경쟁이 없고 선호가 동질적인 시장</li>
+    <li onclick="checkAnswer('card51', 3, 3)" data-num="3">③ 경쟁이 심하고 선호가 분산된 시장</li>
+    <li onclick="checkAnswer('card51', 4, 3)" data-num="4">④ 경쟁이 심하고 선호가 밀집된 시장</li>
+    <li onclick="checkAnswer('card51', 5, 3)" data-num="5">⑤ 경쟁이 심하고 선호가 동질적인 시장</li>
+    </ul>
+    <div class="answer-result" id="card51-result"></div>
+  </div>
+  <div class="explanation" id="card51-expl">
+    <div class="label">해설</div>
+    <div class="text">특정 개인이나 지역의 기호를 만족시키는 제품이나 마케팅 전략을 미시적 마케팅이라고 한다.이러한 마케팅은 과거 고객의 수가 많지 않던 산업재에 제한적으로 사용됐지만, 최근 빅데이터 출현 등 정보기술의 비약적인 발달로 인해 일반 소비재 분야에서도 널리 활용되고 있다. 특히 경쟁이 치열하고 소비자 선호도가 분산된 시장에서 매우 효과적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">52 / 63</div>
+
+<div class="card" id="card52">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3128번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">53.</div>
+    <div class="q-text">고객생애가치란 어떤 소비자가 그의 일생 동안 기업에 얼마만큼의 이익을 가져다주는가를 나타내는 말이다. 아래 마케팅 사례 중 고객생애가치를 높이는 방법으로 적절하지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card52', 1, 1)" data-num="1">① 전환장벽을 낮춘다.</li>
+    <li onclick="checkAnswer('card52', 2, 1)" data-num="2">② 멤버십 혜택을 늘린다.</li>
+    <li onclick="checkAnswer('card52', 3, 1)" data-num="3">③ 소비자상담실을 강화시킨다.</li>
+    <li onclick="checkAnswer('card52', 4, 1)" data-num="4">④ 브랜드 충성도를 제고시킨다.</li>
+    <li onclick="checkAnswer('card52', 5, 1)" data-num="5">⑤ 고객별 맞춤 서비스를 제공한다.</li>
+    </ul>
+    <div class="answer-result" id="card52-result"></div>
+  </div>
+  <div class="explanation" id="card52-expl">
+    <div class="label">해설</div>
+    <div class="text">마케팅에서는 고객의 가치를 고객생애가치라는 관점으로 바라본다. 고객생애가치란 고객 한 명이 특정 제품이나 서비스에 대해 충성고객으로서 존재하는 기간에 기업에 지불하는 이익의 합계를 말한다. 이는 단순히 하나의 제품을 구매한 것의 이익이 아니고 고객 한 명이 동일한 기업의 제품을 일생동안 구매함으로써 기업에 만들어 주는 이익의 총합을 의미한다. 따라서 고객생애가치를 높이기 위해서는 고객이 경쟁사로 옮겨가지 못하도록 전환장벽을 높여야 한다. 전환장벽은 고객이 경쟁사 제품으로 쉽게 전환하지 못하게 하는 유ㆍ무형의 장벽이다. 강력한 브랜드, 특출난 기술 등이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">53 / 63</div>
+
+<div class="card" id="card53">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3181번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">54.</div>
+    <div class="q-text">영화나 드라마에 상품을 노출시키는 PPL광고가 마케팅의 주요 수단으로 떠오르고 있다. PPL광고의 장점으로 옳은 것을 &lt;보기&gt;에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:38:32.801819" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card53', 1, 1)" data-num="1">① ㉠,㉡</li>
+    <li onclick="checkAnswer('card53', 2, 1)" data-num="2">② ㉠,㉢</li>
+    <li onclick="checkAnswer('card53', 3, 1)" data-num="3">③ ㉡,㉢</li>
+    <li onclick="checkAnswer('card53', 4, 1)" data-num="4">④ ㉡,㉣</li>
+    <li onclick="checkAnswer('card53', 5, 1)" data-num="5">⑤ ㉢,㉣</li>
+    </ul>
+    <div class="answer-result" id="card53-result"></div>
+  </div>
+  <div class="explanation" id="card53-expl">
+    <div class="label">해설</div>
+    <div class="text">기생충을 주제로 했던 흥행작 영화 &#39;연가시&#39;에서는 실제 존재하는 기업과 제품이 영화의 중요한 요소로 등장해 화제가 됐다. 최근 드라마나 영화를 보면 이처럼 특정 제품이 여과 없이 나오는 것을 종종 볼 수 있는데, 이같이 영화나 드라마 속에 특정 제품을 등장시켜 홍보하는 것을 PPL(Product in Placement)이라고 한다. 기업은 협찬을 대가로 방송이나 영화 속에 자사의 제품을 홍보할 수 있는 것이다. 공공재 성격의 일반 TV에서는 PPL에 제약이 있다. 일반 방송 프로그램에서 PPL은 전체 방송시간의 5%, 전체 화면의 4분의 1 이하로만 허용된다. 하지만 영화는 공공재가 아니기 때문에 PPL의 정도가 더 노골적이다. 단순 이미지 제공을 넘어 실명 제품이 노출되거나 극중 주요 소품으로 등장하기도 한다. PPL은 크게 현물을 협찬해 제품을 노출시키는 방식과 제작비를 지원하는 대신 브랜드를 노출시키는 방식 두 가지로 이뤄진다. 정확한 광고 효과를 계산하기는 어렵지만 PPL이 작품 속에 잘 녹아들면 보는 사람에게 해당 기업 이미지를 좋게 하거나 협찬한 제품을 널리 인식시키는 장점이 있다. 하지만 지나친 PPL은 오히려 작품 감상을 방해해 제품에 대한 좋지 않은 인식을 심을 수 있는 단점도 존재한다. 따라서 그동안 PPL은 작품 흐름에 방해가 되지 않을 정도로만 협찬 제품을 노출하거나 좋은 이미지를 심어줄 수 있는 작품에만 이뤄졌다. 하지만 최근에는 노골적으로 브랜드 실명을 노출하거나 나쁜 이미지를 심을 수 있는 작품에도 협찬하는 등 그 정도가 과감해지고 있다. 영화 &#39;연가시&#39;에서 악덕 기업으로 등장하는 제약사가 바로 그와 같은 사례다. PPL이 주목받는 이유는 자연스러운 브랜드 노출 효과에 있다. TV광고처럼 원하는 시간에 직접적으로 전하고자 하는 메시지를 설명하진 않지만 극중 이야기로 자연스레 다가갈 수 있어서 소비자에게 부담감 없이 브랜드를 인식시킬 수 있다. 또 비용도 TV광고보다 상대적으로 저렴하다. 더불어 해당 드라마나 영화가 흥행하게 되면 덩달아 PPL 제품 인지도가 상승해 매출 상승에 도움이 된다. 영화 E.T. 속 허쉬 초콜릿이 대표적인 사례다. 영화에서 E.T.가 허쉬 초코볼을 먹는 장면이 있는데, 영화가 크게 성공하자 이 제품 판매량도 크게 상승했다.</div>
+  </div>
+</div>
+<div class="page-indicator">54 / 63</div>
+
+<div class="card" id="card54">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3193번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">55.</div>
+    <div class="q-text">제품이나 서비스에 대한 신뢰성 있는 다양한 정보들을 공개해 소비자들이 구매할 때 참고할 수 있도록 도와주는 정보지는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card54', 1, 5)" data-num="1">① 바이어페이퍼(Buyer Paper)</li>
+    <li onclick="checkAnswer('card54', 2, 5)" data-num="2">② 바이어리포트(Buyer Report)</li>
+    <li onclick="checkAnswer('card54', 3, 5)" data-num="3">③ 컨슈머페이퍼(Consumer Paper)</li>
+    <li onclick="checkAnswer('card54', 4, 5)" data-num="4">④ 컨슈머아티클(Consumer Article)</li>
+    <li onclick="checkAnswer('card54', 5, 5)" data-num="5">⑤ 컨슈머리포트(Consumer Report)</li>
+    </ul>
+    <div class="answer-result" id="card54-result"></div>
+  </div>
+  <div class="explanation" id="card54-expl">
+    <div class="label">해설</div>
+    <div class="text">정보기술의 발달로 인해 소비자들은 이제 언제 어디서나 인터넷을 통해 구매하고자 하는 제품에 관한 정보를 검색하는 것이 가능해졌다. 하지만 제품 정보가 많아졌다고 해서 구매가 편리해진 것은 아니다. 인터넷이 발달함에 따라 가격비교, 사용 후기, 파워블로거, SNS 등 수많은 정보 매개체가 등장했지만 소비자 구매활동은 점점 더 어려워지고 있다. 이는 인터넷을 통해 제공받는 제품 정보가 매우 주관적이거나 특정 기업 후원 마케팅 활동일 수 있어 정보 신뢰성에 의심이 갈 때가 많기 때문이다. 그래서 공신력 있는 기관이 공정하고 정확한 실험을 바탕으로 제공하는 정보를 얻고 싶어 하는 소비자 요구가 많다. &#39;컨슈머리포트(Consumer Report)&#39;가 등장하고 높은 호응을 얻는 이유다. 미국 영국 독일 등 주요 국가에서는 소비자들이 제품이나 서비스를 구매할 때 참고할 수 있는 각종 정보들이 공개적으로 나오고 있다. 그중에서도 가장 대표적인 것이 미국 컨슈머리포트다. 컨슈머리포트는 1936년 미국 비영리단체인 소비자연맹이 창간했고 구독료와 기부금만으로 운영된다. 연 29달러인 컨슈머리포트 월간지는 연간 구독자가 410만명에 달하고 30달러인 웹은 회원이 330만명에 달한다. 컨슈머리포트는 외부광고를 받지 않고 제품이나 서비스 샘플을 제공받지 않으며, 기업이 평가 결과를 광고에 이용할 수 없도록 한 이 세 가지 원칙을 지키면서 철저한 독립성과 객관성, 공정성을 유지하고 있다. 이것이 컨슈머리포트가 탄탄한 독자층과 권위를 얻을 수 있었던 이유다. 정보의 불균형(비대칭성)은 시장에 질 나쁜 제품이 넘쳐나게 하는 역선택 문제를 가져오고 궁극적으로 시장실패를 초래한다. 이러한 문제점을 해결하기 위해서는 믿을 수 있는 중개인이 중요하다. 예를 들어 중고차 시장에서 신뢰성 있는 자동차 전문가가 소비자와 판매자 사이를 중개해 둘 간에 존재하는 정보 불균형을 해소하고 합리적인 가격을 산출하듯이 컨슈머리포트는 바로 그런 중개인 기능을 하는 것이다. 우리나라에서도 지난 3월 21일 공정거래위원회와 한국소비자원이 미국 컨슈머리포트를 벤치마킹한 &#39;K-컨슈머리포트&#39;를 출범시켰다.</div>
+  </div>
+</div>
+<div class="page-indicator">55 / 63</div>
+
+<div class="card" id="card55">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3235번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">56.</div>
+    <div class="q-text">데이터베이스 마케팅에 관한 설명으로 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card55', 1, 3)" data-num="1">① 마케팅 기획의 실행에 대한 정확한 측정과 통제를 가능하게 한다.</li>
+    <li onclick="checkAnswer('card55', 2, 3)" data-num="2">② 시장 세분화의 정확도를 향상하여 마케팅 믹스를 결정함에 있어서 어려움을 경감시켜준다.</li>
+    <li onclick="checkAnswer('card55', 3, 3)" data-num="3">③ 인터넷, 모바일 등 IT의 발전은 데이터베이스 마케팅의 고객에 대한 정확한 이해를 방해한다.</li>
+    <li onclick="checkAnswer('card55', 4, 3)" data-num="4">④ 데이터베이스 마케팅의 목적 중 하나는 고객과의 관계 구축을 통한 고객 평생가치의 극대화이다.</li>
+    <li onclick="checkAnswer('card55', 5, 3)" data-num="5">⑤ 고객 특성을 실제 구매행동과 연결시킴으로써 과학적인 분석을 위한 시장모형을 원활하게 한다.</li>
+    </ul>
+    <div class="answer-result" id="card55-result"></div>
+  </div>
+  <div class="explanation" id="card55-expl">
+    <div class="label">해설</div>
+    <div class="text">데이터베이스 마케팅이란 고객과의 거래 및 의사 소통을 원활하게 하기 위해 고객, 제품, 원료 공급자, 유통업자 등에 대한 정보를 체계적으로 수집, 보관, 관리하고 이를 마케팅 의사결정에 활용하는 것이다. 데이터베이스 마케팅의 목적으로는 고객과의 관계 구축을 통한 고객 평생가치의 극대화, 새로운 유통채널 및 서비스 수행체제의 구축, 장기 전략의 수립, 마케팅 리서치의 자동화, 매출 증가, 비용 절감 등을 들 수 있다. 인터넷, 모바일 커뮤니케이션 등의 IT 발전은 데이터베이스 마케팅의 고객에 대한 보다 정확한 이해를 가능하게 하여 마케팅의 효율성을 높이는 데 공헌하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">56 / 63</div>
+
+<div class="card" id="card56">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3251번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">57.</div>
+    <div class="q-text">다음 중 마케팅기법과 통계모형이 가장 부적절하게 연결된 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card56', 1, 5)" data-num="1">① 시장 세분화-군집 분석(cluster analysis)</li>
+    <li onclick="checkAnswer('card56', 2, 5)" data-num="2">② 포지셔닝(positioning)-다차원 척도법(multidimensional scaling)</li>
+    <li onclick="checkAnswer('card56', 3, 5)" data-num="3">③ 브랜드 선택 모형-로짓 모형(logit model)</li>
+    <li onclick="checkAnswer('card56', 4, 5)" data-num="4">④ 제품 구성 속성의 효용 분석-컨조인트 분석(conjoint analysis)</li>
+    <li onclick="checkAnswer('card56', 5, 5)" data-num="5">⑤ 표적고객 선정-해저드 모형(hazard model)</li>
+    </ul>
+    <div class="answer-result" id="card56-result"></div>
+  </div>
+  <div class="explanation" id="card56-expl">
+    <div class="label">해설</div>
+    <div class="text">마케팅 연구자는 의사결정을 보다 과학적으로 수행하기 위해 다양한 통계모형을 활용한다. 대표적인 것이 시장 세분화, 포지셔닝, 브랜드 선택 모형, 효용 분석, 해저드 모형 등이다. 시장 세분화란 표적시장 고객을 몇 개의 유사한 고객집단으로 분류하는 작업이다. 세분화의 간단한 예로 고객을 남성과 여성 두 집단으로 나누는 것을 들 수 있다. 군집 분석(cluster analysis)은 이런 시장 세분화 작업을 보다 과학적으로 접근하는 데 사용되는 대표적인 통계기법이다. 포지셔닝이란 경쟁사 대비 자사 브랜드 위치를 결정하는 일이다. 소비자는 보통 제품을 구매할 때마다 각 대안을 평가하진 않는다고 한다. 구매 의사결정을 단순화하기 위해 각 제품을 2~3차원상 점으로 표시한 포지셔닝 지도(positioning map) 또는 인지 지도(perceptual map)를 기억 속에 그려 놓는다. 소비자 머릿속의 포지셔닝 지도를 도출하기 위해 가장 널리 쓰이는 통계적 기법이 다차원 척도법(MDSㆍmultidimensional scaling)이다. 브랜드 선택 모형은 소비자가 주어진 대안 중 어떤 브랜드를 구매할 것인지 예측하는 모형이다. 대부분 브랜드 선택 모형의 경우 소비자는 자신의 효용을 극대화하는 대안을 선택한다는 &#39;합리적 소비자&#39;를 가정하고 있다. 로짓(logit) 모형은 브랜드 선택과 같이 종속변수가 범주형인 경우 널리 사용되는 통계적 모형이다. 소비자의 효용 분석도 중요하다. 컨조인트 분석법(conjoint analysis)은 각 속성의 효용, 즉 부분가치(part-worth)를 도출하는 데 널리 쓰이는 통계적 기법이다. 해저드 모형(hazard model)은 구매 시점이나 고객이탈 시점 등을 예측하는 데 사용되는 통계적 기법으로, 표적고객 선택과 특별한 관계는 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">57 / 63</div>
+
+<div class="card" id="card57">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3252번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">58.</div>
+    <div class="q-text">소비자가 어떤 브랜드가 존재함을 인지하고 구매하기까지의 과정을 연구한 이론으로 &#39;아이다&#39; 모형이 있다. 다음 중 &#39;아이다&#39; 모형의 구성요소와 순서를 바르게 나열한 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card57', 1, 1)" data-num="1">① 인식 또는 주의-관심-욕구-행위</li>
+    <li onclick="checkAnswer('card57', 2, 1)" data-num="2">② 인식 또는 주의-욕구-관심-행위</li>
+    <li onclick="checkAnswer('card57', 3, 1)" data-num="3">③ 관심-인식 또는 주의-욕구-행위</li>
+    <li onclick="checkAnswer('card57', 4, 1)" data-num="4">④ 관심-욕구-인식 또는 주의-행위</li>
+    <li onclick="checkAnswer('card57', 5, 1)" data-num="5">⑤ 욕구-관심-인식 또는 주의-행위</li>
+    </ul>
+    <div class="answer-result" id="card57-result"></div>
+  </div>
+  <div class="explanation" id="card57-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 광고를 통해 판매를 늘리려고 노력한다. 그러나 아무리 치밀하고 훌륭하게 집행한 광고라도 항상 기대한 만큼의 매출증대 효과를 내는 것은 아니다. 광고는 최종 판매에 영향을 미치는 여러 마케팅 요소 중 하나이기 때문이다. 즉 성공적인 광고 캠페인을 수행한 경우라도 경쟁사가 가격인하를 단행하거나 엄청난 물량의 대응 광고를 한다면 판매가 오히려 감소할 수도 있다는 것이다. 그러므로 광고 목표를 설정하거나 광고 효과를 평가하는 데 있어 최종 판매액만을 사용하는 것은 바람직하지 않다. 소비자는 광고를 처음 보고 최종 구매를 하는 시점까지 인지, 태도, 구매의도 등 여러 심리적인 단계를 거친다. 그러므로 보다 순수한 광고효과를 평가하기 위해선 이런 중간단계의 심리적 변화를 측정하는 것이 필요하다. 광고가 구매라는 고객 반응을 유도할 때까지의 과정을 연구한 몇몇 이론들이 있다. 가장 오래된 모형은 20세기 초 스트롱(Strong)이 제시한 아이다(AIDA) 모형이다. 광고에 처음 노출된 소비자는 주의(attention), 관심(interest), 욕구(desire), 행위(action)의 네 단계를 거쳐 제품을 구매한다고 스트롱은 주장했다. 즉 성공적인 광고는 소비자 주의를 집중시키고 그들의 관심을 유발해야 한다. 또한 광고는 제품ㆍ서비스의 구매 욕구를 자극해야 하며 실제로 구매가 이뤄지도록 유도해야 한다. 아이다 모형으로부터 우린 광고효과를 구매 척도만으로 측정하는 것보다 구매 전 여러 단계에서 관측할 수 있는 인지, 태도, 구매의도를 병행해 측정할 필요가 있음을 알 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">58 / 63</div>
+
+<div class="card" id="card58">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3274번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">59.</div>
+    <div class="q-text">제품 수명주기 상 D구간에 접어든 산업에서의 상황에 대한 설명으로 가장 적절하지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:26.625994600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card58', 1, 4)" data-num="1">① 투자를 중단하고 비용은 최소화하여 현금 유입을 극대화하는 &#39;수확전략&#39;을 추구하는 기업들이 늘어난다.</li>
+    <li onclick="checkAnswer('card58', 2, 4)" data-num="2">② 산업 전체의 매출액이 감소하기 때문에 신규 진입보다는 인수·합병(M&amp;A)이 활발하게 일어난다.</li>
+    <li onclick="checkAnswer('card58', 3, 4)" data-num="3">③ 지배적인 시장점유율을 갖고 있는 기업은 일시적 가격 인하 등을 통해 경쟁자들을 무너뜨 리는 &#39;선도전략&#39;을 구사할 수 있다.</li>
+    <li onclick="checkAnswer('card58', 4, 4)" data-num="4">④ 일반적으로 철수 장벽이 낮을수록 이 단계에 있는 기업들에는 더 불리하다.</li>
+    <li onclick="checkAnswer('card58', 5, 4)" data-num="5">⑤ 글로벌 관점에서 보면 이 단계에 이른 제품의 생산은 후발개도국이 주로 담당한다.</li>
+    </ul>
+    <div class="answer-result" id="card58-result"></div>
+  </div>
+  <div class="explanation" id="card58-expl">
+    <div class="label">해설</div>
+    <div class="text">제품에 대한 수요가 도입기, 성장기, 성숙기를 지나 쇠퇴기에 접어든 소위 &#39;사양산업&#39;에서의 시장 상황을 묻는 문제. 사양산업에서는 제품에 대한 수요가 포화상태에 이른 만큼 기업들이 신규 투자보다는 비용 절감에 치중하고, 각기 강점을 갖고 있는 시장에서 매출을 최대한 올려 그동안의 투자로부터 현금을 수확하려고 시도한다. 사양산업에 있을지라도 고정자산 처분 애로, 신규 사업 발굴 실패, 수직 계열화, 경영자의 집착 등으로 기업들이 쉽게 철수하지 못하는 경우가 종종 있다. 이런 철수 장벽이 높을수록 낮은 성과에도 불구하고 할 수 없이 남아 있는 기업들 간에 이전투구가 벌어질 가능성이 높아진다.</div>
+  </div>
+</div>
+<div class="page-indicator">59 / 63</div>
+
+<div class="card" id="card59">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3279번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">60.</div>
+    <div class="q-text">마케팅 연구자가 소비자에게서 자료를 수집하는 방법으로 질문법과 관찰법이 있다. 다음 설명 중 가장 옳지 않은 것을 고르면?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card59', 1, 4)" data-num="1">① 관찰법은 소비자에게 묻지 않고 실제 행위를 측정하기 때문에 취득 정보의 왜곡(bias) 가능성이 낮다.</li>
+    <li onclick="checkAnswer('card59', 2, 4)" data-num="2">② 소비자의 웹서핑 행태를 도출하기 위해 웹 로그파일을 분석하는 방법이 관찰법 중 한 예라 할 수 있다.</li>
+    <li onclick="checkAnswer('card59', 3, 4)" data-num="3">③ 관찰법은 관측된 행위의 이유를 설명하기 어려운 때가 많다.</li>
+    <li onclick="checkAnswer('card59', 4, 4)" data-num="4">④ 관찰법은 질문법에 비해 정보 수집에 보다 적은 노력과 시간이 소요된다.</li>
+    <li onclick="checkAnswer('card59', 5, 4)" data-num="5">⑤ 관찰법은 종종 소비자 동의 없이 자료를 수집하기 때문에 개인 프라이버시 침해 등 법적ㆍ윤리적 문제를 야기할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card59-result"></div>
+  </div>
+  <div class="explanation" id="card59-expl">
+    <div class="label">해설</div>
+    <div class="text">질문법은 설문지나 면접을 통해 소비자에게 직접 질문을 하여 자료를 수집하는 방법이다. 반면 관찰법은 소비자 행위를 관찰하고 기록함으로써 정보를 수집하는 방법이다. 관찰법의 최대 장점은 소비자의 실제 행위를 측정하기 때문에 취득된 정보가 보다 정확하다는 점이다. 관찰법의 단점으로는 종종 관측된 행위의 이유를 알기 어렵다는 점이다. 예를 들어 어떤 소비자가 특정 브랜드의 요구르트를 구매했을 때 우리는 소비자 자신이 그 브랜드를 좋아해서 구매했는지 아니면 다른 가족 구성원을 위해 구매했는지 알 수 없다. 반면 질문법을 통하면 이와 같은 정보를 손쉽게 얻을 수 있다. 정보 수집에 많은 노력과 시간이 소요된다는 점 역시 관찰법의 단점으로 지적할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">60 / 63</div>
+
+<div class="card" id="card60">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3292번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">61.</div>
+    <div class="q-text">다음 중 기업들이 소비자 감성을 파고들어 이름만 들어도 서비스나 사용법을 알 수 있도록 하는 마케팅 기법을 고르면?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card60', 1, 4)" data-num="1">① 니치 브랜딩(niche branding)</li>
+    <li onclick="checkAnswer('card60', 2, 4)" data-num="2">② 이미지 메이킹(image making)</li>
+    <li onclick="checkAnswer('card60', 3, 4)" data-num="3">③ 스토리 디자인(story design)</li>
+    <li onclick="checkAnswer('card60', 4, 4)" data-num="4">④ 스토리텔링(storytelling)</li>
+    <li onclick="checkAnswer('card60', 5, 4)" data-num="5">⑤ 브랜드 타게팅(brand targeting)</li>
+    </ul>
+    <div class="answer-result" id="card60-result"></div>
+  </div>
+  <div class="explanation" id="card60-expl">
+    <div class="label">해설</div>
+    <div class="text">스토리텔링 마케팅은 제품 특징을 소비자와 대화하듯이 풀어내거나 이름만 들어도 사용법을 알 수 있도록 하는 기법이다. 단순한 메시지보다 이야기를 잘 기억하는 사람 뇌 구조를 공략한다. 게다가 이야기는 감성을 파고들어 소비자에게 친근하게 접근한다.</div>
+  </div>
+</div>
+<div class="page-indicator">61 / 63</div>
+
+<div class="card" id="card61">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3295번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">62.</div>
+    <div class="q-text">다음은 브랜드 확장(brand extension)과 관련된 설명이다. 그 설명으로 가장 부적절한 항목을 선택하라.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card61', 1, 5)" data-num="1">① 브랜드 확장의 예로 P&amp;G가 아이보리 비누를 확장해 아이보리 세탁제라는 신제품을 도입한 사례를 들 수 있다.</li>
+    <li onclick="checkAnswer('card61', 2, 5)" data-num="2">② 인지도가 높은 모(母)브랜드를 활용해 확장 제품의 광고비용을 절감할 수 있다.</li>
+    <li onclick="checkAnswer('card61', 3, 5)" data-num="3">③ 너무 많은 제품으로 확장하는 경우 모(母)브랜드의 이미지가 혼란스러워질 수 있다.</li>
+    <li onclick="checkAnswer('card61', 4, 5)" data-num="4">④ 확장 브랜드가 실패한 경우 모(母)브랜드의 명성이 손상될 수 있다.</li>
+    <li onclick="checkAnswer('card61', 5, 5)" data-num="5">⑤ 모(母)브랜드와 확장하려는 제품 범주와의 연관성이 낮을수록 브랜드 확장 성공 가능성이 높아진다.</li>
+    </ul>
+    <div class="answer-result" id="card61-result"></div>
+  </div>
+  <div class="explanation" id="card61-expl">
+    <div class="label">해설</div>
+    <div class="text">브랜드 확장(brand extension)이란 기존의 성공적인 상품명을 새로운 제품 범주의 신제품 상품명에 사용하는 마케팅 전략이다. 프록터앤드갬블(P&amp;G)이 아이보리 비누를 확장해 아이보리 세탁제라는 신제품을 도입하는 경우가 그 예다. 새로운 브랜드를 도입하는 데는 막대한 마케팅 투자가 필요하다. 브랜드 확장을 통해 투자비용을 최소화하면서 신제품을 소비자에게 신속하게 인식시킬 수 있다. 그러나 브랜드 확장에는 위험이 따른다. 브랜드 확장이 실패하면 동일한 상품명을 가진 다른 제품에 대한 소비자의 태도에도 부정적 영향을 준다. 또 너무 많은 제품으로 확장하는 경우 모(母)브랜드 이미지가 혼란스러워질 수 있다는 점을 고려해야 한다. 브랜드 확장을 할 때는 모(母)브랜드와 확장하려는 제품 범주와의 연관성을 조사해야 한다. 예컨대 소니(SONY)라는 브랜드는 하이테크 이미지를 갖고 있기 때문에 소니 우유로의 브랜드 확장은 바람직하지 않다는 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">62 / 63</div>
+
+<div class="card" id="card62">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3296번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">63.</div>
+    <div class="q-text">다음 수직적 마케팅 시스템(vertical marketing system VMS)의 형태 중 채널 간 지배력 및 조정능력이 가장 강력한 형태는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card62', 1, 1)" data-num="1">① 직영 수직적 마케팅 시스템(corporate VMS)</li>
+    <li onclick="checkAnswer('card62', 2, 1)" data-num="2">② 계약적 수직적 마케팅 시스템(contractual VMS)</li>
+    <li onclick="checkAnswer('card62', 3, 1)" data-num="3">③ 지배적 수직적 마케팅 시스템(administered VMS)</li>
+    <li onclick="checkAnswer('card62', 4, 1)" data-num="4">④ 프랜차이즈 수직적 마케팅 시스템(franchise VMS)</li>
+    <li onclick="checkAnswer('card62', 5, 1)" data-num="5">⑤ 동업조합형 수직적 마케팅 시스템(cooperative VMS)</li>
+    </ul>
+    <div class="answer-result" id="card62-result"></div>
+  </div>
+  <div class="explanation" id="card62-expl">
+    <div class="label">해설</div>
+    <div class="text">제조업체, 도매상, 소매상 등 전통적 유통 채널은 채널 전체의 성과에는 별로 관심이 없고 자신의 이익 추구에만 관심을 갖고 있는 독립적 채널 구성원의 집합이었다. 전통적 채널에서는 각각의 채널 구성원은 자신만의 이익을 추구하기 때문에 채널 간 갈등이 발생한 경우 갈등을 해결할 방법이 없었다. 전통적 채널의 이런 채널 간 갈등을 해결할 목적으로 등장한 채널이 수직적 마케팅 시스템(vertical marketing system : VMS)이다. VMS는 하나의 통합된 시스템의 역할을 하는 생산자, 도매상, 소매상으로 구성돼 있다. VMS가 전통적 채널보다 성과가 좋은 이유는 채널 간 갈등을 조정할 수 있는 수단이 존재하기 때문이다. VMS에서는 채널을 구성하는 모든 구성원의 통합 이익을 극대화하는 것이 우선이고, 그 결과 전체 파이를 키우는 의사결정을 내리게 된다는 것이다. VMS에는 직영(corporate) VMS, 계약적(contractual) VMS, 지배적(administered) VMS의 세 종류가 있다. 직영 VMS는 한 채널 구성원이 다른 채널 구성원을 소유하는 경우이고, 계약적 VMS는 프랜차이즈와 같이 채널 구성원 간 계약을 체결하는 경우이며, 지배적 VMS는 한 채널 구성원이 다른 채널 구성원에게 시장지배력을 행사하는 경우다. 이 중 가장 강력한 조정기능을 갖는 VMS는 직영, 계약적, 지배적 VMS 순이다.</div>
+  </div>
+</div>
+<div class="page-indicator">63 / 63</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>

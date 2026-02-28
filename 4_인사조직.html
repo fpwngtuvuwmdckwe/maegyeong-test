@@ -1,0 +1,1808 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 인사조직(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">인사조직(마추다) · 총 63문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 35번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">다음은 다수의 프로젝트가 가능하도록 서로 다른 기능별 부문의 전문가들을 할당하는 매트릭스 형태의 조직구조다. 이 조직구조의 특성에 대한 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:07.256823400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 2)" data-num="1">① 기능부서 간 유기적인 협조가 이루어져 조직의 운영 및 문제해결에 도움이 된다.</li>
+    <li onclick="checkAnswer('card0', 2, 2)" data-num="2">② 보고의 이원화로 갈등이 줄어들고 일반적인 조직형태보다 운영 비용이 적게 든다.</li>
+    <li onclick="checkAnswer('card0', 3, 2)" data-num="3">③ 조직이 여러 개의 복잡하고 상호의존적인 활동을 해야 할 경우 조정을 원활하게 할 수 있다.</li>
+    <li onclick="checkAnswer('card0', 4, 2)" data-num="4">④ 인적 자원을 효율적으로 사용할 수 있고, 시장의 새로운 변화에 융통성 있게 대처할 수 있다.</li>
+    <li onclick="checkAnswer('card0', 5, 2)" data-num="5">⑤ 각 부서의 구성원들이 자기부서의 목표를 기업목표보다 더 중요하게 여기는 경향을 줄일 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">매트릭스 조직은 보고체계의 이원화로 인하여 조직 내 갈등이 발생할 가능성이 크고, 일반적인 조직형태보다 운영비용이 많이 드는 단점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 63</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 46번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">보기는 기업 조직의 분권화와 집권화에 대한 제프리 무어(Geffrey A. Moore)의 주장이다. 이와 관련한 각 물음에 답하시오. 보기 내용을 통해 더 경쟁우위가 있다고 주장되는 조직형태와 그 이유를 서로 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:09.636958700" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:09.944695400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 5)" data-num="1">① (가) - ㉠</li>
+    <li onclick="checkAnswer('card1', 2, 5)" data-num="2">② (가) - ㉡</li>
+    <li onclick="checkAnswer('card1', 3, 5)" data-num="3">③ (가) - ㉢</li>
+    <li onclick="checkAnswer('card1', 4, 5)" data-num="4">④ (나) - ㉠</li>
+    <li onclick="checkAnswer('card1', 5, 5)" data-num="5">⑤ (나) - ㉡</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">제프리 무어는 공의 표면적과 부피의 관계를 예로 들며 분권조직의 경쟁력을 말하고 있다. 고객, 파트너 등과의 커뮤니케이션을 원활히 하는 조직구조의 중요성을 강조한다.</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 63</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 47번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">보기는 기업 조직의 분권화와 집권화에 대한 제프리 무어(Geffrey A. Moore)의 주장이다. 이와 관련한 각 물음에 답하시오. 위와 같은 조직형태에 유리하게 작용하는 상황으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:10.186741800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 2)" data-num="1">① 의사결정의 중요도가 낮을수록</li>
+    <li onclick="checkAnswer('card2', 2, 2)" data-num="2">② 조직의 정책에 일관성이 요구될수록</li>
+    <li onclick="checkAnswer('card2', 3, 2)" data-num="3">③ 반복적이고 정형적인 업무가 많을수록</li>
+    <li onclick="checkAnswer('card2', 4, 2)" data-num="4">④ 관리자를 양성하고자 하는 기업일수록</li>
+    <li onclick="checkAnswer('card2', 5, 2)" data-num="5">⑤ 업무특성이 동적이고 유동성이 높을수록</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">의사결정의 중요성이 높고, 높은 일관성이 요구될 때 분권적보다는 집권적이 효과적이다. 분권화 조직은 업무의 특성이 유동적이고, 반복적 정형적인 의사결정일수록 유리하고 관리자들을 양성하는 데 효과적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 63</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 48번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">다음은 ‘허시와 블랜차드’의 상황적 리더십에 대한 그림이다. 그림을 보고 물음에 답하시오. [수정사항 : 참여형은 &#39;지원형&#39;, 설득형은 &#39;지도형&#39;으로] 위 그림을 통해 알 수 있는 내용을 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:10.447134400" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:10.764199800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 2)" data-num="1">① ㉠</li>
+    <li onclick="checkAnswer('card3', 2, 2)" data-num="2">② ㉡</li>
+    <li onclick="checkAnswer('card3', 3, 2)" data-num="3">③ ㉠, ㉢</li>
+    <li onclick="checkAnswer('card3', 4, 2)" data-num="4">④ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card3', 5, 2)" data-num="5">⑤ ㉠, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">리더가 처한 상황을 부하들의 능력과 의지에 따른 성숙도로 구분하였다. 이 이론은 성과와는 거리가 멀다. 부하의 능력이 높은 수준에서는 부하의 의지에 따라 참여형과 위임형의 스타일이 효과적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 63</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 49번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">다음은 웨스턴 일렉트릭(Western Electric) 사의 한 공장에서의 실험 장면이다. 이 사례의 시사점을 가장 잘 설명한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:11.049368900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 3)" data-num="1">① 성과에 근거한 보상체계(성과급제 등)를 설계하고 시행해야 한다.</li>
+    <li onclick="checkAnswer('card4', 2, 3)" data-num="2">② 불필요한 동작을 제거하기 위하여 동작 및 시간을 과학적으로 연구해야 한다.</li>
+    <li onclick="checkAnswer('card4', 3, 3)" data-num="3">③ 각 종업원의 심리적·감정적 요인이 생산에 중요한 변수라는 것을 알 수 있다.</li>
+    <li onclick="checkAnswer('card4', 4, 3)" data-num="4">④ 각 종업원이 능력을 최대한 발휘할 수 있게 훈련시키는 것이 생산성 향상에 중요하다.</li>
+    <li onclick="checkAnswer('card4', 5, 3)" data-num="5">⑤ 종업원 각자가 능력을 최대한 발휘할 수 있게 감독자가 지원할 수 있도록 감독자를 훈련시켜야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">작업능률에 크게 영향을 미치는 것은 노동시간, 휴식시간 등과 같은 물리적 작업보다는 집단에 대한 소속감, 자기 표현의 기회와 같은 심리적·감정적 요인이 더 크게 작용한다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 63</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 103번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">개인 본연의 직무는 아니지만 전반적인 조직 성과를 높이는 데 기여하는 업무 외적 행동을 조직시민행동(organizational citizenship behavior)이라고 한다. 다음 중 팀의 성과에 도움이 될 수 있는 조직시민행동의 유형으로 보기 가장 어려운 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 3)" data-num="1">① 퇴근 후 신입사원에게 업계 현황을 가르쳐 주기</li>
+    <li onclick="checkAnswer('card5', 2, 3)" data-num="2">② 점심시간에 일찍 들어와서 부서로 걸려온 전화 받기</li>
+    <li onclick="checkAnswer('card5', 3, 3)" data-num="3">③ 체력 단련을 위해 사내 산악 동호회에 참여하기</li>
+    <li onclick="checkAnswer('card5', 4, 3)" data-num="4">④ 옆 동네 사는 동료를 퇴근 길에 내 차로 데려다 주기</li>
+    <li onclick="checkAnswer('card5', 5, 3)" data-num="5">⑤ 주변 사람들에게 자신의 직장이나 팀에 대해 좋은 이야기를 들려주기</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">데니스 오건 교수가 처음 사용한 용어인 ‘조직시민행동’은 직무기술서 상에 명시되어 있지는 않지만 양심적인 조직 구성원으로서 타인에 대한 배려와 조직에 대한 애정에 기반을 둔 시민의식의 자발적 발현을 통해 궁극적으로 조직 성과 제고에 기여하는 행동이다. 산악 동호회 활동을 통한 체력 단련이나 친목 도모는 조직에 대한 기여보다는 개인적인 취미를 추구하는 것에 훨씬 가깝기 때문에 조직시민행동으로 보기 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 63</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 104번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 성과에 기반을 둔 보상제도를 강화하기 위해 박 사장이 직원들의 보너스 결정 시 꼭 고려해야 할 요인으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:19.384698600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 3)" data-num="1">① 회사의 사업 성과</li>
+    <li onclick="checkAnswer('card6', 2, 3)" data-num="2">② 팀별 성과 평가 결과</li>
+    <li onclick="checkAnswer('card6', 3, 3)" data-num="3">③ 직원 개인의 근속 기간</li>
+    <li onclick="checkAnswer('card6', 4, 3)" data-num="4">④ 직원 개인의 평가 점수</li>
+    <li onclick="checkAnswer('card6', 5, 3)" data-num="5">⑤ 사업부문별 성과 평가 결과</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">성과에 기반을 둔 보상제도는 근무 연한에 따라서 일률적으로 보상수준이 결정되는 기존 보상제도와는 달리 직원 개인 및 소속 팀이나 부서, 전체 회사의 성과 수준에 따라 받게 되는 보상 정도가 결정된다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 63</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 105번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 박 사장이 컨설턴트의 조언을 받아들여 위 사례의 밑줄 친 내용의 제도를 도입하고 이 효과를 높이기 위해 성과목표를 설정하는 과정에서 꼭 고려해야 할 사항으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:19.693846900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 4)" data-num="1">① 성과목표는 구체적이어야 한다.</li>
+    <li onclick="checkAnswer('card7', 2, 4)" data-num="2">② 성과목표는 달성 가능한 것이어야 한다.</li>
+    <li onclick="checkAnswer('card7', 3, 4)" data-num="3">③ 성과목표는 측정할 수 있는 것이어야 한다.</li>
+    <li onclick="checkAnswer('card7', 4, 4)" data-num="4">④ 성과목표는 결과보다 과정에 중점을 두어야 한다.</li>
+    <li onclick="checkAnswer('card7', 5, 4)" data-num="5">⑤ 성과목표는 구체적인 마감기한이 있어야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">많은 기업에서 성과관리에 사용하는 성과목표는 적절하게 사용하면 다양한 이점이 있다. 연구결과에 따르면, 성과목표는 업무에 대한 집중도를 높이고 목표달성을 위한 노력을 강화해 준다. 또한 목표달성을 위한 업무전략과 실행전략 개발을 촉진하고, 장애물에 직면했을 때도 더 강한 집념을 가지도록 하는 역할을 한다. 성과관리에 이처럼 긍정적인 영향을 미치는 성과목표는 다음의 SMART 조건을 충족시켜야 한다. 구체적(specific), 측정가능(measurable), 달성가능(attainable), 결과 지향적(results oriented), 기한설정(time bound).</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 63</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 108번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 甲전자가 추구했던 밑줄 친 형태의 조직구조에 관한 특징으로 가장 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:19.961603900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 3)" data-num="1">① 단순하고 안정적인 환경에서 통제와 안정을 중요시하는 조직에 적합하다.</li>
+    <li onclick="checkAnswer('card8', 2, 3)" data-num="2">② 사업 간 리스크 관리에 용이하고 사업성패에 따른 책임소재가 명확하다.</li>
+    <li onclick="checkAnswer('card8', 3, 3)" data-num="3">③ 전문인력과 기술 및 장비 등 자원을 여러 사업부서에서 공동으로 활용할 수 있다.</li>
+    <li onclick="checkAnswer('card8', 4, 3)" data-num="4">④ 의사결정단계를 축소하여 외부환경 변화를 민감하게 감지하고 빠르게 의사결정을 내릴 수 있는 장점이 있다.</li>
+    <li onclick="checkAnswer('card8', 5, 3)" data-num="5">⑤ 서로 독립성을 유지하는 조직들이 상대방의 자원을 자신의 자원처럼 활용하기 위해 수직적·수평적·공간적 신뢰관계로 연결되어 있다.</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">질문은 매트릭스 조직의 특징에 대해서 묻고 있다. ①은 사업부 조직, ②는 부·과형태의 기능별 조직, ④는 팀 조직, ⑤는 네트워크 조직에 대한 특징을 설명한다. 매트릭스 조직은 주로 각 기능활동과 제품라인을 동일한 비중을 두고 관리해야 할 필요가 있는 경우, 조직 안에서 종적 관리와 횡적 관리가 효율적으로 이루어질 수 있도록 기능조직과 제품조직이 동시에 한 부서에 속하도록 설계된 조직이다. 환경변화가 야기하는 복잡한 의사 결정에 효과적이지만, 이원 보고체계에 대한 구성원의 이해나 협조가 부족하면 비효과적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 63</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 109번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 전문경영자에서 오너경영자(소유경영자)로 변경한 후 시장 평가가 호의적인 이유와 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:20.300003400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 4)" data-num="1">① 오너경영자는 전문경영자보다 강력한 리더십을 통해 책임 있고 신속한 의사결정이 가능하기 때문이다.</li>
+    <li onclick="checkAnswer('card9', 2, 4)" data-num="2">② 오너경영자는 일반적으로 전문경영자보다 단기실적에 얽매이기보다는 장기적으로 판단하는 경향이 크기 때문이다.</li>
+    <li onclick="checkAnswer('card9', 3, 4)" data-num="3">③ 오너경영자는 전문경영자보다 주주들의 입김이 상대적으로 덜 작용하여 소신 경영이 가능하기 때문이다.</li>
+    <li onclick="checkAnswer('card9', 4, 4)" data-num="4">④ 오너경영자는 일반적으로 산업의 전문적인 지식이 더 풍부하고 학맥이나 인맥 등이 앞서기 때문이다.</li>
+    <li onclick="checkAnswer('card9', 5, 4)" data-num="5">⑤ 오너경영자는 주주와 대리인 간 정보비대칭으로 발생하는 이른바 ‘대리인 문제’를 줄일 수 있기 때문이다.</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">일반적으로 경영환경이 어려울 때는 오너기업이 더 경쟁력을 갖는 것으로 평가되었다. 최근 〈뉴스위크〉가 제시한 오너경영의 장점은 신속한 의사결정, 스피드 경영, 장기적·전략적 안목으로 경영, 소신경영이 가능하고, 상대적으로 높은 재무 건전성, 낮은 인재 이탈률, 높은 내부 기술 축적 비율을 꼽았다. 그러나 일반적으로 전문경영자에 비해 산업 내 전문지식과 인맥 등의 경영자원은 상대적으로 부족한 점은 오너경영의 단점으로 지적된다.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 63</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 130번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">다음의 도표는 많은 기업들이 채택하고 있는 기업의 조직구조다. 이 조직구조의 장점으로 올바르게 설명한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:24.717729500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 4)" data-num="1">① 부서 간에 의사 소통이 원활하게 이뤄질 수 있다.</li>
+    <li onclick="checkAnswer('card10', 2, 4)" data-num="2">② 전문화에 따른 관리비 등의 간접비용이 감소한다.</li>
+    <li onclick="checkAnswer('card10', 3, 4)" data-num="3">③ 결정 및 협의 과정이 민주적이고, 상호보완적이다.</li>
+    <li onclick="checkAnswer('card10', 4, 4)" data-num="4">④ 전문적 기술 분야의 인력을 더욱 전문화시킬 수 있다.</li>
+    <li onclick="checkAnswer('card10', 5, 4)" data-num="5">⑤ 사업부가 책임 중심이므로 성과에 대한 평가를 합리적으로 할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">도표는 기능식 조직구조를 나타내고 있다. 기능식 조직을 효과적으로 운영할 경우 분업화와 조직 구성원들의 전문화를 제고할 수 있다. 반면 관리비 증가, 사업의 책임소재 불분명 등 단점이 존재한다.</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 63</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 224번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">허즈버그의 2요인 이론(2 Factor theory)에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 3)" data-num="1">① 2요인은 위생요인과 동기부여요인으로 나눌 수 있다.</li>
+    <li onclick="checkAnswer('card11', 2, 3)" data-num="2">② 위생요인은 업무환경, 조명, 회사방침, 대인관계 등이 있다.</li>
+    <li onclick="checkAnswer('card11', 3, 3)" data-num="3">③ 위생요인은 충족이 되면 큰 불만 없이 직무만족으로 이어진다.</li>
+    <li onclick="checkAnswer('card11', 4, 3)" data-num="4">④ 동기부여 요인으로는 업무달성, 좋은 평가, 승진 등이 해당한다.</li>
+    <li onclick="checkAnswer('card11', 5, 3)" data-num="5">⑤ 매슬로우 욕구단계설과 비교하면 자기존중과 자기실현은 동기부여요인으로 연결시켜 볼 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">위생요인은 일단 충족되더라도 적극적인 의욕이나 직무만족으로 이어지지 않지만, 충족되지 않으면 큰 불만으로 나타난다. 동기부여요인은 충족될 경우 의욕이나 직무만족으로 이어지지만, 충족되지 않더라도 그다지 불만으로 이어지지 않은 요인이다.</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 63</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 233번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">사람의 한 가지 특징(Trait)만을 이용해서 그 사람 전체를 규정하는 것으로, 예를 들어 부하 직원이 적극적인 태도를 보이는 것이 중요하다고 생각하는 사람은 외견상 그렇게 보이는 부하직원이 업무성과도 훨씬 높을 것으로 생각한다. 이와 관련된 효과로 가장 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 1)" data-num="1">① 후광(Halo)효과</li>
+    <li onclick="checkAnswer('card12', 2, 1)" data-num="2">② 대조(Contrast)효과</li>
+    <li onclick="checkAnswer('card12', 3, 1)" data-num="3">③ 투사(Projection)효과</li>
+    <li onclick="checkAnswer('card12', 4, 1)" data-num="4">④ 전형화(Stereotyping)효과</li>
+    <li onclick="checkAnswer('card12', 5, 1)" data-num="5">⑤ 피그말리온(Pygmalion)효과</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">전형화는 후광효과와 비슷하지만 그 개념이 더 확장된 것이다. 한 사람에 대한 인식을 그 조직 전체로 확대 해석하는 경우를 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 63</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 241번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">다음에 제시된 내용이 설명하고 있는 집단 의사결정기법은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:43.875820300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 5)" data-num="1">① 델파이기법(Delphi)</li>
+    <li onclick="checkAnswer('card13', 2, 5)" data-num="2">② 팀빌딩기법(Team building)</li>
+    <li onclick="checkAnswer('card13', 3, 5)" data-num="3">③ 스토리텔링법(Storytelling)</li>
+    <li onclick="checkAnswer('card13', 4, 5)" data-num="4">④ 브레인스토밍(Brain storming)</li>
+    <li onclick="checkAnswer('card13', 5, 5)" data-num="5">⑤ 명목집단기법(Nominal grouping)</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">명목집단기법은 구조가 상당히 잘 잡혀있고 참여에 대한 촉진이 잘 되어있는 팀 회의에서 아이디어를 창출하고 우선순위를 부여하고 아이디어에 대한 팀의 합의를 도출하도록 하는 데 주로 사용된다. 즉, 집단으로부터 아이디어를 얻고 그 아이디어들이 그룹 내에서 어느 정도나 지지를 받는지를 확인하기 위한 방법이다. 명목집단기법은 주로 그룹이 어떤 토의에 대한 결론에 도달하려 할 때, 또는 한 개인이 그룹을 지배하고 있어서 다른 사람들도 동참시키려 할 때, 브레인스토밍 회의가 끝난 다음에 아이디어를 취합할 때, 가장 중요한 아이디어나, 항목 또는 문제를 찾고 팀이 문제해결을 위한 노력을 하는 과정에서 다음 단계로 나아갈 수 있도록 이것들에 대한 합의에 도달하려 할 때, 생성된 아이디어나 항목의 목록에 우선순위를 부여할 경우에 팀이 동등하게 참여하고 의견대립이 생기지 않도록 하려 할 때 주로 사용된다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 63</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 252번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">매슬로우(Maslow)는 인간의 본성과 욕구에 대한 연구를 통해 인간욕구는 5가지 단계로 구성되어 있다고 주장하였다. 아래는 개인의 욕구와 관련된 기업사례다. 이를 매슬로우가 정의한 욕구단계에 맞춰 하위에서 상위 순서로 올바르게 정렬한 것은 어느 것인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:44.367954800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 2)" data-num="1">① (다)-(라)-(마)-(가)-(나)</li>
+    <li onclick="checkAnswer('card14', 2, 2)" data-num="2">② (다)-(마)-(라)-(나)-(가)</li>
+    <li onclick="checkAnswer('card14', 3, 2)" data-num="3">③ (마)-(다)-(가)-(라)-(나)</li>
+    <li onclick="checkAnswer('card14', 4, 2)" data-num="4">④ (마)-(다)-(라)-(가)-(나)</li>
+    <li onclick="checkAnswer('card14', 5, 2)" data-num="5">⑤ (다)-(나)-(라)-(마)-(가)</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">매슬로우(Maslow)가 제시한 개인의 욕구 5단계는 1) 생리적 욕구, 2) 안전의 욕구, 3) 소속 욕구, 4) 자존 욕구, 5) 자아실현의 욕구 순이다. 매슬로우에 따르면 사람의 욕구는 일련의 단계가 있고, 하위 단계의 욕구가 충족되어야 상위 단계의 욕구를 충족시키는 방향으로 동기부여가 되며, 하위 단계가 충족이 되지 않은 채 상위 단계의 욕구를 충족시키는 것은 동기부여가 되지 않는다. 가장 하위의 생리적 욕구에 해당하는 것은 (다)이고, 가장 높은 욕구 단계는 자아실현의 단계인 (가)다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 63</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1071번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">다음 중 아래와 같은 조직 형태에 대한 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:12.296250" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 4)" data-num="1">① 각 부서 이기주의를 방지할 수 있다.</li>
+    <li onclick="checkAnswer('card15', 2, 4)" data-num="2">② 기능부서 간 유기적인 협조가 가능하다.</li>
+    <li onclick="checkAnswer('card15', 3, 4)" data-num="3">③ 글로벌 단위의 지사를 둔 회사에 효과적인 방식이다.</li>
+    <li onclick="checkAnswer('card15', 4, 4)" data-num="4">④ 업무의 체계적 분배로 성과 결과에 대한 책임 소재가 명확하다.</li>
+    <li onclick="checkAnswer('card15', 5, 4)" data-num="5">⑤ 인적자원의 효율적 사용을 통해 시장 변화에 유연하게 대응할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">그림의 조직 구조는 ‘매트릭스 조직’의 예다. 매트릭스 조직은 기능조직과 팀조직의 결합 형태로 구성되어 있으며, 이에 따라 조직 기능 및 인력 활용 등에 있어 유연한 운영이 가능하다. 또한 지사가 많거나 프로젝트 단위의 업무를 진행할 때 활용 가능하며, 각 기능 및 프로젝트의 정보가 공유되어 구성원들이 자기 부서의 목표를 기업 목표보다 더 중요하게 여기는 경향이나 행동을 줄일 수 있다. 하지만 매트릭스 조직의 가장 큰 특징인 ‘명령의 이원화’ 때문에 업무 결과나 평가에 대한 책임 소재가 명확하지 않을 수 있다는 단점이 존재한다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 63</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1072번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">아래 사례를 읽고 M기업의 조직 구조를 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:12.500222800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 3)" data-num="1">① 기능 조직</li>
+    <li onclick="checkAnswer('card16', 2, 3)" data-num="2">② 직능 조직</li>
+    <li onclick="checkAnswer('card16', 3, 3)" data-num="3">③ 네트워크 조직</li>
+    <li onclick="checkAnswer('card16', 4, 3)" data-num="4">④ 매트릭스 조직</li>
+    <li onclick="checkAnswer('card16', 5, 3)" data-num="5">⑤ 사업부제 조직</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">네트워크 조직은 기업이 가지고 있는 핵심역량에 집중하고, 그 외 활동들은 아웃소싱 방법을 통해 운영함으로써 조직의 유연성을 극대화시킨 조직 구조다. 이를 통해 기업들은 자신의 강점을 적극적으로 강화해서 경쟁우위를 확보함과 동시에, 주요 활동들이 아닌 경우 계약 등의 방식을 통해 해당 역량을 가진 다른 조직을 이용한다. 이는 모든 설비나 인력 등의 자원을 소유하지 않기에 안정성이 낮다고 평가할 수 있지만, 반대로 기업의 무게를 줄일 수 있어 외부 환경의 변화에 유연하게 대응할 수 있는 효과적인 방안이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 63</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1073번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">다음 중 아래 조직 구조 (가), (나)에 대한 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:12.696144600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 4)" data-num="1">① (가)의 대표적인 예는 관료제다.</li>
+    <li onclick="checkAnswer('card17', 2, 4)" data-num="2">② (가)는 (나)보다 명령일원화 원칙 수행에 적합하다.</li>
+    <li onclick="checkAnswer('card17', 3, 4)" data-num="3">③ (가)보다 (나)가 외부 환경 변화에 대응하기 유리하다.</li>
+    <li onclick="checkAnswer('card17', 4, 4)" data-num="4">④ (가)보다 (나)가 업무 통제 범위를 명확하게 설정할 수 있다.</li>
+    <li onclick="checkAnswer('card17', 5, 4)" data-num="5">⑤ (가)보다 (나)의 조직원들이 더 높은 의사결정 권한을 가진다.</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">(가)는 기계적 조직 구조, (나)는 유기적 조직 구조를 나타낸다. 기계적 조직 구조는 작업을 표준화, 공식화하여 안정적인 작업을 수행하고자 하는 방식으로, 관료제가 대표적인 형태다. 각 조직원의 통제범위가 명확하게 분리되고, 직무 전문화, 일방향적 의사소통, 피라미드적 계층 구조 등의 특징을 지닌다. 반면 유기적 조직 구조는 전문화 수준이 낮고 서로의 업무 범위를 수평적으로 공유하여, 현대의 급변하는 외부 환경에 대응하기 유리한 형태라고 할 수 있다. 이 때문에 상대적으로 유기적 조직 구조 내의 업무 통제 범위는 기계적 형태보다 넓고 명확하게 나누기 힘들다는 특징을 가진다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 63</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1074번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">아래는 주식회사의 주체들 간 상호작용을 나타낸다. 다음 중 A 관계에서 발생하는 문제에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:12.888460700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 4)" data-num="1">① 주주와 경영인 간의 정보 비대칭이 핵심 원인이다.</li>
+    <li onclick="checkAnswer('card18', 2, 4)" data-num="2">② 해결 방법으로 경영인에게 스톡옵션을 제공할 수 있다.</li>
+    <li onclick="checkAnswer('card18', 3, 4)" data-num="3">③ 영향력이 큰 대주주의 존재는 해결 방안으로 작용할 수 있다.</li>
+    <li onclick="checkAnswer('card18', 4, 4)" data-num="4">④ 전문경영인을 대표이사에 임명하는 방법으로 문제를 완화할 수 있다.</li>
+    <li onclick="checkAnswer('card18', 5, 4)" data-num="5">⑤ 경영인이 높은 급여를 유지하기 위해 회계부정을 한 것이 대표적 사례다.</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">주주(주인)와 전문경영인(대리인) 사이의 대리인 문제를 설명한다. 소유와 경영의 분리로 인해 주주와 경영인 사이에 정보 비대칭이 발생하는데, 이 과정에서 경영인과 주주의 선호가 다르기 때문에 발생하는 일련의 문제 상황을 뜻한다. 즉 문제는 전문경영인이 주주보다 주인의식이 떨어짐에 기인하므로, 경영인에게 스톡옵션 제공, 대주주를 통한 경영 활동 감시 등의 해결 방안이 있다. 이사회 혹은 대표이사는 경영 활동을 감시하고 주주의 권리를 지켜줄 수 있는 역할을 수행하므로, 전문경영인을 대표이사에 임명하면 권한의 증대로 정보 비대칭의 수준이 더 높아질 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 63</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1075번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">아래는 기업 내 인적자원관리의 단계를 설명한다. 다음 중 A, B 단계에 대한 설명으로 올바르지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:13.133395900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 2)" data-num="1">① 단계 : A, 설명 : 개인과 조직의 정보 비대칭을 해결하는 것이 중요하다.</li>
+    <li onclick="checkAnswer('card19', 2, 2)" data-num="2">② 단계 : A, 설명 : 도구의 신뢰도가 높으면 낮은 타당도를 보완할 수 있다.</li>
+    <li onclick="checkAnswer('card19', 3, 2)" data-num="3">③ 단계 : B, 설명 : 개인 단위뿐만 아니라 집단 단위에서도 시행한다.</li>
+    <li onclick="checkAnswer('card19', 4, 2)" data-num="4">④ 단계 : B, 설명 : 상사, 동료, 부하의 여러 관점에서 실시할 수 있다.</li>
+    <li onclick="checkAnswer('card19', 5, 2)" data-num="5">⑤ 단계 : B, 설명 : 형평성 높은 보상을 위한 근거를 마련하는 단계다.</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">A 단계는 ‘선발(Selection)’, B 단계는 ‘평가(Evaluation)’ 단계를 나타낸다. 선발은 인적자원을 모집 후 실질적으로 조직 내로 영입하는 과정으로, 개인의 요구사항과 조직의 필요 자원에 대한 정보를 충분히 공유해야 한다. 이 과정에서 다양한 선발도구가 활용되는데, 신뢰도가 높아도 타당도가 떨어지면 계속해서 조직에 불필요한 인적자원을 선발하는 실수를 반복할 수 있으므로 선발도구의 타당도를 높이기 위해 노력해야 된다. 평가는 개인, 집단 단위에서 성과를 평가해 보상의 근거로 활용하며, 상사, 동료, 부하 등의 평가를 종합적으로 판단하는 다면평가 등을 시행한다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 63</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1076번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">기업은 핵심역량을 판단해 경쟁사에 비해 경쟁우위를 구축한다. 다음 중 바니(Barney)의 관점에 따라 경쟁우위 가능성을 판단하는 기준으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 2)" data-num="1">① 확보한 기업은 소수인가</li>
+    <li onclick="checkAnswer('card20', 2, 2)" data-num="2">② 외부 환경에 적용할 수 있는가</li>
+    <li onclick="checkAnswer('card20', 3, 2)" data-num="3">③ 모방하려는 기업에 비용상 부담이 되는가</li>
+    <li onclick="checkAnswer('card20', 4, 2)" data-num="4">④ 기업의 성과에 가치를 제공할 수 있는 역량인가</li>
+    <li onclick="checkAnswer('card20', 5, 2)" data-num="5">⑤ 활용하기 위한 조직적인 방침이나 방법이 마련되어 있는가</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">바니(Barney)의 VRIO 모형은 가치(Value), 희소성(Rarity), 모방 가능성(Imitability), 조직(Organization)으로 구성된다. ‘가치’는 해당 역량이 실제로 조직성과에 영향을 줄 수 있는 요소인가, ‘희소성’은 시장에서 얻기 힘든 자원인가, ‘모방 가능성’은 경쟁자들이 쉽게 모방할 수 없는 요소인가, ‘조직’은 해당 요소를 적절하게 활용할 수 있는 구조와 방안이 마련되어 있는가를 뜻한다. 핵심역량을 통한 경쟁우위의 개념은 마이클 포터의 외부 환경 및 산업구조분석 등을 비판하며, 조직 내부의 자원에 대한 가능성과 차별성을 고려하는 관점이므로 외부 환경에의 적용 가능성을 고려하는 것은 적절하지 않다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 63</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1077번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">다음 중 상사와 부하가 면담 등의 상호작용을 통해 성과의 목표와 기준을 설정하고 이에 따라 업무를 수행한 후 평가를 진행하는 성과평가 방법은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 4)" data-num="1">① 강제할당법</li>
+    <li onclick="checkAnswer('card21', 2, 4)" data-num="2">② 균형평가법</li>
+    <li onclick="checkAnswer('card21', 3, 4)" data-num="3">③ 다면평가법</li>
+    <li onclick="checkAnswer('card21', 4, 4)" data-num="4">④ 목표관리법</li>
+    <li onclick="checkAnswer('card21', 5, 4)" data-num="5">⑤ 종업원가치법</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">목표관리법(Management by Objective, MBO)에 관한 설명이다. 상사와 부하가 소통하여 적절한 목표를 설정함으로써 하향적 업무 지시에 따른 소통부재와 이에 따른 업무 비효율을 방지할 수 있다. 또한 성과평가에 대한 공정성 인식과 효과성을 높일 수 있는 방안으로 많은 조직에서 활용되고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 63</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1078번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">기업의 구성원은 근로에 대한 대가로 경제적 혹은 비경제적 보상을 받는다. 조직이 구성원에게 다양한 보상을 제공하는 목적으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 4)" data-num="1">① 직무관련 역량개발 유인</li>
+    <li onclick="checkAnswer('card22', 2, 4)" data-num="2">② 고성과에 대한 동기부여</li>
+    <li onclick="checkAnswer('card22', 3, 4)" data-num="3">③ 필요 인재 확보 및 유지</li>
+    <li onclick="checkAnswer('card22', 4, 4)" data-num="4">④ 내부 구성원 간 동질감 형성</li>
+    <li onclick="checkAnswer('card22', 5, 4)" data-num="5">⑤ 업무 성과에 대한 책임의식 부여</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">보상은 피고용자가 고용계약에 따라 근로행위를 제공하고 고용자에게 받는 경제적, 비경제적 대가를 총칭한다. 보상의 가장 직접적 목적은 조직이 구성원에게 바라는 성과를 효과적으로 얻어내기 위함이며 스스로의 성과에 대한 책임을 부여하는 역할도 한다. 또한 교육비 지원이나 복지를 통해 직무와 관련한 역량을 개발할 수 있는 기회와 유인을 제공하기도 하며, 보상의 형태와 정도는 외부 시장에서 인력들이 조직을 평가하는 기준이 됨과 동시에 내부 인력들의 이직을 방지하는 역할을 한다. 보상은 연차, 성과, 직무 등에 따라 차등 지급되며 이를 통해 조직원들의 동기부여를 이끌어내고자 한다. 따라서 구성원 간 동질감 구성에는 기여점이 거의 없으며, 반대로 차등에 대한 평가와 보상 기준을 명확하게 설정하여 구성원들이 보상 형평성에 대한 만족감이나 신뢰도가 떨어지지 않도록 주의해야한다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 63</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1079번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">아래 보기에서 &#39;비자발적 이직&#39;에 대한 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:13.324373" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card23', 2, 1)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card23', 3, 1)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card23', 4, 1)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card23', 5, 1)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">비자발적 이직은 해고, 정리해고, 퇴직 등의 형태가 포함된다. 규칙위반, 태업 등의 개인적 사유 혹은 사업부 매각이나 조직 구조 변경으로 인한 구조적 사유도 존재한다. 조직이 필요한 상황에서 인원을 감축하는 행위이므로, 근로자의 주도로 고용관계가 종료되는 자발적 이직보다 조직에게 유리한 상황이다. 또한 개인이 자발적으로 나가는 것보다 조직이 계획에 따라 진행할 수 있고 저성과 인원 등을 줄일 수 있으므로, 일반적으로 자발적 이직보다 적은 비용이 든다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 63</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1080번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">아래 기아차 사례에서 통상임금 제도를 두고 사측과 노동조합 간 대립이 일어난 원인으로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:13.625805600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 1)" data-num="1">① 휴일 및 야근수당을 계산하는 기준이 되기 때문에</li>
+    <li onclick="checkAnswer('card24', 2, 1)" data-num="2">② 노조원과 비노조원의 임금격차를 결정하기 때문에</li>
+    <li onclick="checkAnswer('card24', 3, 1)" data-num="3">③ 연차가 올라갈수록 임금이 계속적으로 인상되기 때문에</li>
+    <li onclick="checkAnswer('card24', 4, 1)" data-num="4">④ 직무의 중요도에 따라 금액의 차이가 커질 수 있기 때문에</li>
+    <li onclick="checkAnswer('card24', 5, 1)" data-num="5">⑤ 이직 시 직원이 타 기업에서 받을 수 있는 임금수준을 결정하기 때문에</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">기아자동차의 통상임금 인정과 관련한 노사문제 사례다. 노동조합측은 사측에서 지급한 상여금이 정기성, 일률성, 고정성의 성격을 가지고 지급되었기 때문에 통상임금의 범위에 포함된다고 주장했다. 통상임금은 휴일 및 야근수당의 계산 기준이 되기 때문에, 통상임금이 상승하면 추가근로수당을 지급해야 된다는 것이 노동조합의 주장이었다. 사측은 노동조합이 지나친 금액으로 신의성실의 원칙을 어겼다고 주장했으나, 법원은 노동조합의 손을 들어주었다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 63</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1081번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">매슬로우(Maslow)는 인간 욕구를 5가지 단계로 나누어 설명한다. 아래의 사례를 매슬로우 욕구 단계와 관련하여 하위단계부터 올바르게 나열한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:13.840842" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 3)" data-num="1">① (가) – (나) – (다)</li>
+    <li onclick="checkAnswer('card25', 2, 3)" data-num="2">② (나) – (가) – (다)</li>
+    <li onclick="checkAnswer('card25', 3, 3)" data-num="3">③ (나) – (다) – (가)</li>
+    <li onclick="checkAnswer('card25', 4, 3)" data-num="4">④ (다) – (가) – (나)</li>
+    <li onclick="checkAnswer('card25', 5, 3)" data-num="5">⑤ (다) – (나) – (가)</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">매슬로우는 하위단계부터 ‘생리적 – 안전 – 애정과 공감 – 존경 – 자아실현’의 순서대로 욕구의 5단계가 있다고 주장했다. (나) 작업장 설비의 견고성과 유지 상태를 확인하는 작업은 근로자들의 안전을 보호하기 위한 활동으로, ‘안전의 욕구’와 관련된다. (다) 팀별 인센티브를 통해 소속감을 확립하는 과정은 종업원들에게 조직 속에서 소통, 공감, 소속감 등의 욕구와 관련하여 ‘애정과 공감의 욕구’를 충족 시켜준다. (가) 자기계발 서적 및 교육 기회를 제공하는 활동은 조직의 구성원들이 ‘자아실현의 욕구’를 충족할 수 있도록 도움을 줄 수 있다. 따라서 하위단계부터 (나) – (다) – (가)의 순서대로 나열된다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 63</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1082번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">아래의 대화에서 사원 B의 조직몰입 유형으로 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:14.039988300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 5)" data-num="1">① 구조적 몰입</li>
+    <li onclick="checkAnswer('card26', 2, 5)" data-num="2">② 규범적 몰입</li>
+    <li onclick="checkAnswer('card26', 3, 5)" data-num="3">③ 내재적 몰입</li>
+    <li onclick="checkAnswer('card26', 4, 5)" data-num="4">④ 정서적 몰입</li>
+    <li onclick="checkAnswer('card26', 5, 5)" data-num="5">⑤ 지속적 몰입</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">조직몰입은 정서적 몰입, 지속적 몰입, 규범적 몰입으로 규정된다. 정서적 몰입은 개개인의 조직에 대한 심리적 애착감에 기반하여 형성되며, 지속적 몰입은 조직에 머무는 것이 떠나는 것보다 더 이익이라고 판단될 때 형성되는 몰입이다. 규범적 몰입은 조직에 대한 책임감 또는 의무감 등에 기반한 몰입이다. 따라서 사원 B는 외부 노동시장에서의 경쟁력 부족으로 인해 힘든 업무에도 불구하고 조직에 남아 있는 것이 더 이익이라고 판단하므로 지속적 몰입을 보이고 있다고 평가할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 63</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1083번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">아래 그림은 &#39;허쉬–블랜차드&#39;의 상황 이론 모델을 나타낸다. 리더가 처한 상황에 따라 적합한 리더십 위치를 올바르게 연결한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:14.253255700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 3)" data-num="1">① 위치 : ㉠, 상황 : 조직 내 복지 혜택에 관심이 높은 사원</li>
+    <li onclick="checkAnswer('card27', 2, 3)" data-num="2">② 위치 : ㉡, 상황 : 교육수준이 높고 업무 몰입도가 높은 사원</li>
+    <li onclick="checkAnswer('card27', 3, 3)" data-num="3">③ 위치 : ㉢, 상황 : 직무 지식이 부족하지만 열정 넘치는 신입사원</li>
+    <li onclick="checkAnswer('card27', 4, 3)" data-num="4">④ 위치 : ㉣, 상황 : 담당 업무 경험이 많고 유능한 사원</li>
+    <li onclick="checkAnswer('card27', 5, 3)" data-num="5">⑤ 위치 : ㉤, 상황 : 의욕은 높지만 역량이 부족한 중견사원</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">허쉬 – 블랜차드 모델은 부하의 상황에 따라 리더십을 달리해야 한다고 주장한다. ㉠에서 ㉣로 갈수록 각각 ‘고능력/고의욕 – 고능력/저의욕 – 저능력/고의욕 – 저능력/저의욕’에 맞는 리더십 스타일을 제시하며, 순서대로 ‘위임형 – 지원형(참여형) – 지도형(설득형) – 지시형’의 방법을 활용하기를 제시한다. ㉢의 지도형(설득형) 리더십은 직무 지식이 부족해 능력은 떨어지지만 의욕이 높은 신입사원에게 적절하다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 63</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1084번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">아래는 브룸(Vroom)의 기대이론 구성요소를 설명한 그림이다. 다음 중 A, B, C에 들어갈 용어를 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:14.454697100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 2)" data-num="1">① A 기대 B 유의성 C 수단성</li>
+    <li onclick="checkAnswer('card28', 2, 2)" data-num="2">② A 기대 B 수단성 C 유의성</li>
+    <li onclick="checkAnswer('card28', 3, 2)" data-num="3">③ A 수단성 B 기대 C 유의성</li>
+    <li onclick="checkAnswer('card28', 4, 2)" data-num="4">④ A 수단성 B 효과성 C 유의성</li>
+    <li onclick="checkAnswer('card28', 5, 2)" data-num="5">⑤ A 효과성 B 기대 C 수단성</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">브룸(Vroom)의 기대이론은 ‘기대(Expectancy) × 수단성(Instrumentality) × 유의성(Valence) = 동기부여’의 공식을 제시한다. 기대는 노력을 하면 성과를 낼 수 있다는 믿음, 수단성은 성과를 내면 그에 따른 보상을 받을 것이라는 기대, 유의성은 이러한 보상이 스스로에게 의미가 있는지의 정도를 나타낸다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 63</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1085번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">아래의 상황을 브룸(Vroom)의 기대이론을 기반으로 해석한 것으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:14.652978100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 3)" data-num="1">① 부장은 초기 K 씨에게 높은 ‘수단성’을 유발했다.</li>
+    <li onclick="checkAnswer('card29', 2, 3)" data-num="2">② K 씨는 프로젝트에 대한 초기 ‘기대’ 수준이 높았다.</li>
+    <li onclick="checkAnswer('card29', 3, 3)" data-num="3">③ 부장은 K 씨의 ‘기대’를 높여 ‘유의성’을 보완해야 한다.</li>
+    <li onclick="checkAnswer('card29', 4, 3)" data-num="4">④ K 씨의 프로젝트 동기부여 수준은 0이 될 우려가 있다.</li>
+    <li onclick="checkAnswer('card29', 5, 3)" data-num="5">⑤ 부장이 보상을 바꿈으로써 K 씨의 ‘유의성’이 낮아졌다.</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">브룸(Vroom)의 기대이론은 ‘기대(Expectancy) × 수단성(Instrumentality) × 유의성(Valence) = 동기부여’의 공식을 제시한다. K씨는 프로젝트를 잘 해낼 자신이 있었으므로 높은 ‘기대’ 수준을 가지고 있었고, 부장도 높은 인사고과를 약속하면서 승진에 대한 ‘수단성’과 ‘유의성’ 또한 높았음을 알 수 있다. 하지만 보상이 K 씨에게 의미 없는 것으로 바뀌면서 ‘유의성’이 하락했다. 브룸은 세 요소가 곱해진 값이 동기부여 수준을 결정하므로 하나가 0이 되면 동기부여가 모두 0으로 수렴할 수 있다고 주장한다. 따라서 이미 높은 기대 수준을 높여서 0에 수렴하는 ‘유의성’을 보완하기는 힘들다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 63</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1086번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">아래의 관리격자도 모형을 근거로 A, B, C 팀장들의 관리 행동을 적절하게 추론한 것으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:14.865209400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 2)" data-num="1">① 팀장 : A, 관리 행동 : 사내 복지 프로그램에 관한 건의사항을 수리한다.</li>
+    <li onclick="checkAnswer('card30', 2, 2)" data-num="2">② 팀장 : A,, 관리 행동 : 각 팀원의 업무 진행 정도를 파악하기 위해 수시로 보고를 받는다.</li>
+    <li onclick="checkAnswer('card30', 3, 2)" data-num="3">③ 팀장 : B, 관리 행동 : 팀 프로젝트 진행 정도를 제대로 파악하지 못하고 있다.</li>
+    <li onclick="checkAnswer('card30', 4, 2)" data-num="4">④ 팀장 : C, 관리 행동 : 과학적 관리법에 따라 팀 업무 규정을 설정한다.</li>
+    <li onclick="checkAnswer('card30', 5, 2)" data-num="5">⑤ 팀장 : C, 관리 행동 : 업무 성과에 기반한 형평성 높은 성과평가를 실시한다.</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">관리격자도 이론에 따라 리더십의 유형을 분리하고 있다. A는 컨트리클럽형, B는 무능력형, C는 과업형 리더를 나타내고 있다. A 팀장은 사람에 대한 관심은 높으나 과업에 대한 관심이 낮으므로 팀원들의 업무 진행 정도에 대한 관심은 떨어지고, 팀원의 직무만족도, 복지 등의 요소들에 관심이 높다. C 팀장은 과업에 관심이 높으므로 과학적 관리법의 관점에서 최대 업무 효율을 주장하거나 철저하게 업무 성과를 반영한 성과평가를 실시할 가능성이 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 63</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1087번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">아래는 사원 A와 사원 B의 근로계약서 일부다. 사원 A가 사원 B의 근로계약 내용을 알게 되었다면, 애덤스의 공정성이론에 따라 취할 행동으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:15.062489" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 5)" data-num="1">① 근무태만 행동을 보인다.</li>
+    <li onclick="checkAnswer('card31', 2, 5)" data-num="2">② 근로시간 단축을 요구한다.</li>
+    <li onclick="checkAnswer('card31', 3, 5)" data-num="3">③ 이직을 통해 다른 기업으로 옮긴다.</li>
+    <li onclick="checkAnswer('card31', 4, 5)" data-num="4">④ 연봉 협상을 통해 급여를 늘리고자 한다.</li>
+    <li onclick="checkAnswer('card31', 5, 5)" data-num="5">⑤ 자신보다 더 낮은 조건의 비교 상대를 찾는다.</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">애덤스의 공정성이론은 투입 대비 보상의 비율을 자신의 비교 대상과 동일하게 맞추고자 하는 욕구가 존재하며, 이에 따라 비율이 다를 경우 공정성을 찾기 위한 다양한 행위를 한다고 주장한다. 사례에서는 A가 B의 근로시간 대비 급여 수준에 맞도록 임금 인상이나 근로시간 단축을 요구할 수도 있고, 근무태만이나 이직 등의 부정적 선택을 할 수도 있다. 또한 해당 비율을 동일하게 맞춰가는 것이 근본적인 동기 요인이므로, 자신보다 더 낮기보다는 비슷한 비교 대상을 찾고자 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 63</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1216번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">아래와 같은 조직 형태에 대한 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:38.910353400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 4)" data-num="1">① 각 부서 이기주의를 방지할 수 있다.</li>
+    <li onclick="checkAnswer('card32', 2, 4)" data-num="2">② 기능부서 간 유기적인 협조가 가능하다.</li>
+    <li onclick="checkAnswer('card32', 3, 4)" data-num="3">③ 글로벌 단위의 지사를 둔 회사에 효과적인 방식이다.</li>
+    <li onclick="checkAnswer('card32', 4, 4)" data-num="4">④ 업무의 체계적 분배로 성과 결과에 대한 책임 소재가 명확하다.</li>
+    <li onclick="checkAnswer('card32', 5, 4)" data-num="5">⑤ 인적자원의 효율적 사용을 통해 시장 변화에 유연하게 대응할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">해당 그림의 조직 구조는 ‘매트릭스 조직’의 예다. 매트릭스 조직은 기능 조직과 팀조직의 결합 형태로 구성되어 있으며, 이에 따라 조직 기능 및 인력 활용 등에 있어 유연한 운영이 가능하다. 또한, 지사가 많거나 프로젝트 단위의 업무를 진행할 때 활용 가능하며, 각 기능 및 프로젝트의 정보가 공유되어 구성원들이 자기 부서의 목표를 기업 목표보다 더 중요하게 여기는 경향이나 행동을 줄일 수 있다. 하지만 매트릭스 조직의 가장 큰 특징인 ‘명령의 이원화’ 때문에 업무 결과나 평가에 대한 책임 소재가 명확하지 않을 수 있다는 단점이 존재한다.</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 63</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1218번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">아래 조직 구조 (가), (나)에 대한 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:39.106014200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 4)" data-num="1">① (가)의 대표적인 예는 관료제다.</li>
+    <li onclick="checkAnswer('card33', 2, 4)" data-num="2">② (가)는 (나)보다 명령일원화 원칙 수행에 적합하다.</li>
+    <li onclick="checkAnswer('card33', 3, 4)" data-num="3">③ (가)보다 (나)가 외부 환경 변화에 대응하기 유리하다.</li>
+    <li onclick="checkAnswer('card33', 4, 4)" data-num="4">④ (가)보다 (나)가 업무 통제 범위를 명확하게 설정할 수 있다.</li>
+    <li onclick="checkAnswer('card33', 5, 4)" data-num="5">⑤ (가)보다 (나)의 조직원들이 더 높은 의사결정 권한을 가진다.</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">(가)는 기계적 조직 구조, (나)는 유기적 조직 구조를 나타낸다. 기계적 조직 구조는 작업을 표준화, 공식화하여 안정적인 작업을 수행하고자 하는 방식으로, 관료제가 대표적인 형태다. 각 조직원의 통제범위가 명확하게 분리되고, 직무 전문화, 일방향적 의사소통, 피라미드적 계층 구조 등의 특징을 지닌다. 반면 유기적 조직 구조는 전문화 수준이 낮고 서로의 업무 범위를 수평적으로 공유하여, 현대의 급변하는 외부 환경에 대응하기 유리한 형태라고 할 수 있다. 이 때문에 상대적으로 유기적 조직 구조 내의 업무 통제 범위는 기계적 형태보다 넓고 명확하게 나누기 힘들다는 특징을 가진다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 63</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1221번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">아래 사례에 나타난 기업들의 전략에 관한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:39.566520400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 5)" data-num="1">① 정보통신 기술력을 확보한 기업이 활용하기에 효과적이다.</li>
+    <li onclick="checkAnswer('card34', 2, 5)" data-num="2">② 기존 기업 내 기능 간 시너지가 높을 때는 효과적이지 않다.</li>
+    <li onclick="checkAnswer('card34', 3, 5)" data-num="3">③ 자사의 기술이나 정보가 유출될 가능성이 적을수록 효과적이다.</li>
+    <li onclick="checkAnswer('card34', 4, 5)" data-num="4">④ 비핵심 업무에 대해 자사보다 더 우수한 기업이 많을수록 효과적이다.</li>
+    <li onclick="checkAnswer('card34', 5, 5)" data-num="5">⑤ 경제 상황 및 시장의 변동성을 예측하기가 어려울 때 효과적이지 않다.</li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">해당 사례는 아웃소싱 전략을 사용한 사례를 설명한다. 나이키와 샤오미는 아웃소싱을 활용한 네트워크 조직 형태로 자사의 핵심역량 부문에만 집중하고 나머지 기능들은 아웃소싱 방식을 통해 외부에서 해결함으로써 조직을 유연하게 운영하고 있다. 이는 정보 유출의 위험이 존재하지만, 조직 내에서 모든 자원을 운용해야 할 때보다 조직의 무게를 줄임으로써 외부 시장 변화에 유연하게 대응할 수 있다는 장점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 63</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1222번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">아래 사례와 관련된 조직관리 이론의 특징에 해당하지 않는 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:39.795025900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 1)" data-num="1">① 시간/동작 연구를 통해 작업방식을 결정함</li>
+    <li onclick="checkAnswer('card35', 2, 1)" data-num="2">② 물리적 조건의 개선보다 인간적인 요인이 중요함</li>
+    <li onclick="checkAnswer('card35', 3, 1)" data-num="3">③ 구성원의 행동이 경제적 유인보다 비공식적인 규범에 따라 이루어짐</li>
+    <li onclick="checkAnswer('card35', 4, 1)" data-num="4">④ 조직을 구성하는 구성원은 기계가 아니며 구성원 간 의사소통이 중요함</li>
+    <li onclick="checkAnswer('card35', 5, 1)" data-num="5">⑤ 물리학적 효율성보다 구성원의 소속감, 사기, 인정과 같은 심리적 조건의 변화에 따라 생산능률이 좌우됨</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">해당 사례는 메이요 교수의 호손 실험에 대한 내용이다. 호손 실험은 기업의 생산성을 결정하는 조건으로 기존의 조직 관리법이었던 테일러의 과학적 관리법을 부정하고 인간관계의 중요성을 처음으로 부각시킨 계기가 됐다. 생산성은 노동시간, 급여, 휴식 기간 등과 같은 작업조건보다는 작업에 대한 자부심 등의 심리적인 변인이 더 크게 작용한다는 것이 밝혀졌다. ①은 테일러의 과학적 관리법의 특징이다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 63</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1223번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">아래 A사의 사례를 읽고 가장 관련성이 높은 조직화의 원칙은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:40.004943900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 2)" data-num="1">① 공식화</li>
+    <li onclick="checkAnswer('card36', 2, 2)" data-num="2">② 분권화</li>
+    <li onclick="checkAnswer('card36', 3, 2)" data-num="3">③ 전문화</li>
+    <li onclick="checkAnswer('card36', 4, 2)" data-num="4">④ 통제의 범위</li>
+    <li onclick="checkAnswer('card36', 5, 2)" data-num="5">⑤ 명령일원화 원칙</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">해당 사례는 분권화에 관한 내용이다. 분권화는 상사가 부하에게 직무에 대한 재량 및 권한을 부여하는 것을 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 63</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1224번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">아래는 기업 내 인적자원관리의 단계를 설명한다. 다음 중 A, B 단계에 대한 설명으로 올바르지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:40.226050500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 2)" data-num="1">① 단계 : A, 설명 : 개인과 조직의 정보 비대칭을 해결하는 것이 중요하다.</li>
+    <li onclick="checkAnswer('card37', 2, 2)" data-num="2">② 단계 : A, 설명 : 도구의 신뢰도가 높으면 낮은 타당도를 보완할 수 있다.</li>
+    <li onclick="checkAnswer('card37', 3, 2)" data-num="3">③ 단계 : B, 설명 : 개인 단위뿐만 아니라 집단 단위에서도 시행한다.</li>
+    <li onclick="checkAnswer('card37', 4, 2)" data-num="4">④ 단계 : B, 설명 : 상사, 동료, 부하의 여러 관점에서 실시할 수 있다.</li>
+    <li onclick="checkAnswer('card37', 5, 2)" data-num="5">⑤ 단계 : B, 설명 : 형평성 높은 보상을 위한 근거를 마련하는 단계다.</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">A 단계는 ‘선발’, B 단계는 ‘평가’ 단계를 나타낸다. 선발은 인적자원을 모집 후 실질적으로 조직 내로 영입하는 과정으로, 개인의 요구사항과 조직의 필요 자원에 대한 정보를 충분히 공유해야 한다. 이 과정에서 다양한 선발 도구가 활용되는데, 신뢰도가 높아도 타당도가 떨어지면 계속해서 조직에 불필요한 인적자원을 선발하는 실수를 반복할 수 있으므로 선발 도구의 타당도를 높이기 위해 노력해야 한다. 평가는 개인, 집단 단위에서 성과를 평가해 보상의 근거로 활용하며, 상사, 동료, 부하 등의 평가를 종합적으로 판단하는 다면평가 등을 시행한다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 63</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1225번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">기업은 핵심역량을 판단해 경쟁우위를 구축한다. 다음 중 바니Barney의 관점에 따라 경쟁 우위 가능성을 판단하는 기준으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 2)" data-num="1">① 확보한 기업은 소수인가</li>
+    <li onclick="checkAnswer('card38', 2, 2)" data-num="2">② 외부 환경에 적용할 수 있는가</li>
+    <li onclick="checkAnswer('card38', 3, 2)" data-num="3">③ 모방하려는 기업에 비용상 부담이 되는가</li>
+    <li onclick="checkAnswer('card38', 4, 2)" data-num="4">④ 기업의 성과에 가치를 제공할 수 있는 역량인가</li>
+    <li onclick="checkAnswer('card38', 5, 2)" data-num="5">⑤ 활용하기 위한 조직적인 방침이나 방법이 마련되어 있는가</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">바니의 VRIO 모형은 가치, 희소성, 모방 가능성, 조직으로 구성된다. ‘가치’는 해당 역량이 실제로 조직 성과에 영향을 줄 수 있는 요소인가, ‘희소성’은 시장에서 얻기 힘든 자원인가, ‘모방 가능성’은 경쟁자들이 쉽게 모방할 수 없는 요소인가, ‘조직’은 해당 요소를 적절하게 활용할 수 있는 구조와 방안이 마련되어 있는가를 뜻한다. 핵심역량을 통한 경쟁우위의 개념은 마이클 포터의 외부 환경 및 산업구조분석 등을 비판하며, 조직 내부의 자원에 대한 가능성과 차별성을 고려하는 관점이므로 외부 환경에의 적용 가능성을 고려하는 것은 적절하지 않다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 63</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1226번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">아 사례에서 새롭게 도입한 성과평가 기법은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:37:59.846248" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 4)" data-num="1">① 강제할당법</li>
+    <li onclick="checkAnswer('card39', 2, 4)" data-num="2">② 균형평가법</li>
+    <li onclick="checkAnswer('card39', 3, 4)" data-num="3">③ 다면평가법</li>
+    <li onclick="checkAnswer('card39', 4, 4)" data-num="4">④ 목표관리법</li>
+    <li onclick="checkAnswer('card39', 5, 4)" data-num="5">⑤ 종업원가치법</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">목표관리법MBO, Management by Objective에 관한 설명이다. 상사와 부하가 소통하여 적절한 목표를 설정함으로써 하향적 업무 지시에 따른 소통 부재와 이에 따른 업무 비효율을 방지할 수 있다. 또한, 성과평가에 대한 공정성 인식과 효과성을 높이는 방안으로 많은 조직에서 활용되고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 63</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1227번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">아 성과평가 기법에 대한 올바르지 않은 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:37:59.846248" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 2)" data-num="1">① 목표를 달성하려는 하급자의 의지가 강해질 수 있다.</li>
+    <li onclick="checkAnswer('card40', 2, 2)" data-num="2">② 상급자의 지시적 관리를 통한 체계적 관리가 가능해진다.</li>
+    <li onclick="checkAnswer('card40', 3, 2)" data-num="3">③ 상급자와 하급자 사이의 의사소통 촉진을 통한 조직의 일체감이 형성된다.</li>
+    <li onclick="checkAnswer('card40', 4, 2)" data-num="4">④ 구성원의 성취동기를 유발하고 목표에 따른 성과를 명확히 할 수 있다.</li>
+    <li onclick="checkAnswer('card40', 5, 2)" data-num="5">⑤ 조직의 목표와 개인의 목표를 연계해 조직 목표 달성에의 몰입이 유도된다.</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">목표관리법MBO을 통해 스스로 목표 달성에 대한 정도를 평가 후에 보고하는 방식으로 자발적 목표관리가 가능해진다. 상급자의 지시적 관리와 일방적인 의사소통의 사례는 전통적인 성과평가기법에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 63</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1228번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">기업의 구성원은 근로에 대한 대가로 경제적 혹은 비경제적 보상을 받는다. 조직이 구성원에게 다양한 보상을 제공하는 목적으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 4)" data-num="1">① 직무 관련 역량개발 유인</li>
+    <li onclick="checkAnswer('card41', 2, 4)" data-num="2">② 고성과에 대한 동기부여</li>
+    <li onclick="checkAnswer('card41', 3, 4)" data-num="3">③ 필요 인재 확보 및 유지</li>
+    <li onclick="checkAnswer('card41', 4, 4)" data-num="4">④ 내부 구성원 간 동질감 형성</li>
+    <li onclick="checkAnswer('card41', 5, 4)" data-num="5">⑤ 업무 성과에 대한 책임의식 부여</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">보상은 피고용자가 고용계약에 따라 근로 행위를 제공하고 고용자에게 받는 경제적, 비경제적 대가를 총칭한다. 보상의 가장 직접적 목적은 조직이 구성원에게 바라는 성과를 효과적으로 얻어내기 위함이며 스스로 성과에 대한 책임을 부여하는 역할도 한다. 또한, 교육비 지원이나 복지를 통해 직무와 관련한 역량을 개발할 기회와 유인을 제공하기도 하며, 보상의 형태와 정도는 외부 시장에서 인력들이 조직을 평가하는 기준이 됨과 동시에 내부 인력들의 이직을 방지하는 역할을 한다. 보상은 연차, 성과, 직무 등에 따라 차등 지급되며 이를 통해 조직원들의 동기부여를 끌어내고자 한다. 따라서 구성원 사이의 동질감 구성에는 기여점이 거의 없으며, 반대로 차등에 대한 평가와 보상 기준을 명확하게 설정하여 구성원들이 보상 형평성에 대한 만족감이나 신뢰도가 떨어지지 않도록 주의해야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 63</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1229번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">아래 [보기]에서 ‘비자발적 이직’에 대한 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:40.619147" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card42', 2, 1)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card42', 3, 1)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card42', 4, 1)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card42', 5, 1)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">비자발적 이직은 해고, 정리해고, 퇴직 등의 형태가 포함된다. 규칙위반, 태업 등의 개인적 사유 혹은 사업부 매각이나 조직 구조 변경으로 인한 구조적 사유도 존재한다. 조직이 필요한 상황에서 인원을 감축하는 행위이므로, 근로자의 주도로 고용 관계가 종료되는 자발적 이직보다 조직에 유리한 상황이다. 또한, 개인이 자발적으로 나가는 것보다 조직이 계획에 따라 진행할 수 있고 저성과 인원 등을 줄일 수 있으므로, 일반적으로 자발적 이직보다 적은 비용이 든다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 63</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1230번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">아래 사례의 사측과 노동조합 간 대립이 발생한 원인으로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:40.824723200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 5)" data-num="1">① 기본급</li>
+    <li onclick="checkAnswer('card43', 2, 5)" data-num="2">② 근속수당</li>
+    <li onclick="checkAnswer('card43', 3, 5)" data-num="3">③ 정기상여금</li>
+    <li onclick="checkAnswer('card43', 4, 5)" data-num="4">④ 고정적 교통비</li>
+    <li onclick="checkAnswer('card43', 5, 5)" data-num="5">⑤ 경영성과분배금</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">통상임금은 소정 근로에 대하여 정기적, 고정적, 일률적으로 지급하는 임금이므로 근로자가 받는 월급 총액이 곧 통상임금이 되는 것은 아니다. 급여 명세서의 임금항목별로 통상임금 해당 여부를 각각 판단해야 한다. 소정근로시간에 대한 임금인 기본급과 근속기간 충족 시 모든 근로자에게 지급하는 근속수당은 통상임금에 해당한다. 또한, 정기적으로 지급하는 임금인 정기상여금과 고정적으로 지급되는 교통비도 통상임금에 포함된다. 반면 기업실적에 따라 일시적 또는 부정기적으로 지급되는 상여금인 경영성과분배금, 격려금 등은 통상임금에 해당하지 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 63</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1231번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">아래와 같은 방식으로 채용을 시행하는 기업이 누릴 수 있는 효과와 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:41.032212800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 4)" data-num="1">① 훈련 시간 감소</li>
+    <li onclick="checkAnswer('card44', 2, 4)" data-num="2">② 채용 투명성 확보</li>
+    <li onclick="checkAnswer('card44', 3, 4)" data-num="3">③ 검증된 인재 채용</li>
+    <li onclick="checkAnswer('card44', 4, 4)" data-num="4">④ 회사 주도의 인사배치</li>
+    <li onclick="checkAnswer('card44', 5, 4)" data-num="5">⑤ 신속한 채용 프로세스</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">전통적인 인사시스템은 정기적으로 인력을 뽑으며 회사 주도로 경영자와 인사 담당 부서가 능력을 판단해 인사를 배치하는 반면, 사내 공개채용 시스템은 수시로 인력을 뽑고 개인이 원하는 부서로 지원한다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 63</div>
+
+<div class="card" id="card45">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1232번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">46.</div>
+    <div class="q-text">A사는 3명의 신입사원을 선발한 후 각기 다른 팀에 배치했다. 아래 도표는 각 직원의 입사 필기시험 점수와 각 인원이 속한 팀의 팀장이 성과평가 한 것을 10점 척도로 표시한 것이다. 아래 물음에 답하시오. 아래 그래프를 통해 선발도구의 타당도를 측정할 때, 각 인원이 속하는 영역을 적절하게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-04-03T22:51:08.804504" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-14T17:34:03.496688" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-14T17:34:16.540374" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-14T17:34:26.182503" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-14T17:34:36.756320" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-14T17:35:05.723513" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card45', 1, 2)" data-num="1">① </li>
+    <li onclick="checkAnswer('card45', 2, 2)" data-num="2">② </li>
+    <li onclick="checkAnswer('card45', 3, 2)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card45', 4, 2)" data-num="4">④ </li>
+    </ul>
+    <div class="answer-result" id="card45-result"></div>
+  </div>
+  <div class="explanation" id="card45-expl">
+    <div class="label">해설</div>
+    <div class="text">타당성은 초기 의도에 따라 얼마나 정확하게 측정하는 가의 여부를 알아보는 것이다. 신입사원 입사시험 점수인 예측치와 선발 후 성과를 평가한 기준 점수를 비교해보면 사원 A는 입사시험 점수(예측 점수)가 4점에서 성과평가 점수(기준 점수) 9로 ㉠영역, 사원 B는 입사시험 점수 8점에서 성과평가 점수 8점으로 ㉡영역, 사원 C는 입사시험 점수 9점에서 성과평가 점수 2점으로 ㉣영역에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">46 / 63</div>
+
+<div class="card" id="card46">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1233번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">47.</div>
+    <div class="q-text">만약 입사시험 선발 도구의 타당도가 높다면, 평가 오류의 가능성을 올바르게 추론한 것으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-04-03T22:51:52.203137" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card46', 1, 3)" data-num="1">① 팀마다 성과 측정을 위한 정보량이 다를 것이다.</li>
+    <li onclick="checkAnswer('card46', 2, 3)" data-num="2">② 사원 A의 결과는 관대화 오류로 인해 나타난 것이다.</li>
+    <li onclick="checkAnswer('card46', 3, 3)" data-num="3">③ 사원 B의 결과는 중심화경향 오류로 인해 나타난 것이다.</li>
+    <li onclick="checkAnswer('card46', 4, 3)" data-num="4">④ 사원 C는 후광효과의 영향을 받지 않았을 것이다.</li>
+    <li onclick="checkAnswer('card46', 5, 3)" data-num="5">⑤ 사원 C의 결과는 혹독화 오류로 인해 나타난 것이다.</li>
+    </ul>
+    <div class="answer-result" id="card46-result"></div>
+  </div>
+  <div class="explanation" id="card46-expl">
+    <div class="label">해설</div>
+    <div class="text">예측 점수와 기준 점수를 비교해 같은 방향이라면 입사시험 선발 도구의 타당도가 높다고 판단할 수 있다. 성과평가 시 분포적 오류에 따라 관대화, 혹독화 등의 오류가 발생할 수 있다. 입사시험 선발 도구 타당도가 높으므로 입사시험 점수와 실제 성과는 비슷해야 한다. 우선 사원 B의 경우는 타당도가 높은 상황에서 오류의 영향을 찾기 힘들다. 사원 A의 경우 입사시험 점수에 비해 높은 성과평가 점수를 받은 이유는 평가자의 관대화 오류로 인해 나타났을 가능성이 크다. 사원 C의 경우, 높은 입사점수 이후에 성과평가 결과가 매우 낮은 이유는 혹독화 오류로 인해 나타났을 가능성이 크다. 또한, 사원 C의 높은 입사시험이 성과평가에도 영향을 미치는 후광효과가 나타나지 않았음을 알 수 있다. 사원 C는 목표관리법을 통해 원인분석 및 업무 효율 향상이 필요하다.</div>
+  </div>
+</div>
+<div class="page-indicator">47 / 63</div>
+
+<div class="card" id="card47">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1234번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">48.</div>
+    <div class="q-text">아래는 A사가 제시한 사원들의 보상체계이다. 다음 중 매슬로우의 욕구5단계이론에 따라, 아래 사례와 관련된 욕구를 하위단계부터 상위단계 순으로 올바르게 나열한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:41.620717400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card47', 1, 4)" data-num="1">① (가) – (나) – (다)</li>
+    <li onclick="checkAnswer('card47', 2, 4)" data-num="2">② (나) – (가) – (다)</li>
+    <li onclick="checkAnswer('card47', 3, 4)" data-num="3">③ (나) – (다) – (가)</li>
+    <li onclick="checkAnswer('card47', 4, 4)" data-num="4">④ (다) – (가) – (나)</li>
+    <li onclick="checkAnswer('card47', 5, 4)" data-num="5">⑤ (다) – (나) – (가)</li>
+    </ul>
+    <div class="answer-result" id="card47-result"></div>
+  </div>
+  <div class="explanation" id="card47-expl">
+    <div class="label">해설</div>
+    <div class="text">매슬로우의 욕구5단계이론은 ‘생리적 욕구–안전 욕구 – 애정과 공감 욕구 – 존경 욕구 – 자아실현 욕구’의 순서대로 이뤄져 있다. (다) 기계 설비의 안전성 점검과 근로자의 건강검진 지원은 근로자들의 안전을 보호하기 위한 활동으로, ‘안전의 욕구’와 관련된다. (가) 사내 동호회 지원을 통해 소속감을 확립하는 보상체계는 근로자들에게 조직 속에서 소통, 공감, 소속감 등의 욕구와 관련하여 ‘애정과 공감의 욕구’를 충족시켜준다. (나) 자기계발 서적 및 업무 관련 자격증 시험을 지원하는 활동은 조직의 구성원들이 ‘자아실현의 욕구’를 충족할 수 있도록 도움을 줄 수 있다. 따라서 하위단계부터 (다) –(가) –(나)의 순서대로 나열된다.</div>
+  </div>
+</div>
+<div class="page-indicator">48 / 63</div>
+
+<div class="card" id="card48">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1235번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">49.</div>
+    <div class="q-text">아래 사례와 조직몰입의 유형을 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:41.811437200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card48', 1, 3)" data-num="1">① A : 규범적 몰입, B : 정서적 몰입, C : 지속적 몰입</li>
+    <li onclick="checkAnswer('card48', 2, 3)" data-num="2">② A : 규범적 몰입, B : 지속적 몰입, C : 정서적 몰입</li>
+    <li onclick="checkAnswer('card48', 3, 3)" data-num="3">③ A : 정서적 몰입, B : 규범적 몰입, C : 지속적 몰입</li>
+    <li onclick="checkAnswer('card48', 4, 3)" data-num="4">④ A : 지속적 몰입, B : 규범적 몰입, C : 정서적 몰입</li>
+    <li onclick="checkAnswer('card48', 5, 3)" data-num="5">⑤ A : 지속적 몰입, B : 정서적 몰입, C : 규범적 몰입</li>
+    </ul>
+    <div class="answer-result" id="card48-result"></div>
+  </div>
+  <div class="explanation" id="card48-expl">
+    <div class="label">해설</div>
+    <div class="text">조직몰입은 정서적 몰입, 지속적 몰입, 규범적 몰입으로 규정된다. 정서적 몰입은 개개인의 조직에 대한 심리적 애착에 기반하여 형성되며, 지속적 몰입은 조직에 머무는 것이 떠나는 것보다 더 이익이라고 판단될 때 형성되는 몰입이다. 규범적 몰입은 조직에 대한 책임감 또는 의무감 등에 기반한 몰입이다. 따라서 A는 정서적 몰입, B는 규범적 몰입, C는 지속적 몰입을 보인다고 평가할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">49 / 63</div>
+
+<div class="card" id="card49">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1236번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">50.</div>
+    <div class="q-text">아래는 브룸의 기대이론 구성요소를 설명한 그림이다. 다음 중 A, B, C에 들어갈 용어를 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:42.001483200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card49', 1, 2)" data-num="1">① A : 기대, B : 유의성, C : 수단성</li>
+    <li onclick="checkAnswer('card49', 2, 2)" data-num="2">② A : 기대, B : 수단성, C : 유의성</li>
+    <li onclick="checkAnswer('card49', 3, 2)" data-num="3">③ A : 수단성, B : 기대, C : 유의성</li>
+    <li onclick="checkAnswer('card49', 4, 2)" data-num="4">④ A : 수단성, B : 효과성, C : 유의성</li>
+    <li onclick="checkAnswer('card49', 5, 2)" data-num="5">⑤ A : 효과성, B : 기대, C : 수단성</li>
+    </ul>
+    <div class="answer-result" id="card49-result"></div>
+  </div>
+  <div class="explanation" id="card49-expl">
+    <div class="label">해설</div>
+    <div class="text">브룸의 기대이론은 ‘기대 × 수단성 × 유의성 = 동기부여’의 공식을 제시한다. 기대는 노력을 하면 성과를 낼 수 있다는 믿음, 수단성은 성과를 내면 그에 따른 보상을 받을 것이라는 기대, 유의성은 이러한 보상이 자신에게 의미가 있는지의 정도를 나타낸다.</div>
+  </div>
+</div>
+<div class="page-indicator">50 / 63</div>
+
+<div class="card" id="card50">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1237번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">51.</div>
+    <div class="q-text">다음 중 A, B, C 팀장의 리더십 유형을 [그림2] 에서 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:38:41.227409" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card50', 1, 2)" data-num="1">① A팀 : 컨트리클럽형, B팀 : 중도형, C팀 : 팀형</li>
+    <li onclick="checkAnswer('card50', 2, 2)" data-num="2">② A팀 : 컨트리클럽형, B팀 : 무관심형, C팀 : 과업형</li>
+    <li onclick="checkAnswer('card50', 3, 2)" data-num="3">③ A팀 : 무관심형, B팀 : 중도형, C팀 : 팀형</li>
+    <li onclick="checkAnswer('card50', 4, 2)" data-num="4">④ A팀 : 과업형, B팀 : 무관심형, C팀 : 중도형</li>
+    <li onclick="checkAnswer('card50', 5, 2)" data-num="5">⑤ A팀 : 과업형, B팀 : 중도형, C팀 : 팀형</li>
+    </ul>
+    <div class="answer-result" id="card50-result"></div>
+  </div>
+  <div class="explanation" id="card50-expl">
+    <div class="label">해설</div>
+    <div class="text">리더십 관리격자도 모형(그림2)은 과업에 관한 관심 x축과 인간에 관한 관심 y축을 기반으로 한 격자로, 각 축은 1에서 9까지의 값을 가진다. A팀 팀장은 인간에 관한 관심이 높은 관계지향적 리더로, 조직의 만족도에 집중하며 팀원 및 조직원들과의 원만한 관계를 유지하고자 한다. 즉, A팀 팀장은 컨트리클럽형이다. B팀 팀장은 과업강조도와 팀원만족도도 낮은 무관심형, C팀 팀장은 인관관계보다 과업에 대한 관심이 높은 과업형 리더이다.</div>
+  </div>
+</div>
+<div class="page-indicator">51 / 63</div>
+
+<div class="card" id="card51">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1238번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">52.</div>
+    <div class="q-text">아의 리더십 유형을 근거로 할 때 각 팀장의 관리행동을 가장 적절하게 추론한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:38:41.227409" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card51', 1, 4)" data-num="1">① A팀 팀장은 업무 프로세스에 최적화된 책상 배치를 지시한다.</li>
+    <li onclick="checkAnswer('card51', 2, 4)" data-num="2">② A팀 팀장은 각 팀원의 업무 진행 정도를 파악하기 위해 수시로 보고를 받는다.</li>
+    <li onclick="checkAnswer('card51', 3, 4)" data-num="3">③ B팀 팀장은 팀원들의 역량에 따라 적절한 수준의 성과를 요구한다.</li>
+    <li onclick="checkAnswer('card51', 4, 4)" data-num="4">④ C팀 팀장은 과학적 관리법에 따라 팀 업무 규정을 설정한다.</li>
+    <li onclick="checkAnswer('card51', 5, 4)" data-num="5">⑤ C팀 팀장은 업무에 방해되지 않는 선에서 매달 생일인 팀원들을 위해 파티를 연다.</li>
+    </ul>
+    <div class="answer-result" id="card51-result"></div>
+  </div>
+  <div class="explanation" id="card51-expl">
+    <div class="label">해설</div>
+    <div class="text">A팀 팀장은 컨트리클럽형으로, 팀원들의 사회심리적 욕구를 충족시키면서 인간 중심의 조직 분위기를 통해 과업목표를 달성하려는 행동을 보인다. B팀 팀장은 무관심형으로, 업무 과정에 개입을 최소화하며 위임하고 맡기는 방임형 형태이다. 어려운 문제가 발생하더라도 해결을 위한 개입을 가능한 최소화하고, 팀원들의 역량에 따라 적절한 수준의 성과를 요구하는 등의 개입을 하지 않고 방임한다. C팀 팀장은 과업형으로, 과업에 관한 관심을 집중적으로 보이면서 인간적 관심은 표현하지 않는다. 또한, 과업중심적으로 지시하는 리더십이다.</div>
+  </div>
+</div>
+<div class="page-indicator">52 / 63</div>
+
+<div class="card" id="card52">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1239번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">53.</div>
+    <div class="q-text">맥그리거는 XY이론을 통해 인간의 동기를 바라보는 2가지 관점을 제시한다. 다음 중 Y 이론에 대한 올바르지 않은 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card52', 1, 1)" data-num="1">① 관리와 통제에 중심을 둔 안정성 추구</li>
+    <li onclick="checkAnswer('card52', 2, 1)" data-num="2">② 목표 달성에 있어 높은 책임감 수반</li>
+    <li onclick="checkAnswer('card52', 3, 1)" data-num="3">③ 자발적인 노력을 통해 자기계발 추구</li>
+    <li onclick="checkAnswer('card52', 4, 1)" data-num="4">④ 높은 잠재능력에 따른 업무 달성 능력 수반</li>
+    <li onclick="checkAnswer('card52', 5, 1)" data-num="5">⑤ 창조적인 아이디어를 통한 조직 문제 해결 추구</li>
+    </ul>
+    <div class="answer-result" id="card52-result"></div>
+  </div>
+  <div class="explanation" id="card52-expl">
+    <div class="label">해설</div>
+    <div class="text">X이론은 전통적인 관리 방법으로, 인간은 게으르고 일에 대한 책임감이나 욕망이 없으며 더 나은 방향성보다는 안정을 추구하기 때문에 통제와 관리를 통해 다루어야 한다고 주장한다. 따라서 조직 내 규범과 규제를 명확하게 하고 관리의 효율성을 높이는 방안을 세우고자 한다. 반면, Y이론은 인간들이 자신의 목표를 달성하기 위해 자발적으로 노력한다고 가정한다. 따라서 조직의 관리자는 조직의 목표가 개인의 목표와 일치되도록 조직 구조를 설계하고 이러한 자율성과 창의성이 극대화될 수 있는 여건을 제공하는 것에 초점을 맞추어야 한다고 주장한다.</div>
+  </div>
+</div>
+<div class="page-indicator">53 / 63</div>
+
+<div class="card" id="card53">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1240번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">54.</div>
+    <div class="q-text">다음 중 허츠버그의 2요인이론에 따라 아래 사례를 올바르게 연결한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:42.428097200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card53', 1, 3)" data-num="1">① 위생요인 : ㉠, ㉡, 동기요인 : ㉢, ㉣</li>
+    <li onclick="checkAnswer('card53', 2, 3)" data-num="2">② 위생요인 : ㉠, ㉢, 동기요인 : ㉡, ㉣</li>
+    <li onclick="checkAnswer('card53', 3, 3)" data-num="3">③ 위생요인 : ㉠, ㉣, 동기요인 : ㉡, ㉢</li>
+    <li onclick="checkAnswer('card53', 4, 3)" data-num="4">④ 위생요인 : ㉡, ㉢, 동기요인 : ㉠, ㉣</li>
+    <li onclick="checkAnswer('card53', 5, 3)" data-num="5">⑤ 위생요인 : ㉢, ㉣, 동기요인 : ㉠, ㉡</li>
+    </ul>
+    <div class="answer-result" id="card53-result"></div>
+  </div>
+  <div class="explanation" id="card53-expl">
+    <div class="label">해설</div>
+    <div class="text">허츠버그 2요인이론에 따르면, 직무만족에 영향을 미치는 요인을 ‘동기요인’, 직무불만족에 영향을 미치는 요인을 ‘위생요인’이라고 한다. 위생요인으로는 직무 환경의 안전, 설비, 직원들과의 관계, 급여 수준, 회사 정책 및 규율 등의 요소들이 포함된다. 동기요인으로는 성취감, 책임감, 승진 등이 포함된다. 위생요인은 충족되지 않으면 직무에 있어 불만족을 느끼나, 위생요인이 충족되더라도 직무만족에는 영향이 미미하다. 하지만 동기요인은 충족되지 않더라도 불만족에 영향을 주지 않지만 동기요인이 충족되면 직무만족 수준이 올라간다.</div>
+  </div>
+</div>
+<div class="page-indicator">54 / 63</div>
+
+<div class="card" id="card54">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1241번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">55.</div>
+    <div class="q-text">위 상황에서 리더 A 팀장이 선택할 적합한 리더십 위치는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:32:02.457496" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card54', 1, 2)" data-num="1">① ㉠</li>
+    <li onclick="checkAnswer('card54', 2, 2)" data-num="2">② ㉡</li>
+    <li onclick="checkAnswer('card54', 3, 2)" data-num="3">③ ㉢</li>
+    <li onclick="checkAnswer('card54', 4, 2)" data-num="4">④ ㉣</li>
+    <li onclick="checkAnswer('card54', 5, 2)" data-num="5">⑤ ㉤</li>
+    </ul>
+    <div class="answer-result" id="card54-result"></div>
+  </div>
+  <div class="explanation" id="card54-expl">
+    <div class="label">해설</div>
+    <div class="text">허쉬-블랜차드 모델은 부하직원의 상황에 따라 리더십을 적용해야 한다고 주장한다. 해당 사례에서 B 사원은 능력이 높고 의지가 부족한 경우로, 팀장은 참여형 리더십을 선택해야 한다. 즉, 과업에 관련한 지시보다는 B 사원과 의사결정 권한을 공유하면서 동기를 유발시킬 수 있는 역할을 수행해야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">55 / 63</div>
+
+<div class="card" id="card55">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1242번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">56.</div>
+    <div class="q-text">위 사례를 기반으로 A 팀장이 B 사원에게 실시해야 할 리더십 역할은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:32:02.457496" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card55', 1, 3)" data-num="1">① 직원에게 권한을 위임해 자율권을 부여한다.</li>
+    <li onclick="checkAnswer('card55', 2, 3)" data-num="2">② 과업 상황에 대해 명확하게 명시하고 지속해서 감독한다.</li>
+    <li onclick="checkAnswer('card55', 3, 3)" data-num="3">③ 업무에 대한 의사결정 권한을 공유하면서 동기를 유발한다.</li>
+    <li onclick="checkAnswer('card55', 4, 3)" data-num="4">④ 업무할당량을 정하고 목표 달성 여부에 따른 업무를 지시한다.</li>
+    <li onclick="checkAnswer('card55', 5, 3)" data-num="5">⑤ 원하는 업무과제에 대해 충분히 설명해 능력을 높이는 교육 기회를 제공한다</li>
+    </ul>
+    <div class="answer-result" id="card55-result"></div>
+  </div>
+  <div class="explanation" id="card55-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠에서 ㉣로 갈수록 각각 ‘고능력/고의욕 – 고능력/저의욕 – 저능력/고의욕 – 저능력/저의욕’에 맞는 리더십 스타일을 제시하며, 순서대로 ‘위임형 – 참여형 – 설득형 – 지시형’의 방법 활용을 제시한다. ①은 위임형, ②는 지시형, ③은 참여형, ④는 지시형, ⑤는 설득형에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">56 / 63</div>
+
+<div class="card" id="card56">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1243번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">57.</div>
+    <div class="q-text">아래는 사원 A와 사원 B의 근로계약서 일부이다. 사원 A가 사원 B의 근로계약 내용을 알게 되었다면, 애덤스의 공정성이론에 따라 취할 행동으로 가장 거리가 먼 것은? (단, 이외 다른 근로계약서 내용 및 조건은 모두 동일한 것으로 가정한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:42.821358900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card56', 1, 5)" data-num="1">① 근무 태만 행동을 보인다.</li>
+    <li onclick="checkAnswer('card56', 2, 5)" data-num="2">② 근로시간 단축을 요구한다.</li>
+    <li onclick="checkAnswer('card56', 3, 5)" data-num="3">③ 이직을 통해 다른 기업으로 옮긴다.</li>
+    <li onclick="checkAnswer('card56', 4, 5)" data-num="4">④ 연봉 협상을 통해 급여를 늘리고자 한다.</li>
+    <li onclick="checkAnswer('card56', 5, 5)" data-num="5">⑤ 자신보다 더 낮은 조건의 비교 상대를 찾는다.</li>
+    </ul>
+    <div class="answer-result" id="card56-result"></div>
+  </div>
+  <div class="explanation" id="card56-expl">
+    <div class="label">해설</div>
+    <div class="text">애덤스의 공정성이론은 투입 대비 보상의 비율을 자신의 비교 대상과 동일하게 맞추고자 하는 욕구가 존재하며, 이에 따라 비율이 다를 경우 공정성을 찾기 위한 다양한 행위를 한다고 주장한다. 해당 사례에서는 사원 A가 사원 B의 근로시간 대비 급여 수준에 맞도록 임금 인상이나 근로시간 단축을 요구할 수도 있고, 근무 태만이나 이직 등의 부정적 선택을 할 수도 있다. 또한, 해당 비율을 동일하게 맞춰가는 것이 근본적인 동기 요인이므로, 자신보다 더 낮은 비교 대상이 아닌, 자신과 비슷한 비교 대상을 찾고자 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">57 / 63</div>
+
+<div class="card" id="card57">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1295번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">58.</div>
+    <div class="q-text">기업의 구성원들이 기업의 목표를 달성하기 위해 수행해야 할 직무의 내용을 명확하게 하고 그 직무 수행에 필요한 권한과 책임을 부여하는 과정을 조직화라고 한다. 다음 중 조직화의 원칙으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card57', 1, 1)" data-num="1">① 효과성 원칙</li>
+    <li onclick="checkAnswer('card57', 2, 1)" data-num="2">② 전문화 원칙</li>
+    <li onclick="checkAnswer('card57', 3, 1)" data-num="3">③ 통제범위 원칙</li>
+    <li onclick="checkAnswer('card57', 4, 1)" data-num="4">④ 명령 일원화 원칙</li>
+    <li onclick="checkAnswer('card57', 5, 1)" data-num="5">⑤ 권한과 책임 원칙</li>
+    </ul>
+    <div class="answer-result" id="card57-result"></div>
+  </div>
+  <div class="explanation" id="card57-expl">
+    <div class="label">해설</div>
+    <div class="text">조직화의 원칙에 해당하지 않는 원칙은 효과성 원칙이다.</div>
+  </div>
+</div>
+<div class="page-indicator">58 / 63</div>
+
+<div class="card" id="card58">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1296번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">59.</div>
+    <div class="q-text">아래 나타난 브룸의 기대이론 모형에서 빈칸 ( A )에 들어갈 개념은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:54.281338700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card58', 1, 4)" data-num="1">① 기대</li>
+    <li onclick="checkAnswer('card58', 2, 4)" data-num="2">② 목표성</li>
+    <li onclick="checkAnswer('card58', 3, 4)" data-num="3">③ 수단성</li>
+    <li onclick="checkAnswer('card58', 4, 4)" data-num="4">④ 유의성</li>
+    <li onclick="checkAnswer('card58', 5, 4)" data-num="5">⑤ 효율성</li>
+    </ul>
+    <div class="answer-result" id="card58-result"></div>
+  </div>
+  <div class="explanation" id="card58-expl">
+    <div class="label">해설</div>
+    <div class="text">( A )는 보상이 개인적 목표에 부합되는가를 나타내는 유의성이다.</div>
+  </div>
+</div>
+<div class="page-indicator">59 / 63</div>
+
+<div class="card" id="card59">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3040번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">60.</div>
+    <div class="q-text">조직 구조는 유기적 조직과 기계적 조직으로 구분할 수 있다. 다음 중 유기적 조직의 특징에 해당하지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card59', 1, 4)" data-num="1">① 넓은 직무 범위</li>
+    <li onclick="checkAnswer('card59', 2, 4)" data-num="2">② 넓은 통제 범위</li>
+    <li onclick="checkAnswer('card59', 3, 4)" data-num="3">③ 쌍방적 의사소통</li>
+    <li onclick="checkAnswer('card59', 4, 4)" data-num="4">④ 높은 직무 공식화</li>
+    <li onclick="checkAnswer('card59', 5, 4)" data-num="5">⑤ 분권화된 의사결정</li>
+    </ul>
+    <div class="answer-result" id="card59-result"></div>
+  </div>
+  <div class="explanation" id="card59-expl">
+    <div class="label">해설</div>
+    <div class="text">기업의 외부 환경이 복잡해지면서 많은 조직이 유기적 조직 형태를 지닌다. 유기적 조직은 직무 전문화나 부문화 수준이 낮고 계층이 감소함에 따라 수평적인 팀의 구성을 활용한다. 따라서 통제 범위가 넓고 의사결정이 분권화되면서 조직원들도 원활한 소통을 통해 환경 변화에 탄력적으로 대응할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">60 / 63</div>
+
+<div class="card" id="card60">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3112번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">61.</div>
+    <div class="q-text">최근 기업들은 외부에서 직원을 채용하는 것보다 조직 내부의 인력을 대상으로 사내 모집하는 경향이 강해지고 있다. 사내 모집의 장단점에 해당하지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card60', 1, 5)" data-num="1">① 신속한 충원과 충원비용의 절감</li>
+    <li onclick="checkAnswer('card60', 2, 5)" data-num="2">② 능력 검증에 대한 정확한 평가 가능</li>
+    <li onclick="checkAnswer('card60', 3, 5)" data-num="3">③ 훈련과 조직문화 적응시간의 단축</li>
+    <li onclick="checkAnswer('card60', 4, 5)" data-num="4">④ 직원들 사이에 과대 경쟁 유발 가능</li>
+    <li onclick="checkAnswer('card60', 5, 5)" data-num="5">⑤ 불합격된 사람들의 불만 요인이 없음</li>
+    </ul>
+    <div class="answer-result" id="card60-result"></div>
+  </div>
+  <div class="explanation" id="card60-expl">
+    <div class="label">해설</div>
+    <div class="text">사내 모집은 기존의 조직 구성원이 지원하기 때문에 지원자에 대한 정확한 평가가 가능하고, 지원자 또한 모집하는 직무를 잘 이해하고 있어서 직무에 대한 비현실적인 기대감을 최소화하는 장점이 있다. 이는 직무에 대한 훈련비용과 기업문화에 적응하는 시간을 줄여주고, 채용 과정을 외부 모집보다 신속하게 진행할 수 있게 한다. 하지만 내부의 과당 경쟁이 일어날 경우 조직 분위기가 저하될 수 있고, 불합격된 사람에 의해 불만 요인이 발생할 수 있다는 단점도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">61 / 63</div>
+
+<div class="card" id="card61">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3194번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">62.</div>
+    <div class="q-text">미국 경제전문지 월스트리트저널이 만든 신조어 &#39;유리천장(glass ceiling)&#39;에 대한 설명으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card61', 1, 2)" data-num="1">① 깨지기 쉽듯 부도위험 높은 기업의 재정상태를 의미한다.</li>
+    <li onclick="checkAnswer('card61', 2, 2)" data-num="2">② 여성들의 승진을 막는 조직의 보이지 않는 장벽을 말한다.</li>
+    <li onclick="checkAnswer('card61', 3, 2)" data-num="3">③ 건물 내 열 효율을 높이기 위한 친환경 난방 구조를 말한다.</li>
+    <li onclick="checkAnswer('card61', 4, 2)" data-num="4">④ 기업의 윤리경영을 위한 최고경영층의 투명한 경영방침을 말한다.</li>
+    <li onclick="checkAnswer('card61', 5, 2)" data-num="5">⑤ 중소ㆍ중견기업이 대기업으로 성장하는 데 한계가 있는 것을 빗댄 말이다.</li>
+    </ul>
+    <div class="answer-result" id="card61-result"></div>
+  </div>
+  <div class="explanation" id="card61-expl">
+    <div class="label">해설</div>
+    <div class="text">여성들의 고위직 진출을 가로막는 회사 내 보이지 않는 장벽을 뜻하는 말로, 여성 직장인들의 승진의 최상한선, 승진을 막는 보이지 않는 장벽을 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">62 / 63</div>
+
+<div class="card" id="card62">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3286번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">63.</div>
+    <div class="q-text">보너스등 기업 보상체계의 목적 기업의 임직원은 근로에 대한 대가로 경제적 혹은 비경제적 보상을 받게 된다. 조직의 경영자가 구성원에 대한 다양한 보상을 통해 추구할 수 있는 궁극적인 목적으로 가장 적절하지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card62', 1, 4)" data-num="1">① 성과 목표 부여</li>
+    <li onclick="checkAnswer('card62', 2, 4)" data-num="2">② 필요 인재 확보 및 유지</li>
+    <li onclick="checkAnswer('card62', 3, 4)" data-num="3">③ 역량 개발 촉진</li>
+    <li onclick="checkAnswer('card62', 4, 4)" data-num="4">④ 구성원간 동질감 형성</li>
+    <li onclick="checkAnswer('card62', 5, 4)" data-num="5">⑤ 업무 성과에 대한 책임의식 부여</li>
+    </ul>
+    <div class="answer-result" id="card62-result"></div>
+  </div>
+  <div class="explanation" id="card62-expl">
+    <div class="label">해설</div>
+    <div class="text">기업과 같은 조직에서 제공하는 보상은 피고용자가 계약에 따라 근로행위를 제공하고 고용자에게서 반대급부로 받는 경제적, 비경제적 대가를 통칭하는 것이다. 보상의 유형 가운데 대표적인 것은 흔히 급여로 불리는 보수로, 고정급(정액급)과 변동급(성과급)으로 대별된다. 현금이나 유가증권으로 지급되는 급여 외에도 주거ㆍ식비ㆍ차량 제공, 자금 대출, 승진ㆍ발탁, 교육훈련, 안식휴가, 상급자의 인정 등도 광범위한 보상의 유형으로 볼 수 있다. 공정한 평가와 적절한 보상은 조직에 필요한 인재를 유치하고, 나아가 경쟁사에 빼앗기지 않고 지속적으로 유지할 수 있게 해준다. 또한 구성원이 자신의 보상 수준을 높이기 위해 필요한 역량을 파악하고 스스로 증진시키는 노력을 기울이도록 유인을 제공한다. 산업이나 직종별로 정도의 차이는 있지만, 역량과 업무실적을 개인별 보상 수준에 차등 반영해야 한다는 데 대해서는 대체로 공감대가 형성돼 있기 때문에 구성원간에 동질감보다는 위화감이 조성될 가능성이 커지고 있다고 볼 수 있다. 따라서 경영자는 조직 분위기와 구성원 사기가 저하되지 않도록 공정한 평가시스템과 기업문화 관리에 항시 주의를 기울일 필요가 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">63 / 63</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>

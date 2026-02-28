@@ -1,0 +1,2457 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 국제경제(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">국제경제(마추다) · 총 88문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 4번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">다음은 관세에 대한 설명이다. 이 설명으로 옳은 관세의 종류를 알맞게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:01.248311200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 2)" data-num="1">① (A) : 반덤핑관세 (B) : 보복관세</li>
+    <li onclick="checkAnswer('card0', 2, 2)" data-num="2">② (A) : 상계관세 (B) : 보복관세</li>
+    <li onclick="checkAnswer('card0', 3, 2)" data-num="3">③ (A) : 보복관세 (B) : 상계관세</li>
+    <li onclick="checkAnswer('card0', 4, 2)" data-num="4">④ (A) : 상계관세 (B) : 반덤핑관세</li>
+    <li onclick="checkAnswer('card0', 5, 2)" data-num="5">⑤ (A) : 보복관세 (B) : 반덤핑관세</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">A는 수출국이 수출품에 보조금을 지급하는 경우 수입국이 이에 의한 경쟁력을 상쇄시키기 위하여 부과하는 누진세인 상계관세(compensation duties)에 대한 설명이며 B는 자국상품에 대해 불리한 대우를 하는 나라의 상품에 대한 보복의 성격을 띤 관세인 보복관세(retaliatory duties)에 대한 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 88</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 14번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">다음은 환위험 관리방안에 대한 설명이다. 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:02.633286800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card1', 2, 1)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card1', 3, 1)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card1', 4, 1)" data-num="4">④ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card1', 5, 1)" data-num="5">⑤ ㉠, ㉡, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">리딩(leading)은 환율하락을 예상하여 수출대금의 결제시기를 앞당기는 방법을 말하며, 래깅(lagging)은 환율상승을 예상하여 수출대금의 결제시기를 늦추는 방법을 말한다. 매칭(matching)은 외화자금의 유입과 유출을 통화별·만기별로 일치시킴으로써 외화자금 흐름 불일치에서 발생할 수 있는 환위험을 제거하는 것을 말한다. ㉢은 원화표시가 아니라 외환표시 현금유입과 유출이다. ㉣은 수출업체가 달러가치 하락위험을 제거하기 위해서는 선물환 매수가 아니라 선물환 매도를 한다(반대로 수입업체는 달러가치 상승위험을 제거하기 위해서 선물환 매수를 함).</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 88</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 27번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">다음의 설명 가운데 (가), (나), (다), (라)에 맞는 용어를 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:05.865899300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 3)" data-num="1">① (가) 명목 (나) 실효 (다) 실질 (라) 실질실효</li>
+    <li onclick="checkAnswer('card2', 2, 3)" data-num="2">② (가) 일반 (나) 실질 (다) 실효 (라) 실효실질</li>
+    <li onclick="checkAnswer('card2', 3, 3)" data-num="3">③ (가) 명목 (나) 실질 (다) 실효 (라) 실질실효</li>
+    <li onclick="checkAnswer('card2', 4, 3)" data-num="4">④ (가) 일반 (나) 실효 (다) 가중 (라) 실효실질</li>
+    <li onclick="checkAnswer('card2', 5, 3)" data-num="5">⑤ (가) 명목 (나) 가중 (다) 실질 (라) 실질실효</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">명목환율은 일반적으로 은행 간 거래에 적용되는 환율이며, 실질환율은 실제 구매력까지 반영해 조정한 환율이다. 실효환율은 통상 각국의 통화를 자국무역에서 차지하는 상대국의 점유율로 가중한 평균환율로 산출하며, 실질실효환율은 교역국 간의 물가변동을 반영한 실효환율로서 실효환율을 교역상대국의 가중상대물가지수로 나누어 산출한다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 88</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 58번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">A국은 휴대폰 수출대국이다. A국 안에서의 부품가격상승으로 휴대폰 생산량이 줄었을 때의 효과에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 5)" data-num="1">① 휴대폰의 국제가격은 상승한다.</li>
+    <li onclick="checkAnswer('card3', 2, 5)" data-num="2">② A국의 휴대폰 수출이 감소한다.</li>
+    <li onclick="checkAnswer('card3', 3, 5)" data-num="3">③ A국 안에서의 휴대폰 가격이 상승한다.</li>
+    <li onclick="checkAnswer('card3', 4, 5)" data-num="4">④ A국으로부터 휴대폰을 수입하는 국가의 소비자 후생이 감소한다.</li>
+    <li onclick="checkAnswer('card3', 5, 5)" data-num="5">⑤ A국으로부터 휴대폰을 수입하는 국가의 국내 휴대폰 생산이 감소한다.</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">A국은 휴대폰 수출대국이므로, A국의 생산감소는 휴대폰의 국제가격을 상승시킨다. 이로 인해 A국의 휴대폰 수출은 감소하게 되고 A국가로부터 휴대폰을 수입하는 국가의 소비자 후생은 감소하게 된다. 또한 A국가로부터 휴대폰을 수입하는 국가는 국내 휴대폰 생산을 증가시키게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 88</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 59번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">구매력평가설에 대한 설명으로 옳지 않은 것을 고르면?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 2)" data-num="1">① 일물일가의 법칙을 국가 간에 적용한 것이다.</li>
+    <li onclick="checkAnswer('card4', 2, 2)" data-num="2">② 국가 간 자본이동에 대한 제약이 있는 경우 성립하지 않는다.</li>
+    <li onclick="checkAnswer('card4', 3, 2)" data-num="3">③ 경제통합이 크게 일어날수록 구매력평가설에 보다 접근할 것이다.</li>
+    <li onclick="checkAnswer('card4', 4, 2)" data-num="4">④ 장기적으로 국가 간 실질환율이 일정한 값을 가져야 한다는 것을 의미한다.</li>
+    <li onclick="checkAnswer('card4', 5, 2)" data-num="5">⑤ 무역장벽이나 가격의 경직성 등으로 인하여 실제로 구매력평가설은 제대로 성립하지 않는다.</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력평가설은 양국 간의 물가수준 차이가 곧 환율로 반영된다는 이론을 말한다. 균형환율 수준 또는 변화율은 각국의 물가수준, 물가변동율을 반영한다. 경제통합이 크게 일어날수록 구매력평가설에 보다 접근할 것이며, 무역장벽이나 가격의 경직성 등은 구매력평가설을 방해하는 요소들이다. 구매력평가설과 국가 간 자본이동은 관계가 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 88</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 69번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">한때 국제외환시장에서 달러당 1,300원 부근까지 급락했던 원화값이 최근 달러당 1,100원 부근까지 상승했다. 이와 같은 상황에서 일어날 수 있는 현상으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 2)" data-num="1">① 외채부담 감소</li>
+    <li onclick="checkAnswer('card5', 2, 2)" data-num="2">② 수출기업 주가 상승</li>
+    <li onclick="checkAnswer('card5', 3, 2)" data-num="3">③ 물가 상승 압력의 완화</li>
+    <li onclick="checkAnswer('card5', 4, 2)" data-num="4">④ 달러표시 1인당 국민소득 증가</li>
+    <li onclick="checkAnswer('card5', 5, 2)" data-num="5">⑤ 한국기업들의 주미 지·상사 체류비 지출 감소</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">원화값 상승은 수입원자재 가격 하락으로 이어져 물가상승부담이 줄어든다. 같은 규모의 달러를 갚거나 지출하기 위해 마련해야 하는 원화 부담이 줄기 때문에 외채나 해외 지·상사 체류비 지출 부담도 함께 감소한다. 종전보다 적은 원화로 더 많은 달러를 받을 수 있기 때문에 달러표시 1인당 국민소득이 증가한다. 다만, 원화값 강세로 수출상품의 달러표시 가격경쟁력이 떨어져 수출기업 주가에는 악영향을 미친다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 88</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 80번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">자국통화의 가치가 평가절하될 경우 나타날 수 있는 J-곡선 효과를 올바르게 설명한 것을 모두 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:15.393256400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card6', 2, 4)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card6', 3, 4)" data-num="3">③ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card6', 4, 4)" data-num="4">④ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card6', 5, 4)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">J-곡선 효과란 자국통화의 가치가 평가절하될 경우 초기에는 경상수지가 오히려 악화되지만 일정 시간이 지나면 장기적으로 경상수지가 개선되는 것으로, 이는 가격변동에 따른 수출입 수요의 단기탄력성이 낮은데 기인하고 있다. 구체적으로 환율이 변동되더라도 새로운 수출입계약에 의한 수출입의 변동까지는 일정 시간, 즉 가격변동에 의한 수출입 수량변동까지는 어느 정도 시간이 필요하므로, 자국통화의 평가절하가 초기에는 수출의 증가에 의한 수출액의 증가보다는 수입액 부담을 가중시켜 경상수지를 오히려 악화시킬 수 있음을 보여주고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 88</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 81번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">다음 빈칸에 들어갈 말로 가장 적절히 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:15.674606400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 2)" data-num="1">① ㉠: 자국에서 생산, ㉡: B국에서 수입, ㉢: 무역 창출, ㉣: C국에서 수입, ㉤: 무역 전환</li>
+    <li onclick="checkAnswer('card7', 2, 2)" data-num="2">② ㉠: 자국에서 생산, ㉡: B국에서 수입, ㉢: 무역 창출, ㉣: B국에서 수입, ㉤: 무역 전환</li>
+    <li onclick="checkAnswer('card7', 3, 2)" data-num="3">③ ㉠: B국에서 수입, ㉡: C국에서 수입, ㉢: 무역 전환, ㉣: C국에서 수입, ㉤: 무역 전환</li>
+    <li onclick="checkAnswer('card7', 4, 2)" data-num="4">④ ㉠: C국에서 수입, ㉡: B국에서 수입, ㉢: 무역 전환, ㉣: B국에서 수입, ㉤: 무역 창출</li>
+    <li onclick="checkAnswer('card7', 5, 2)" data-num="5">⑤ ㉠: C국에서 수입, ㉡: C국에서 수입, ㉢: 무역 창출, ㉣: C국에서 수입, ㉤: 무역 창출</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">A국이 수입배터리에 100% 관세를 부과하는 경우, A국 배터리의 생산비는 $10, B국에서 A국으로 수입된 배터리의 비용은 $16, C국에서 A국으로 수입된 배터리 비용은 $12이므로, ㉠ A국은 배터리를 자국에서 생산하여 소비한다. A국과 B국이 FTA를 맺은 경우, A국 배터리 생산비는 $10, B국에서 수입한 배터리 비용은 $8, C국산 배터리 비용은 여전히 $12다. 따라서 ㉡ A국은 B국에서 배터리를 수입하여 비용을 절감할 수 있다. 이처럼 관세동맹으로 인해 역내에서 관세가 제거되었을 때 어떤 상품의 생산지가 역내에서 생산비가 높은 국가(A국: $10)로부터 생산비가 더 낮은 국가(B국: $8)로 이동되면서 무역이 발생하는 현상을 ㉢ 무역창출효과라 한다. 한편, A국이 수입배터리에 50% 관세를 부과하는 경우, A국 배터리의 생산비는 $10, B국에서 A국으로 수입된 배터리의 비용은 $12, C국에서 A국으로 수입된 배터리 비용은 $9이므로, A국은 배터리를 C국에서 수입한다. A국과 B국이 FTA를 맺은 경우, A국 배터리 생산비는 $10, B국에서 수입한 배터리 비용은 $8, C국산 배터리 비용은 여전히 $9다. 따라서 ㉣ A국은 B국에서 배터리를 수입하여 비용을 절감할 수 있다. 이처럼 관세동맹으로 인해 역내에서 관세가 제거되었을 때 어떤 상품의 생산지가 역내에서 생산비가 낮은 국가(C국: $6)로부터 생산비가 높은 국가(B국: $8)로 이동되면서 무역이 발생하는 현상을 무역전환효과라 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 88</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 83번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">글로벌화가 진전됨에 따라 세계무역 규모도 증가하고 있다. 수입국의 수입재화(Q)에 대한 수요곡선(D) 및 공급곡선(S)을 이용하여 무역의 경제적 효과에 대한 설명 중 옳지 않은 것끼리 짝지어진 것은? 경제적 후생변화는 소비자 및 생산자 잉여로 계산된다고 가정하며 수입증대로 국내시장 가격은 P0에서 P1로 하락하였다.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:16.239342200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 1)" data-num="1">① ㉠, ㉢</li>
+    <li onclick="checkAnswer('card8', 2, 1)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card8', 3, 1)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card8', 4, 1)" data-num="4">④ ㉡, ㉤</li>
+    <li onclick="checkAnswer('card8', 5, 1)" data-num="5">⑤ ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">그림에서 보아 수입국의 소비자잉여는 B+D만큼 증가하고 생산자잉여는 B만큼 감소해서 총잉여는 D만큼 증가하므로 생산자잉여 감소분이 소비자잉여 증가분보다 언제나 작다. 국제무역으로 수출국과 수입국 모두 국가 전체의 경제적 후생은 증가하나 양국의 모든 계층이 동등하게 이득이 증가하는 것은 아니다. 계층 간 소득격차가 발생하여 정부의 소득재분배 정책이 수반되어야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 88</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 153번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">정책금리 인상이 환율, 시장금리, 소비, 투자 등 총수요에 미치는 영향을 올바르게 설명한 것을 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:30.091700100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card9', 2, 5)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card9', 3, 5)" data-num="3">③ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card9', 4, 5)" data-num="4">④ ㉡, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card9', 5, 5)" data-num="5">⑤ ㉠, ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">세계경기 침체가 예상 밖으로 지속된다면 경제의 총수요 하락으로 단기금리 상승에도 불구하고 장기금리는 오히려 하락할 수도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 88</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 155번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">다음 중 환율하락(원화 강세)이 경제에 미치는 영향으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 5)" data-num="1">① 원자재의 수입의존도가 높은 기업은 원가절감효과를 볼 수 있다.</li>
+    <li onclick="checkAnswer('card10', 2, 5)" data-num="2">② 외화자산보다 외화부채가 많은 기업은 환율하락에 따른 이익을 얻게 된다.</li>
+    <li onclick="checkAnswer('card10', 3, 5)" data-num="3">③ 해외에 유학생 자녀를 두고 있는 가계의 부담이 적어진다.</li>
+    <li onclick="checkAnswer('card10', 4, 5)" data-num="4">④ 수출비중이 높은 제조업의 경우 환율하락으로 경쟁력이 약화될 수 있다.</li>
+    <li onclick="checkAnswer('card10', 5, 5)" data-num="5">⑤ 해외에서 독자사업을 영위하는 국내기업 현지법인은 환율변동으로 이익을 얻게 된다.</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">환율이 하락하더라도 외화표시 해외사업장의 수익은 변하지 않는다. 예를 들어, 미국에서 재화를 생산하여 미국시장에 판매하는 기업의 경우 달러표시 수익은 변하지 않는다. 그러나 환율이 하락하면 원화표시 수익은 감소하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 88</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 156번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">다음 중 자본수지가 개선되는 상황을 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:30.329397200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 4)" data-num="1">① ㉠, ㉢</li>
+    <li onclick="checkAnswer('card11', 2, 4)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card11', 3, 4)" data-num="3">③ ㉡, ㉤</li>
+    <li onclick="checkAnswer('card11', 4, 4)" data-num="4">④ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card11', 5, 4)" data-num="5">⑤ ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">㉢과 ㉣은 자본수지(투자수지)가 개선되는 경우이며, ㉠, ㉡, ㉤은 자본수지가 악화되는 경우다.</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 88</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 165번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">다음의 표는 A국과 B국의 설탕과 자동차를 생산해내기 위한 노동투입량이다. 양국은 무역 이전 설탕과 자동차를 노동투입만으로 각각 10단위씩 생산·소비하고 있다고 가정할 때 다음 중 옳지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:32.362896200" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:32.555672100" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:32.748815600" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:33.130546300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 4)" data-num="1">① A국의 노동부존량은 30단위, B국의 노동부존량은 140단위다.</li>
+    <li onclick="checkAnswer('card12', 2, 4)" data-num="2">② 설탕생산의 기회비용은 A국이 B국보다 낮다.</li>
+    <li onclick="checkAnswer('card12', 3, 4)" data-num="3">③ 자동차 생산의 기회비용은 B국이 A국보다 낮다.</li>
+    <li onclick="checkAnswer('card12', 4, 4)" data-num="4">④ 비교우위에 따라 특화한다면, A국의 설탕 생산량은 30톤, B국의 자동차생산량은 40대가 된다.</li>
+    <li onclick="checkAnswer('card12', 5, 4)" data-num="5">⑤ 양국이 1:1 가격비로 설탕과 자동차 15단위를 교환하면 모두 무역 이전보다 많은 재화 소비가 가능하다.</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">각국의 기회비용은 다음과 같다. 각국은 기회비용이 낮은 재화생산에 비교우위를 갖게 된다. A국은 설탕, B국은 자동차 생산에 특화하여 양국의 국내가격비 사이인 1:1로 설탕 15톤, 자동차 15대를 교환하면 양국 모두 무역이전보다 더 많은 재화 소비가 가능해진다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 88</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 166번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">다음은 국내 쇠고기 시장 개방과 관세 부과에 대한 효과를 분석하기 위한 쇠고기 시 장에 대한 설명과 그래프다. 관세부과 이전 쇠고기 시장 개방 효과에 대한 다음 설명 중 잘못된 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:33.414293500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 5)" data-num="1">① 국내 생산자들의 쇠고기 생산량은 70만 톤에서 30만 톤으로 감소한다.</li>
+    <li onclick="checkAnswer('card13', 2, 5)" data-num="2">② 국내 소비자들의 쇠고기 소비량은 70만 톤에서 100만 톤으로 늘어난다.</li>
+    <li onclick="checkAnswer('card13', 3, 5)" data-num="3">③ 쇠고기 시장 개방으로 외국산 쇠고기는 70만 톤이 수입된다.</li>
+    <li onclick="checkAnswer('card13', 4, 5)" data-num="4">④ 쇠고기 시장 개방 후 국내 소비자 잉여는 3,400억 원이 증가한다.</li>
+    <li onclick="checkAnswer('card13', 5, 5)" data-num="5">⑤ 쇠고기 시장 개방 후 국내 생산자 잉여는 2,800억 원이 감소한다.</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">쇠고기 시장 개방 후 국내 생산자 잉여는 2,000억 원={(40×30)+(40×40/2)}이 감소한다. 국내 소비자 잉여 증가는 3,400억 원={(40×70)+(40×30/2)}이 맞다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 88</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 167번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">다음은 국내 쇠고기 시장 개방과 관세 부과에 대한 효과를 분석하기 위한 쇠고기 시 장에 대한 설명과 그래프다. 수입 쇠고기에 대해 관세를 부과하는 효과로 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:33.731338100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 4)" data-num="1">① 국내 생산자들의 쇠고기 생산량은 50만 톤이 된다.</li>
+    <li onclick="checkAnswer('card14', 2, 4)" data-num="2">② 국내 소비자들의 쇠고기 소비량은 85만 톤이 된다.</li>
+    <li onclick="checkAnswer('card14', 3, 4)" data-num="3">③ 국내 생산자 잉여는 쇠고기 시장 개방 전보다 1,200억 원이 감소한다.</li>
+    <li onclick="checkAnswer('card14', 4, 4)" data-num="4">④ 국내 소비자 잉여는 쇠고기 시장 개방 전보다 1,400억 원이 증가한다.</li>
+    <li onclick="checkAnswer('card14', 5, 4)" data-num="5">⑤ 정부의 관세 징수액은 700억 원이지만 관세부과로 인한 사회적 손실 350억 원이 추 가로 발생한다.</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">관세 부과로 국내 소비자 잉여는 쇠고기 시장 개방 이전보다 1,550억 원={(20×70)+(20×15/2)}이 증가한다. 국내 생산자 잉여 감소는 1,200억 원={(20×50)+(20×20/2)}이다. 관세징수액과 사회적 손실은 각각 700억 원과 350억 원이 맞다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 88</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 174번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">아래 표는 A국의 국제수지표다. A국의 경상수지는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:35.774273700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 4)" data-num="1">① 50억 원 적자</li>
+    <li onclick="checkAnswer('card15', 2, 4)" data-num="2">② 50억 원 흑자</li>
+    <li onclick="checkAnswer('card15', 3, 4)" data-num="3">③ 70억 원 적자</li>
+    <li onclick="checkAnswer('card15', 4, 4)" data-num="4">④ 100억 원 적자</li>
+    <li onclick="checkAnswer('card15', 5, 4)" data-num="5">⑤ 100억 원 흑자</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">경상수지에 속하는 거래는 재화·서비스·이전거래다. 따라서 200+100+50-300-150이므로 100억 원이 적자다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 88</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 188번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">지난 9월 중 외환시장에서 원화값은 달러당 1,200원대에서 1,100원대에 진입하는 강세(환율 하락)를 보였다. 당시 원화값이 강세를 나타낸 이유를 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:38.100574300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 4)" data-num="1">① ㉠, ㉡, ㉣</li>
+    <li onclick="checkAnswer('card16', 2, 4)" data-num="2">② ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card16', 3, 4)" data-num="3">③ ㉠, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card16', 4, 4)" data-num="4">④ ㉡, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card16', 5, 4)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">외환시장에서 원화의 가치가 상승하기 위해서는 달러화 수요가 감소하거나, 달러화의 공급이 늘어야 한다. 원화가 강세를 보이는 것은 ㉡, ㉢, ㉤이다. ㉠ 외환당국이 달러화 매입가능성을 시사하는 경우, 외환시장에서는 단기적으로 달러화를 사들이는 투자자들이 늘어나며 달러화가 강세, 원화는 약세를 보이게 된다. ㉡ 국내경기 부진과 신종플루 확산 영향으로 국외여행이 감소하면, 달러화의 수요가 감소하므로 원화는 강세를 보인다. ㉢ 공기업의 국외채권 발행으로 달러화의 공급이 증가하므로 원화는 강세를 보인다. ㉣ 달러화의 수요가 증가하므로, 원화는 약세를 보인다. ㉤ 현재 저평가된 원화의 실효환율이 회복될 것이므로, 원화는 강세를 보인다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 88</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 210번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">다음은 구매력 평가설(Purchasing Power Parity)에 대한 설명이다. 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:41.829119900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card17', 2, 4)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card17', 3, 4)" data-num="3">③ ㉢, ㉤</li>
+    <li onclick="checkAnswer('card17', 4, 4)" data-num="4">④ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card17', 5, 4)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력 평가설은 국가 간의 자본이동과는 무관하다. 국가 간 자본이동을 통해 환율이동을 설명하는 것은 이자율 평가설이다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 88</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 211번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">수출 의존도가 높은 나라에서 국제투자자금이 이탈할 경우 나타날 수 있는 현상으로 가장 적절한 것은? 자본수지 통화 경상수지</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 4)" data-num="1">① 개선 강세 악화</li>
+    <li onclick="checkAnswer('card18', 2, 4)" data-num="2">② 개선 강세 개선</li>
+    <li onclick="checkAnswer('card18', 3, 4)" data-num="3">③ 악화 약세 악화</li>
+    <li onclick="checkAnswer('card18', 4, 4)" data-num="4">④ 악화 약세 개선</li>
+    <li onclick="checkAnswer('card18', 5, 4)" data-num="5">⑤ 악화 안정 개선</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">한 나라에서 금융위기로 국제투자자금이 국내에서 급속도로 이탈하면, 외환시장에서는 외환의 공급감소로 환율이 상승(자국 통화가치 하락)한다. 따라서 자본수지는 악화된다. 한편 환율의 상승은 수출상품 외화 표시가격의 하락을 초래하여 경상수지를 개선시킨다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 88</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 294번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">다음의 도표는 무역이 이루어지기 이전의 A국 컴퓨터시장을 나타내고 있다. 컴퓨터의 국제 가격이 대당 1,200달러인 상황에서 A국이 국제무역에 참여할 때, 나타날 수 있는 변화를 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:52.357580400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 3)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card19', 2, 3)" data-num="2">② ㉡, ㉣</li>
+    <li onclick="checkAnswer('card19', 3, 3)" data-num="3">③ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card19', 4, 3)" data-num="4">④ ㉡, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card19', 5, 3)" data-num="5">⑤ ㉠, ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">국제무역으로 컴퓨터가격이 2,100달러에서 1,200달러로 하락함에 따라 국내 컴퓨터 산업은 침체되며, 그 결과 이윤이 감소하고 실업자가 발생한다. 또한 국내에서 거래되는 컴퓨터가격은 하락하며 거래량은 증가한다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 88</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 297번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">환율이 1달러=1,200원에서 1달러=1,500원이 되었다. 다음 중 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:53.000830100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card20', 2, 4)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card20', 3, 4)" data-num="3">③ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card20', 4, 4)" data-num="4">④ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card20', 5, 4)" data-num="5">⑤ ㉡, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">환율인상으로 평가절하가 되어, 수출경쟁력이 강화되었다. ㉣ 이자율이 불변일 경우, 차익거래의 유인이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 88</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 299번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">아래 도표는 시간의 변화에 따른 원화에 대한 달러화-엔화의 환율 변화다. ㉠과 ㉡시기에 대한 설명으로 가장 옳은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:53.273804200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 5)" data-num="1">① ㉠시기에는 ㉡시기보다 미국으로 제품을 수출하는 우리기업의 가격경쟁력이 더 강화된다.</li>
+    <li onclick="checkAnswer('card21', 2, 5)" data-num="2">② ㉡시기에는 엔화가 달러화보다 강세를 보인다.</li>
+    <li onclick="checkAnswer('card21', 3, 5)" data-num="3">③ ㉠시기에는 원화의 가치가 하락하나, ㉡시기에는 그렇지 않다.</li>
+    <li onclick="checkAnswer('card21', 4, 5)" data-num="4">④ 미국을 여행하려는 사람의 경우, ㉡시기가 ㉠시기보다 유리하다.</li>
+    <li onclick="checkAnswer('card21', 5, 5)" data-num="5">⑤ 한국시장을 두고 일본기업과 경쟁하는 미국기업은 ㉠시기가 ㉡시기에 비해서 유리하다.</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">다음과 같이 예를 든다. ㉠시기: 1,000원/1달러, 1,300원/100엔, ㉡시기: 1,500원/1달러, 1,400원/100엔 ① ㉠과 ㉡시기 모두 원화는 평가절하되어 수출경쟁력은 강화되었다. ② ㉡시기에는 달러화가 엔화보다 강세, ③ ㉠과 ㉡시기 모두 원화가치 하락, ④ ㉠시기에는 미국여행이 유리하고, ㉡시기에는 일본여행이 상대적으로 유리하다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 88</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 305번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">다음은 무역구제제도의 유형이다. ㉠, ㉡, ㉢에 들어갈 말로 알맞게 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:54.712686100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 1)" data-num="1">① ㉠ 덤핑차액 ㉡ 상계관세 ㉢ 세이프가드</li>
+    <li onclick="checkAnswer('card22', 2, 1)" data-num="2">② ㉠ 덤핑차액 ㉡ 세이프가드 ㉢ 상계관세</li>
+    <li onclick="checkAnswer('card22', 3, 1)" data-num="3">③ ㉠ 정상가액 ㉡ 세이프가드 ㉢ 상계관세</li>
+    <li onclick="checkAnswer('card22', 4, 1)" data-num="4">④ ㉠ 덤핑가액 ㉡ 세이프가드 ㉢ 상계관세</li>
+    <li onclick="checkAnswer('card22', 5, 1)" data-num="5">⑤ ㉠ 덤핑가액 ㉡ 상계관세 ㉢ 세이프가드</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">반덤핑관세는 외국물품이 자국 내 정상가격보다 크게 인하된 가격으로 수입될 때, 그 차액만큼 관세가 부과된다. 상계관세는 외국의 보조금에 대해 정부의 관세를 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 88</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 329번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">아래와 같은 상황에서 가장 일어나기 어려운 결과를 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:12:00.156958" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 5)" data-num="1">① 자유무역이 이루어지면 각국의 산업구조는 더욱 차별화된다.</li>
+    <li onclick="checkAnswer('card23', 2, 5)" data-num="2">② 무역을 하는 경우에 두 국가의 후생 수준을 증가시킬 수 있다.</li>
+    <li onclick="checkAnswer('card23', 3, 5)" data-num="3">③ 자유무역이 이루어지면 두 국가 간의 생산 요소 가격비율은 같아질 수 있다.</li>
+    <li onclick="checkAnswer('card23', 4, 5)" data-num="4">④ A국가는 노동집약적 상품인 X재, B국가는 자본집약적인 상품인 Y재를 수출한다.</li>
+    <li onclick="checkAnswer('card23', 5, 5)" data-num="5">⑤ 무역을 하지 않는 경우 X재화의 상대 가격(X재의 가격/Y재의 가격)은 A국이 B국보다 높다.</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">A국가는 노동력이 풍부한 국가이기 때문에 B국가에 비해 임금이 상대적으로 낮고 이자율이 상대적으로 높다. 따라서 노동집약적 재화인 X재는 임금이 낮은 A국에서 가격이 낮아 비교우위를 갖게 돼 A국가는 X재를 수출하게 되고, B국가는 Y재를 수출하게 된다. 무역 이후 A국에서는 노동집약적 상품인 X재 생산이 증가하고, 노동수요가 늘어나 임금은 상승한다. 반면 B국에서는 자본집약적 상품인 Y재 생산이 증가하고 자본수요가 늘어나 이자율은 상승한다. 자유무역이 이루어지면 A국의 생산요소 가격비율은 증가하고, B국의 생산요소 가격비율은 감소해 결국 같아질 수 있다. 자유무역이 이루어지면 X재에 비교우위를 갖는 A국가는 X재화의 생산이 늘어나며, Y재에 비교우위를 갖는 B국가는 Y재화의 생산이 늘어난다. 따라서 각국의 산업구조는 더욱 차별화된다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 88</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1059번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">지난 9월 중 외환시장에서 원화값은 달러당 1,200원대에서 1,100원대에 진입하는 강세(환율 하락)를 보였다. 원화가치가 상승한 원인으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 4)" data-num="1">① 국내 기업의 실적 상승에 따른 외국인의 주식 매입이 증가했다.</li>
+    <li onclick="checkAnswer('card24', 2, 4)" data-num="2">② 국내 경기 부진과 유행병의 영향으로 국외 여행이 감소했다.</li>
+    <li onclick="checkAnswer('card24', 3, 4)" data-num="3">③ 달러화 차입 여건이 호전되며 공기업의 국외 채권 발행이 증가했다.</li>
+    <li onclick="checkAnswer('card24', 4, 4)" data-num="4">④ 국내 외환시장에서 안전자산 선호 영향으로 달러화 수요가 증가했다.</li>
+    <li onclick="checkAnswer('card24', 5, 4)" data-num="5">⑤ 물가·무역 규모를 반영한 원화의 실질실효환율이 8월 현재 저평가된 상태였다.</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">외환시장에서 원화의 가치가 상승하기 위해서는 달러화 수요가 감소하거나, 달러화의 공급이 늘어야 한다. 외국인의 국내 투자가 증가하면 달러화 공급이 늘어 원화가치가 상승하게 된다. 국내 경기 부진과 유행병의 영향으로 국외 여행이 감소하면, 달러화의 수요가 감소하므로 원화는 강세를 보인다. 공기업의 국외 채권 발행으로 달러화의 공급이 증가하므로 원화는 강세를 보인다. 달러화의 수요가 증가하므로, 원화는 약세를 보인다. 현재 저평가된 원화의 실효환율이 회복될 것이므로, 원화는 강세를 보인다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 88</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1060번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">아래 그림은 우리나라 외환시장에서 달러화에 대한 수요와 공급곡선의 이동을 나타낸 것이다. 다음 중 (가), (나)에 대한 원인을 올바르게 짝지은 것은? (단, 국가의 신용 등 다른 조건은 일정하다고 가정한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:10.696971500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 2)" data-num="1">① (가) 자동차, 반도체 등의 수출 증가, (나) 국내 외국인 관광객 감소</li>
+    <li onclick="checkAnswer('card25', 2, 2)" data-num="2">② (가) 외국에 지급하는 로열티의 증가, (나) 자동차, 반도체 등의 수출 감소</li>
+    <li onclick="checkAnswer('card25', 3, 2)" data-num="3">③ (가) 경기 불황에 따른 원유 수입 감소, (나) 외국인의 국내 주식 투자 증가</li>
+    <li onclick="checkAnswer('card25', 4, 2)" data-num="4">④ (가) 한류 붐으로 외국인 관광객 증대, (나) 외국에 대한 기술 수출의 증가</li>
+    <li onclick="checkAnswer('card25', 5, 2)" data-num="5">⑤ (가) 외국인의 국내 주식 투자 감소, (나) 한류 붐으로 외국인 관광객 증대</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">변동환율제인 우리나라에서 환율은 외화의 수요와 공급에 의해서 결정된다. (가)는 외화의 수요 증대로 인한 명목환율 상승, (나)는 외화의 공급 감소로 인한 명목환율 상승이다. ②에서와 같이 외국에 지급하는 로열티가 증가할 경우에 (가)와 같이 외화의 수요곡선이 이동하며, 자동차, 반도체 등의 수출이 감소할 경우에 (나)와 같이 외화의 공급곡선이 이동한다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 88</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1061번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">다음 중 구매력평가설(Purchasing Power Parity)에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 2)" data-num="1">① 거래비용과 비교역재가 없어야 타당하다.</li>
+    <li onclick="checkAnswer('card26', 2, 2)" data-num="2">② 이자율 차이를 상쇄하는 방향으로 환율이 변동한다.</li>
+    <li onclick="checkAnswer('card26', 3, 2)" data-num="3">③ 차익거래가 존재할 수 없는 수준에서 환율이 결정된다.</li>
+    <li onclick="checkAnswer('card26', 4, 2)" data-num="4">④ 빅맥지수와 카페라테지수는 구매력평가설을 활용한 예다.</li>
+    <li onclick="checkAnswer('card26', 5, 2)" data-num="5">⑤ 두 국가 중 한 국가의 물가가 상승하면, 해당국의 통화가치는 상대적으로 하락한다.</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력평가설은 범세계적으로 일물일가의 법칙이 성립할 수 있도록 각국 화폐의 구매력에 의해 환율이 수렴한다는 이론이다. 자본거래가 자유로울 때 이자율의 차이로 해외자본의 투자 수익률의 차이가 발생하지 않도록 환율이 변동한다는 이론은 이자율평형설에 대한 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 88</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1062번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">아래 그림은 자유무역으로 A국 컴퓨터 시장이 개방되기 전 상황을 나타내고 있다. 컴퓨터의 국제 가격이 대당 1,200달러인 상황에서 A국이 모든 관세와 규제를 철폐했을 때 나타날 수 있는 경제 현상을 [보기]에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:11.002903600" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:11.198504400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 3)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card27', 2, 3)" data-num="2">② ㉡, ㉣</li>
+    <li onclick="checkAnswer('card27', 3, 3)" data-num="3">③ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card27', 4, 3)" data-num="4">④ ㉡, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card27', 5, 3)" data-num="5">⑤ ㉠, ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">컴퓨터 시장 개방으로 국내 컴퓨터 가격이 2,100달러에서 1,200달러로 하락함에 따라 국내 컴퓨터 산업은 침체되며, 그 결과 이윤이 감소하고 실업자가 발생한다. 반면 국내 컴퓨터 가격은 하락해 거래량은 증가한다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 88</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1063번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">아래는 그래프는 최근 원달러 환율 변화를 나타낸 것이다. 이와 같은 환율 변화로 나타날 수 있는 경제 상황을 올바르게 추론한 것을 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:11.424493100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card28', 2, 5)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card28', 3, 5)" data-num="3">③ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card28', 4, 5)" data-num="4">④ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card28', 5, 5)" data-num="5">⑤ ㉡, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">위의 그래프는 외환시장에서 원화가치가 하락해 원달러 환율이 상승하는 상황을 나타낸 것이다. 원화가치가 하락하면 수출 기업은 유리해지며, 수입을 하는 기업은 원가 부담이 증가한다. 해외에 투자한 사람들은 원달러 환율이 상승한 만큼 자산가치가 증가하며, 외환표시로 채권을 발행하거나 대출을 받은 사람은 상환 부담이 증가한다. 원화가치가 하락하면 외국인들은 전보다 여행 경비를 절감할 수 있으므로 방문객 수가 증가할 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 88</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1064번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">다음 중 미 달러화 등 주요국 통화에 대해 중국의 위안화가 절상되었을 때 한국 기업과 경제에 미칠 수 있는 영향에 대한 올바른 추론으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 1)" data-num="1">① 중국에서 수입하는 원재료값 하락으로 국내 수입물가가 떨어진다.</li>
+    <li onclick="checkAnswer('card29', 2, 1)" data-num="2">② 중국 소비자들의 구매력 상승으로 한국 기업의 대(對) 중국 수출이 증가한다.</li>
+    <li onclick="checkAnswer('card29', 3, 1)" data-num="3">③ 중국 기업의 수출 감소로 중국을 통한 국내 기업의 우회수출이 타격을 입는다.</li>
+    <li onclick="checkAnswer('card29', 4, 1)" data-num="4">④ 해외시장에서 중국 기업과 경쟁 관계에 있는 한국 기업들의 가격경쟁력이 제고된다.</li>
+    <li onclick="checkAnswer('card29', 5, 1)" data-num="5">⑤ 한국 무역수지 흑자가 늘어나면서 원화값도 동반 상승(환율 하락)할 가능성이 있다.</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">중국의 위안화 절상으로 해외 시장에서 중국 기업과 경쟁 관계에 있는 한국 기업들의 가격 경쟁력이 제고되며 대(對) 중국 수출도 증가한다. 하지만 중국 기업의 해외수출 감소로 중국을 통한 국내 기업의 우회수출이 타격을 입게 된다. 위안화 가치가 강세를 나타내면 중국에서 수입하는 원재료값 상승으로 국내 수입물가가 상승한다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 88</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1065번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">다음 중 명목환율 하락(원화 강세)으로 나타날 수 있는 경제 현상에 대한 올바른 추론으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 5)" data-num="1">① 해외에 유학생 자녀를 두고 있는 가계의 부담이 적어진다.</li>
+    <li onclick="checkAnswer('card30', 2, 5)" data-num="2">② 원자재의 수입의존도가 높은 기업은 원가절감효과를 볼 수 있다.</li>
+    <li onclick="checkAnswer('card30', 3, 5)" data-num="3">③ 수출 비중이 높은 제조업의 경우 환율 하락으로 경쟁력이 약화될 수 있다.</li>
+    <li onclick="checkAnswer('card30', 4, 5)" data-num="4">④ 외화자산보다 외화부채가 많은 기업은 환율 하락에 따른 이익을 얻게 된다.</li>
+    <li onclick="checkAnswer('card30', 5, 5)" data-num="5">⑤ 해외에서 독자 사업을 영위하는 국내 기업 현지법인은 환율 변동으로 이익을 얻게 된다.</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">환율이 하락하더라도 외화표시 해외사업장의 수익은 변하지 않는다. 예를 들어, 미국에서 재화를 생산하여 미국 시장에 판매하는 기업의 경우 달러표시 수익은 변하지 않는다. 그러나 환율이 하락하면 원화표시 수익은 감소하게 된다. 외화자산보다 외화부채가 많은 기업은 명목환율이 하락하면 자산가치가 감소하는 폭보다 부채 상환 부담이 감소하는 폭이 더 커 이익을 얻는다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 88</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1066번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">아래 그림은 최근의 A국의 물가와 무역수지 동향을 나타낸 것이다. 이를 바탕으로 한 A국 경제에 대한 올바른 추론으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:11.631526600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 3)" data-num="1">① 중앙은행이 금리 인상을 적극 고려할 시점이 되었군.</li>
+    <li onclick="checkAnswer('card31', 2, 3)" data-num="2">② 무역수지 흐름까지 고려할 때 앞으로 물가 상승이 갈수록 우려되는군.</li>
+    <li onclick="checkAnswer('card31', 3, 3)" data-num="3">③ 무역수지 추세로 보아 환율 상승(원화가치 하락)이 가파르게 나타나겠군.</li>
+    <li onclick="checkAnswer('card31', 4, 3)" data-num="4">④ 부동산 등 실물자산을 보유한 사람들은 자산가치 상승을 예상할 수 있겠군.</li>
+    <li onclick="checkAnswer('card31', 5, 3)" data-num="5">⑤ 물가만 생각한다면 환율 하락(원화가치 상승)이 경제 안정에 긍정적 요인으로 작용하 겠군.</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">물가가 지속적으로 상승하고 있으므로 중안은행은 금리 인상을 통해 통화량 회수를 고려할 수 있는 상황이다. 무역수지가 흑자를 보일 경우 이는 국내 통화량 증가로 이어져 물가 상승의 요인이 될 수 있다. 물가가 올라가면 화폐를 보유한 사람이나 연금 생활자는 불리하지만, 실물자산을 보유한 사람들은 자산가치 상승으로 이익을 보게 된다. 환율 하락은 수입물가를 낮추므로 물가만 고려한다면 경제에 긍정적 요인으로 작용하게 된다. 무역수지 흑자가 지속되면 국내에 달러화 공급이 늘어나므로 상대적으로 환율이 하락하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 88</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1067번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">A국은 휴대폰 수출대국이다. A국 안에서의 부품 가격 상승으로 휴대폰 생산량이 줄었을 때의 효과에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 5)" data-num="1">① 휴대폰의 국제가격은 상승한다.</li>
+    <li onclick="checkAnswer('card32', 2, 5)" data-num="2">② A국의 휴대폰 수출이 감소한다.</li>
+    <li onclick="checkAnswer('card32', 3, 5)" data-num="3">③ A국 안에서의 휴대폰 가격이 상승한다.</li>
+    <li onclick="checkAnswer('card32', 4, 5)" data-num="4">④ A국으로부터 휴대폰을 수입하는 국가의 소비자 후생이 감소한다.</li>
+    <li onclick="checkAnswer('card32', 5, 5)" data-num="5">⑤ A국으로부터 휴대폰을 수입하는 국가의 국내 휴대폰 생산이 감소한다.</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">A국은 휴대폰 수출대국이므로, A국의 생산 감소는 휴대폰의 국제 가격을 상승시킨다. 이로 인해 A국의 휴대폰 수출은 감소하게 되고 A국가로부터 휴대폰을 수입하는 국가의 소비자 후생은 감소하게 된다. 또한 A국가로부터 휴대폰을 수입하는 국가는 국내 휴대폰 생산을 증가시키게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 88</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1068번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">아래 내용을 읽고, A국의 경제 상황 변화에 따른 환율 변화에 대한 추론으로 올바르지 않은 것을 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:11.822282400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 3)" data-num="1">① 석유 수입 증가 – 마르크화 가치 하락</li>
+    <li onclick="checkAnswer('card33', 2, 3)" data-num="2">② 미국 금리 인상 – 마르크화 가치 하락</li>
+    <li onclick="checkAnswer('card33', 3, 3)" data-num="3">③ 바나나 수출 증가 – 마르크화 가치 하락</li>
+    <li onclick="checkAnswer('card33', 4, 3)" data-num="4">④ A국 금리 인상 – 마르크화 가치 상승</li>
+    <li onclick="checkAnswer('card33', 5, 3)" data-num="5">⑤ 달러 가치 상승 예상 – 마르크화 가치 하락</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">소규모 개방경제에서 환율은 무역 · 자본 · 시장 예상에 따라 움직인다. 예를 들어 석유 수입이 증가 하면 달러화 수요곡선이 우측으로 이동하고 그 결과 마르크화로 환산한 달러화의 가치는 상승한다. 반대로 달러화로 환산한 마르크화의 가치는 떨어지게 된다. 미국이 금리를 인상하면 A국 내의 자본이 미국 투자를 늘리게 되어 달러화 수요곡선이 역시 우측으로 이동하고 그 결과 달러화 가치는 상승(마르크화 가치 하락)하게 된다. 이런 논리로 접근해 보면 A국의 바나나 수출이 증가할 경우 달러화 공급이 늘어나서 달러화 가치가 하락(마르크화 가치 상승)하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 88</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1204번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">다음 〈표〉는 K국, J국의 쌀과 옷의 단위당 생산비용을 나타낸다. 다음 중 양국이 비교우위를 바탕으로 자유롭게 교역에 임할 때 양국이 모두 특화생산의 이득을 얻을 수 있는 교역조건은? (단, 교역조건은 쌀의 단위당 가격을 옷의 단위당 가격으로 나눈 값으로 표시한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:37.524499300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 3)" data-num="1">① 0.35</li>
+    <li onclick="checkAnswer('card34', 2, 3)" data-num="2">② 0.45</li>
+    <li onclick="checkAnswer('card34', 3, 3)" data-num="3">③ 0.55</li>
+    <li onclick="checkAnswer('card34', 4, 3)" data-num="4">④ 0.65</li>
+    <li onclick="checkAnswer('card34', 5, 3)" data-num="5">⑤ 0.75</li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">쌀 한 단위 생산의 기회비용은 K국의 경우 옷 0.5단위(=5달러÷10달러)이며, J국의 경우 옷 0.6단위(=9달러÷15달러)다. 따라서 만약 교역조건(옷에 대한 쌀의 상대가격)이 0.5∼0.6 사이의 값을 가진다면 K국은 자신이 비교우위가 있는 쌀 생산에 특화하고 J국은 자신이 비교우위가 있는 옷 생산에 특화한 뒤 교역에 임할 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 88</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1205번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">다음 중 비교우위에 입각한 무역에 대한 옳은 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 4)" data-num="1">① 양국 간 무역에서 한 국가는 적어도 한 제품의 생산에서는 비교우위를 가지게 된다.</li>
+    <li onclick="checkAnswer('card35', 2, 4)" data-num="2">② 양국이 각각 비교우위를 가진 제품의 생산에 특화한다면 생산할 수 있는 산출량은 증가한다.</li>
+    <li onclick="checkAnswer('card35', 3, 4)" data-num="3">③ 만약 어떤 제품을 생산할 때 다른 제품과 비교해 기회비용이 더 적다면 그 제품의 생산에 비교우위가 있다.</li>
+    <li onclick="checkAnswer('card35', 4, 4)" data-num="4">④ 만약 양국 간 무역에서 한 국가가 모든 제품 생산에 대해 절대우위를 가진다면 자발적으로 교역에 임하지 않을 것이다.</li>
+    <li onclick="checkAnswer('card35', 5, 4)" data-num="5">⑤ 비교우위에 입각한 교역의 이익은 해당 제품을 본국에서 생산할 때의 기회비용보다 낮은 가격으로 소비할 수 있다는 것을 뜻한다.</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">앞의 예제에서 살펴본 바와 같이 양국 간 무역에서 한 국가가 두 제품 생산에 대해 절대우위를 가지더라도 한 국가는 적어도 한 제품의 생산에서는 비교우위를 가지며, 적절한 교역조건이 형성되면 자발적으로 교역에 임하고자 할 것이다. 보기 ③은 비교우위의 정의이며, 보기 ⑤는 각자 비교우위를 가진 재화의 생산에 특화할 때 발생하는 이익으로 인해 양국이 모두 이익을 얻는다는 뜻이므로 옳다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 88</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1206번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">다음은 물가와 금리가 달러당 원화의 환율에 미치는 효과를 도식화한 것이다. 다음 중 빈칸 (A), (B), (C)에 들어갈 내용을 옳게 짝지은 것은? (단, 다른 조건은 일정하다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:37.724529200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 3)" data-num="1">① A 상승 B 감소 C 유입</li>
+    <li onclick="checkAnswer('card36', 2, 3)" data-num="2">② A 상승 B 증가 C 유출</li>
+    <li onclick="checkAnswer('card36', 3, 3)" data-num="3">③ A 상승 B 감소 C 유출</li>
+    <li onclick="checkAnswer('card36', 4, 3)" data-num="4">④ A 하락 B 증가 C 유출</li>
+    <li onclick="checkAnswer('card36', 5, 3)" data-num="5">⑤ A 하락 B 감소 C 유입</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">외국 대비 국내 물가상승률이 ‘상승’하면 수입물가 대비 수출물가가 ‘상승’한다. 이 경우 수출에서 수입을 차감한 순수출Net Export이 ‘감소’하고, 달러화 공급이 ‘감소’ 한다. 이에 따라 달러당 원화의 환율이 상승한다. 한편, 외국채권 대비 국내 채권 금 리가 하락하면 차익거래가 발생해 자본의 ‘유출’이 발생하고, 이에 따라 달러화 공 급이 ‘감소’한다. 이와 같은 달러화 공급 감소는 달러당 원화의 환율을 상승시킨다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 88</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1207번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">현재 원ﾷ달러 현물환율은 &#39;1달러=1,000원&#39;이며, 국내 금리는 1.5% 그리고 미국 금리는 2.0%다. 우리나라와 미국 사이에 이자율평가가 성립할 때 1년 후 원ﾷ달러 현물환율에 대한 가장 합리적인 예측은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 3)" data-num="1">① 950원</li>
+    <li onclick="checkAnswer('card37', 2, 3)" data-num="2">② 990원</li>
+    <li onclick="checkAnswer('card37', 3, 3)" data-num="3">③ 995원</li>
+    <li onclick="checkAnswer('card37', 4, 3)" data-num="4">④ 1,005원</li>
+    <li onclick="checkAnswer('card37', 5, 3)" data-num="5">⑤ 1,050원</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">유위험 이자율평가 관계에 의해 국내 금리에서 미국 금리를 차감한 값 1.5%-2.0%만큼 현재 원·달러 환율보다 –0.5% 하락할 것으로 예상하는 것이 합리적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 88</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1208번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">최근 K국에 다음의 현상이 동시에 발생할 때 나타나는 현상을 옳게 추론한 것으로 가장 거리가 먼 것은? (단, 다른 조건은 일정하다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:37.916177" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 5)" data-num="1">① K국 교역조건이 악화한다.</li>
+    <li onclick="checkAnswer('card38', 2, 5)" data-num="2">② 수출업체의 가격경쟁력이 높아진다.</li>
+    <li onclick="checkAnswer('card38', 3, 5)" data-num="3">③ K국 GNI는 GDP보다 작은 값을 가진다.</li>
+    <li onclick="checkAnswer('card38', 4, 5)" data-num="4">④ 수입물가 상승으로 인해 인플레이션 압력이 발생한다.</li>
+    <li onclick="checkAnswer('card38', 5, 5)" data-num="5">⑤ K국 통화의 구매력 감소가 총수요 부진으로 이어져 경기불황을 유발한다.</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">현재 K국에서는 통화가치 하락, 수출물가 하락, 수입물가 상승이 나타나고 있다. 이 경우 K국의 교역조건은 악화하고 GNI는 GDP보다 작은 값을 가지게 된다. 하지만 수출품의 가격경쟁력이 높아지므로 순수출이 증가하고 이것은 수입물가 상승과 더불어 K국의 인플레이션 압력으로 작용한다. 또한, 총수요가 증가하므로 실질 GDP는 증가한다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 88</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1209번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">아래 기사의 빈칸 ( A ), ( B )에 들어갈 내용을 옳게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:38.116586" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 4)" data-num="1">① A 달러 약세, B 달러 강세</li>
+    <li onclick="checkAnswer('card39', 2, 4)" data-num="2">② A 달러 약세, B 달러 약세</li>
+    <li onclick="checkAnswer('card39', 3, 4)" data-num="3">③ A 달러 강세, B 달러 강세</li>
+    <li onclick="checkAnswer('card39', 4, 4)" data-num="4">④ A 달러 강세, B 달러 약세</li>
+    <li onclick="checkAnswer('card39', 5, 4)" data-num="5">⑤ A 달러 강세, B 달러 보합세</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">전통적으로 미국의 금리가 인상되면 달러 수요가 늘어나면서 달러 강세가 나타난다는 게 정설이다. 하지만 무역전쟁으로 인해 미국이 무역보복을 받는다면, 미국의 수출이 감소하고 경제 불안이 증폭되어 달러 수요가 감소하고 달러화의 가치가 떨어질 수 있다. 따라서 기준금리 인상에 따른 달러 강세와 무역보복으로 인한 달러 약세가 서로 충돌하게 된다. 위의 기사에 따르면, 상반되는 두 힘 가운데 무역보복으로 인한 힘이 더 우세하여 결국 달러 약세가 더 심해질 것이라는 분석이다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 88</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1210번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">아래 표는 2019년 12월∼2020년 2월 중 달러 대비 원화 환율의 변동을 나타낸다. 다음 중 이에 대한 옳은 설명을 |보기|에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:38.321820300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card40', 2, 1)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card40', 3, 1)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card40', 4, 1)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card40', 5, 1)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">제시된 자료에 의하면 해당 기간에 달러 대비 원화 환율이 계속 상승했다. 이것은 달러화 대비 원화의 가치가 하락하고 있음을 뜻한다. 이 경우 달러화와 교환되는 원화의 비율이 증가하며, 미국에서 수입하는 상품의 원화 표시가격이 상승한다. 한편, 이 경우 미국에 유학생 자녀를 둔 한국인 부모의 송금 부담이 늘어난다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 88</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1211번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">아래를 읽고 향후 전개될 상황을 옳게 예상한 것으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:38.530861500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 2)" data-num="1">① “달러당 원화의 환율이 상승하겠군. 그러면 국내 수출기업에 유리하게 작용하겠어.”</li>
+    <li onclick="checkAnswer('card41', 2, 2)" data-num="2">② “이미 금리를 수차례 인상했는데 추가 인상이 전망된다니 미국은 상당한 불황상태에 있는 것이 분명해!”</li>
+    <li onclick="checkAnswer('card41', 3, 2)" data-num="3">③ “한국의 기준금리 상승 압력으로 작용하겠는걸! 이에 따라 한국은행이 기준금리를 인상하면 대출자의 부담이 가중되겠군!”</li>
+    <li onclick="checkAnswer('card41', 4, 2)" data-num="4">④ “외환시장에서 달러화 가치가 상승하겠군. 그렇게 되면 달러로 자금을 차입한 국가들의 원리금 상환 부담이 늘어나겠군!”</li>
+    <li onclick="checkAnswer('card41', 5, 2)" data-num="5">⑤ “신흥국에 투자되었던 자금이 미국으로 유입되겠군. 신흥국에 투자되었던 자금이 급격히 유출되면 신흥국 금융시장에 혼란을 줄 수 있겠군!”</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">투자자는 연준의 기준금리 인상으로 미국에 투자했을 때 더 높은 수익을 올릴 수 있다. 따라서 미국 이외의 국가에 투자되었던 자금이 이탈하게 되고, 이 과정에서 달러 수요가 증가하므로 달러 가치가 상승할 것이다. 달러 가치가 상승하면, 달러로 자금을 차입했던 국가들의 원리금 상환 부담이 기존과 비교해 증가한다. 또한, 신흥국에 투자되었던 자금이 미국으로 급격히 유출되면, 신흥국 금융자산 가치가 급락하여 금융시장에 혼란을 줄 수 있다. 우리나라의 경우 미국 기준금리 인상으로 달러당 원화의 환율이 상승하면, 수출품의 상대가격 하락으로 수출기업에 유리하게 작용할 수 있다. 아울러 한국은행이 자금 유출을 우려하여 기준금리를 인상하면 시중금리가 상승하여 대출자의 이자 상환 부담이 증가할 것이다. 한편, 금리 상승은 일반적으로 소비와 투자의 위축으로 이어진다는 사실에 비춰볼 때 향후 연준이 기준금리를 추가 인상할 것으로 전망한다는 것은 현재 미국 경제가 상당히 견실한 성장세에 있음을 뜻한다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 88</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1212번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">아래는 우리나라의 Y18∼Y19년 수출, 수입 및 명목환율(달러당 원화)의 변화를 나타낸 것이다. 다음 중 이에 대한 옳은 추론으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-04-05T17:21:04.573384" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 4)" data-num="1">① Y18년 무역수지는 균형이다.</li>
+    <li onclick="checkAnswer('card42', 2, 4)" data-num="2">② Y19년 무역수지는 전년보다 악화했다.</li>
+    <li onclick="checkAnswer('card42', 3, 4)" data-num="3">③ Y19년 원화의 가치가 전년과 비교해 하락했다.</li>
+    <li onclick="checkAnswer('card42', 4, 4)" data-num="4">④ 수입수요탄력성과 수출수요탄력성의 합이 1보다 크다.</li>
+    <li onclick="checkAnswer('card42', 5, 4)" data-num="5">⑤ 상대적으로 해외 제품의 가격이 국내 제품과 비교해 비싸졌다.</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">Y19년의 수출 물가 및 수입 물가는 Y18년과 같고 명목환율은 상승(달러화 대비 원화의 가치 하락)했다. 이로 인해 수입량은 감소했고 수출량은 증가했는데, 이것은 달러화 단위로 환산한 수출품의 가격은 하락했으나 원화 단위로 환산한 수입품의 가격은 상승하기 때문이다. 한편, Y18년의 경우 무역수지는 0으로 균형이다. Y19년의 경우 수출액 105개×￦1,000/개, 수입액 90개×￦1,200/개이므로 ‘무역수지=수출액-수입액’은 음(-)의 값을 가진다. 따라서 Y19년 무역수지는 Y18년에 비해 악화했다. 달러 대비 원화의 가치가 하락했음에도 무역수지가 악화했으므로 ‘수입수요 탄력성과 수출수요탄력성의 합’이 1보다 작다는 것을 알 수 있다. 따라서 자국 화폐 가치의 실질절하가 무역수지 개선으로 이어지기 위한 마샬-러너 조건이 성립하지 않았음을 짐작할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 88</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1213번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">현재 우리나라 금리는 연 1.50%, 미국 금리는 연 1.75%이며, 외환시장에서 1달러는 1,200원에 거래되고 있다. 우리나라와 미국 사이에 이자율평가가 성립할 때 1년 후 달러당 원화 환율에 대한 가장 합리적인 예측은? (단, 달러당 원화 환율은 1달러와 교환되는 원화의 금액으로 표시한다.)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 3)" data-num="1">① 1,170원</li>
+    <li onclick="checkAnswer('card43', 2, 3)" data-num="2">② 1,190원</li>
+    <li onclick="checkAnswer('card43', 3, 3)" data-num="3">③ 1,197원</li>
+    <li onclick="checkAnswer('card43', 4, 3)" data-num="4">④ 1,203원</li>
+    <li onclick="checkAnswer('card43', 5, 3)" data-num="5">⑤ 1,230원</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">우리나라와 미국 사이의 이자율평가 관계에 의하면 ‘원ﾷ달러 환율변화율=1.50%-1.75%’가 성립하므로 달러당 원화의 환율은 –0.25% 하락할 것으로 예상할 수 있다. 따라서 1년 후 달러당 원화의 환율은 ‘1달러=1,197원’으로 예상하는 것이 합리적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 88</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3021번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">국제금융ㆍ상품시장에서 달러화의 하락세가 심화된 반면 금값은 큰 폭으로 상승했다고 할 때, 이처럼 달러와 금값 사이에 역(逆)의 상관관계가 나타나는 현상에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 3)" data-num="1">① 금 가격은 달러화로 표시되기 때문에 달러화 가치는 금 생산국과 소비국의 공급과 소비 패턴에 영향을 미친다.</li>
+    <li onclick="checkAnswer('card44', 2, 3)" data-num="2">② 달러 약세는 금 생산ㆍ수출국의 수익 감소를 초래하므로 해당 국가들은 수지 보전을 위해 금값을 인상하려는 동기를 갖는다.</li>
+    <li onclick="checkAnswer('card44', 3, 3)" data-num="3">③ 중국ㆍ브라질과 같은 신흥경제국 중앙은행의 외환보유액이 늘어나면 금에 대한 수요를 감소시키는 요인이 된다.</li>
+    <li onclick="checkAnswer('card44', 4, 3)" data-num="4">④ 달러 가치가 하락하면 장기적으로 금 생산설비에 대한 투자가 위축되고 이는 금 생산량 감소로 이어지며 결국 금값 상승을 유발하게 된다.</li>
+    <li onclick="checkAnswer('card44', 5, 3)" data-num="5">⑤ 금융투자자들은 달러 표시 금융자산의 가치 하락을 헤지(hedge)하거나 투기 목적에서 금을 비롯한 원자재를 사들인다.</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">신흥경제국 중앙은행은 불어나는 외환보유액의 &#39;안정성&#39;뿐만 아니라 &#39;실질적 가치&#39;에도 관심을 갖는다. 즉 달러 표시 채권으로만 외환보유액을 쌓아두기보다 일정 부분을 금으로 보유해 자산 운용을 다변화하려는 움직임도 보인다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 88</div>
+
+<div class="card" id="card45">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3026번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">46.</div>
+    <div class="q-text">&#39;어느 한 나라가 다른 나라보다 모든 제품을 더 값싸게 생산한다면 무역이 이루어질까?&#39;라는 고민을 해결하기 위해 등장한 것이 바로 비교우위론이며, 두 나라의 생산 가능 곡선을 가지고 무역이 발생하는 이유를 설명한다. 아래 그림은 A국과 B국의 휴대전화와 노트북의 생산 가능 곡선이다. 이에 대한 옳은 설명만을 모두 고르면? (단, 두 나라 모두 다른 재화는 생산하지 않는다고 가정함)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:03.401362100" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T10:58:04.618559" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card45', 1, 1)" data-num="1">① ㄱ,ㄷ</li>
+    <li onclick="checkAnswer('card45', 2, 1)" data-num="2">② ㄱ,ㄹ</li>
+    <li onclick="checkAnswer('card45', 3, 1)" data-num="3">③ ㄴ,ㄹ</li>
+    <li onclick="checkAnswer('card45', 4, 1)" data-num="4">④ ㄱ,ㄷ,ㄹ</li>
+    <li onclick="checkAnswer('card45', 5, 1)" data-num="5">⑤ ㄴ,ㄷ,ㄹ</li>
+    </ul>
+    <div class="answer-result" id="card45-result"></div>
+  </div>
+  <div class="explanation" id="card45-expl">
+    <div class="label">해설</div>
+    <div class="text">ㄱ. 절대 우위는 동일한 노동력으로 생산할 수 있는 재화 양이 많거나 재화 한 단위를 생산하는 데 들어가는 노동력이 적은 것을 말합니다. 그림에서 A국은 B국에 비해 두 재화 모두 생산 가능한 양이 더 많으므로 절대 우위에 있다고 할 수 있습니다. ㄴ, ㄷ. 비교 우위론에 따르면 A국은 B국에 비해 휴대전화에서는 4분의 15배, 노트북은 4분의 5배 경쟁력을 갖고 있으므로 A국은 휴대전화에서 비교 우위에 있다고 할 수 있습니다. 따라서 A국은 휴대전화에, B국은 노트북에 특화하여 교역을 하면 양국 모두에 유리할 수 있습니다. ㄹ. A국은 휴대전화 1개를 더 생산하기 위해 노트북 3분의 2개를 포기해야 하는 반면에, B국은 노트북 2개를 포기해야 합니다. 따라서 휴대전화 1개 생산에 대한 기회 비용은 B국이 A국보다 더 큽니다.</div>
+  </div>
+</div>
+<div class="page-indicator">46 / 88</div>
+
+<div class="card" id="card46">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3027번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">47.</div>
+    <div class="q-text">아래 그림에서 EU와 NAFTA는 지역 경제 협력체를 구축하고 있는 반면, 아시아 지역은 그러지 못하고 있죠. 이와 관련된 학생들의 발표 내용 중 옳은 것만을 골라 보세요.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T10:59:28.567422" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T10:58:45.618731" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card46', 1, 5)" data-num="1">① ㄱ,ㄴ</li>
+    <li onclick="checkAnswer('card46', 2, 5)" data-num="2">② ㄴ,ㄷ</li>
+    <li onclick="checkAnswer('card46', 3, 5)" data-num="3">③ ㄷ,ㄹ</li>
+    <li onclick="checkAnswer('card46', 4, 5)" data-num="4">④ ㄱ,ㄴ,ㄹ</li>
+    <li onclick="checkAnswer('card46', 5, 5)" data-num="5">⑤ ㄴ,ㄷ,ㄹ</li>
+    </ul>
+    <div class="answer-result" id="card46-result"></div>
+  </div>
+  <div class="explanation" id="card46-expl">
+    <div class="label">해설</div>
+    <div class="text">세계무역기구(WTO)는 전 세계 관세 장벽과 비관세 장벽을 철폐하여 자유 무역을 실현하는 것을 목표로 해서 만들어진 국제 기구입니다. 그런데 각국은 자국 이해 관계에 따라서 무역 장벽 철폐에서 찬반이 엇갈리고 있죠. 그러는 사이에 지리적으로나 산업구조적 측면에서 가까운 나라들끼리 자유무역협정(FTA)을 체결하는 등 지역 경제 협력체들이 속속 등장하게 되었습니다. ㄱ. WTO는 전 세계에서 자유 무역을 지향하는데, 지역 경제 협력체는 과도기적 성격을 가진다고 보는 것이 다수 견해입니다. 즉 지역 경제 협력체에서 특정 지역이나 국가 간에 자유무역이 이루어지고 그 범위가 점차 확대되면 전 세계에 자유무역이 강화될 것이라 볼 수 있다는 의미입니다. ㄴ. 한국은 아직 미국과 정식으로 자유무역협정을 체결하지 않았으므로 북미자유무역협정국에 속하는 멕시코가 미국에 수출할 때보다 더 높은 무역 장벽이 있습니다. ㄷ. 유럽이나 북미 지역은 자유무역이 이루어지고 있어 기술 개발이나 투자에서 유리한 반면 아시아는 여러 국가 간 경쟁만 있고, 통합의 시너지 효과가 없으면 당연히 경쟁력이 떨어질 것입니다. ㄹ. 북미나 유럽 국가들은 경제 성장이나 산업구조 발전 단계가 유사한 반면 아시아 지역은 상대적으로 국가 간 경제 발전 단계나 경제력 격차가 커서 나라마다 이해 관계가 엇갈리기 때문에 상대적으로 통합에 어려움이 있습니다.</div>
+  </div>
+</div>
+<div class="page-indicator">47 / 88</div>
+
+<div class="card" id="card47">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3028번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">48.</div>
+    <div class="q-text">위와 관련하여 다음 글에서 요구하는 극복 방안을 잘못 제시한 것은? 아시아 지역을 하나의 경제 공동체로 만들기 위한 노력들이 각국의 주도권 다툼과 자국의 실리를 의식한 각국의 계산이 얽히면서 좀처럼 진전을 보지 못하고 있다. 특히 인종과 문화적 차이, 국가 간 경제적 특성의 차이를 극복할 방안을 마련하는 게 필요하다.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card47', 1, 3)" data-num="1">① 각국의 비교우위 기술 상호 활용 - 기술 표준화</li>
+    <li onclick="checkAnswer('card47', 2, 3)" data-num="2">② 고급 인력 교류 확대 - 전문직 자격 기준 통일</li>
+    <li onclick="checkAnswer('card47', 3, 3)" data-num="3">③ 법 제도 정비 - 국내법보다 국제법을 우선하는 법 제도 정비</li>
+    <li onclick="checkAnswer('card47', 4, 3)" data-num="4">④ 문화적 격차 문제 해소 - 역내 국가 간 대학 학점 상호 인정 프로그램 확대</li>
+    <li onclick="checkAnswer('card47', 5, 3)" data-num="5">⑤ 통합 우선순위 결정 - 정치ㆍ경제적 통합보다 갈등 적은 교육ㆍ보건 우선 통합 추진</li>
+    </ul>
+    <div class="answer-result" id="card47-result"></div>
+  </div>
+  <div class="explanation" id="card47-expl">
+    <div class="label">해설</div>
+    <div class="text">유럽 국가들은 중세기 가톨릭이라는 동일한 종교의 지배하에 있었기 때문에 문화도 유사하고 경제 발전 수준도 비슷하여 경제적 통합뿐 아니라 정치적ㆍ문화적 통합도 시도되고 있습니다. 북미 대륙 역시 비슷한 역사를 가지고 있고요. 반면 아시아는 다양한 인종과 문화, 그리고 각기 다른 경제 발전 수준과 경제 여건으로 인하여 통합에 어려움이 많습니다. ① 각국이 보유한 비교 우위 기술을 상호 활용하려면 여러 기술 첨단 기술 분야의 기준을 표준화하여 사용상 불편이 없도록 해야 합니다. ② 고급 인력, 예컨대 무역을 위해 꼭 필요한 통상 전문가들이 각국을 교류하면서 상호 자유무역을 신장하기 위해서는 전문직 자격 기준을 통일하는 것도 필요합니다. ③ 법ㆍ제도 정비와 관련해서는 상호 배타적인 법률에 대해서는 공동 이해를 이룰 수 있는 법을 만들어야 하지만, 각국 상황이나 전통적 법 감정을 무시하고 국제법을 우선하는 법ㆍ제도를 정비하는 것은 쉽게 이루어질 수 있는 일이 아닙니다. ④ 아시아 각국은 종교와 인종이 다양하여 문화적 격차가 매우 심하고, 이로 인해 자유로운 무역과 교류에도 부정적 영향을 줄 수 있습니다. 따라서 이러한 문화적 격차 해소를 위해 역내 국가 간 대학 학점 상호 인정 프로그램을 확대하고 서로 교류를 활성화하는 것도 필요할것입니다. ⑤ 통합 우선 순위를 결정할 때 정치적ㆍ경제적 통합이나 자유 교류는 여러 이해 관계가 복잡하므로 상호 이해와 통합 여건을 확보하기 위해서는 갈등과 이해 충돌이 적은 교육ㆍ보건 분야를 우선 통합하는 것이 좋은 전략이 될 수 있을 것입니다.</div>
+  </div>
+</div>
+<div class="page-indicator">48 / 88</div>
+
+<div class="card" id="card48">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3029번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">49.</div>
+    <div class="q-text">금융 위기로 세계 각국이 경기 침체에 들어가자 각국 정부는 다양한 경기 부양책을 실시하고 있고 무역 정책에도 커다란 변화를 보이고 있다. 다음은 금융 위기에 대응하는 각국의 정책과 관련된 신문 기사 내용들을 요약한 것이다. 이러한 정책들로 인해 나타날 국제 경제 모습을 바르게 추론한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:00:10.369357" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card48', 1, 5)" data-num="1">① 국제 무역에서 신자유주의 이념이 강화될 것이다.</li>
+    <li onclick="checkAnswer('card48', 2, 5)" data-num="2">② 국가 간 교역량 감소로 무역 분쟁이 감소할 것이다.</li>
+    <li onclick="checkAnswer('card48', 3, 5)" data-num="3">③ 국제 무역 거래에서 불공정 거래 행위가 줄어들 것이다.</li>
+    <li onclick="checkAnswer('card48', 4, 5)" data-num="4">④ 국가 간 교역에서 경상거래보다는 자본거래가 더 크게 증가할 것이다.</li>
+    <li onclick="checkAnswer('card48', 5, 5)" data-num="5">⑤ 시장 기구에 의한 자원 배분이 제한되어 경제의 효율성이 떨어질 것이다.</li>
+    </ul>
+    <div class="answer-result" id="card48-result"></div>
+  </div>
+  <div class="explanation" id="card48-expl">
+    <div class="label">해설</div>
+    <div class="text">금융위기가 가져온 파괴력이 워낙 커서 각국 산업이 크게 위축되자, 선진국을 중심으로 자국 산업을 보호하려는 경향이 아주 강해졌다. 이러한 자국 산업 보호 정책은 결국 경쟁력이 떨어지는 자국 산업에 자원이 과도하게 배분되어 자원 배분 효율성을 떨어뜨리고, 경제 효율성도 떨어지게 된다. ①, ② 보호 무역주의는 신자유주의 이념에 반하는 것이며, 국가 간 교역량 감소를 가져오지만, 보호 무역 정책으로 인해 무역 분쟁은 증가할 수 있다. ③ 보호 무역 정책 자체가 사실상 불공정 거래 행위에 해당한다. ④ 제시된 자료만으로는 국가 간 교역에서 경상 거래와 자본 거래 규모를 알 수 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">49 / 88</div>
+
+<div class="card" id="card49">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3030번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">50.</div>
+    <div class="q-text">수출량이 늘어난다고 해서 국민 경제가 성장하고 사람들의 생활 수준이 높아지는 것은 아니다. 수출해서 번 돈으로 수입할 수 있는 물량을 나타내는 소득 교역지수가 낮아진다면, 같은 양을 수출한 돈으로 수입할 수 있는 물량이 적어지니 결국은 국내 소비자들의 대외 구매력이 떨어지게 되어 체감 경기 악화로 나타나게 된다. 아래 그림에 대한 옳은 설명만을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:03.885549900" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:01:18.756203" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card49', 1, 4)" data-num="1">① ㄱ,ㄷ</li>
+    <li onclick="checkAnswer('card49', 2, 4)" data-num="2">② ㄴ,ㄹ</li>
+    <li onclick="checkAnswer('card49', 3, 4)" data-num="3">③ ㄷ,ㄹ</li>
+    <li onclick="checkAnswer('card49', 4, 4)" data-num="4">④ ㄱ,ㄷ,ㄹ</li>
+    <li onclick="checkAnswer('card49', 5, 4)" data-num="5">⑤ ㄴ,ㄷ,ㄹ</li>
+    </ul>
+    <div class="answer-result" id="card49-result"></div>
+  </div>
+  <div class="explanation" id="card49-expl">
+    <div class="label">해설</div>
+    <div class="text">순상품 교역 조건지수는 수출 1단위로 수입할 수 있는 수입량을 나타내는데, 이는 수출단가지수를 수입단가지수로 나눈 후 100을 곱해 결정됩니다. 순상품 교역지수가 높아지면 교역 조건이 좋아졌다는 것을 뜻합니다. 이는 수출단가 상승폭이 수입단가 상승폭보다 크거나 수출단가 하락폭이 수입단가 하락폭보다 작을 때 주로 나타납니다. 이는 기준 시점과 동일한 양의 상품을 수출해서 받는 외화로 더 많은 상품을 수입할 수 있다는 뜻입니다. 그러나 순상품 교역조건은 수출입 가격 변동만을 나타내고 물량 변동이 감안되지 않은 지수입니다. 원유와 같은 수입 원자재 가격이 하락하면 순상품 교역조건은 개선될 것이고, 순상품 교역조건이 90이라는 것은 기준연도인 2005년에 1단위 상품을 수출하여 1단위 상품을 수입하였다면 1단위 수출로 0.9단위만을 수입할 수 있음을 나타내는 것입니다. 반면 수출 총액으로 수입할 수 있는 수입량을 나타내는 소득 교역조건지수(수출단가지수/수입단가지수×수출물량지수)는 수출량으로 수입할 수 있는 총량을 나타내므로 국민의 대외 구매력 지표로 활용됩니다. 예컨대 소득 교역지수가 기준연도를 100으로 하여 110이라면 기준연도에 비해 총수출 대금으로 수입할 수 있는 수입량이 10% 증가했다는 것을 의미합니다. ㄴ. 순상품 교역조건지수는 수출 상품과 수입 상품의 교역 조건만을 나타내는 것이므로 이를 통해 경상수지 적자나 흑자 규모를 파악할 수는 없습니다.</div>
+  </div>
+</div>
+<div class="page-indicator">50 / 88</div>
+
+<div class="card" id="card50">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3031번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">51.</div>
+    <div class="q-text">직장인 A씨는 여유자금을 &lt;표1&gt;의 금융상품 중 하나에 투자하고자 한다. 현재 외환시장에서 거래되고 있는 각국의 환율과 1년 후 예상 환율은 &lt;표2&gt;와 같다. 다음 중 이에 대한 올바른 설명을 |보기|에서 모두 고르면? ㉠ 달러화 예금의 기대수익이 가장 크다. ㉡ 원화 예금보다 엔화 예금에 투자하는 것이 더 낫다. ㉢ 1년 후 달러당 엔화 재정환율은 하락이 예상된다. ㉣ 엔화 예금 투자할 때 환차손으로 손해를 볼 것이다.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:04.160765600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card50', 1, 3)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card50', 2, 3)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card50', 3, 3)" data-num="3">③ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card50', 4, 3)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card50', 5, 3)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card50-result"></div>
+  </div>
+  <div class="explanation" id="card50-expl">
+    <div class="label">해설</div>
+    <div class="text">위의 자료를 바탕으로 각 금융상품의 투자수익을 살펴보면 달러화 예금에 투자할 때 금리차익과 환차익을 모두 얻을 수 있다. 반면 엔화 예금에 투자하면 금리차익은 없으나 환차손이 발생한다. 따라서 달러화 예금의 기대수익은 원화 예금보다 크고, 엔화 예금의 기대수익은 원화 예금보다 적다. 즉, 기대수익은 달러화 예금→원화 예금→엔화 예금 순이다. 특히, 엔화 예금은 환차손이 대략 9% 발생해 환율 변동으로 발생하는 손해가 예금 이자보다 커 전반적으로 엔화 예금은 손실이 발생할 것이다. 한편, 1년 후 원화 대비 달러화의 가치는 상승하는 데 비해 원화 대비 엔화의 가치는 하락하므로 달러화 대비 엔화의 가치는 하락한다. 즉, 달러당 엔화의 재정환율은 상승할 것으로 예상하는 것이 합리적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">51 / 88</div>
+
+<div class="card" id="card51">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3045번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">52.</div>
+    <div class="q-text">아래 그림은 물가와 금리의 변화가 원화 가치 하락에 미치는 효과를 도식화한 것이다. 다음 중 빈칸 ㉠, ㉡, ㉢에 들어갈 내용을 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:06.901103700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card51', 1, 3)" data-num="1">① ㉠ 상승 ㉡ 감소 ㉢ 유입</li>
+    <li onclick="checkAnswer('card51', 2, 3)" data-num="2">② ㉠ 상승 ㉡ 증가 ㉢ 유출</li>
+    <li onclick="checkAnswer('card51', 3, 3)" data-num="3">③ ㉠ 상승 ㉡ 감소 ㉢ 유출</li>
+    <li onclick="checkAnswer('card51', 4, 3)" data-num="4">④ ㉠ 하락 ㉡ 증가 ㉢ 유출</li>
+    <li onclick="checkAnswer('card51', 5, 3)" data-num="5">⑤ ㉠ 하락 ㉡ 감소 ㉢ 유입</li>
+    </ul>
+    <div class="answer-result" id="card51-result"></div>
+  </div>
+  <div class="explanation" id="card51-expl">
+    <div class="label">해설</div>
+    <div class="text">외환시장에서 환율의 실물 경제에서 파생된 경상수지와 자본 거래에서 파생된 자본 수지의 영향을 받는다. 외국에 비해 국내 물가상승률이 높으면 수입품 대비 수출품의 상대가격이 상승하여 수출기업의 가격 경쟁력이 저하된다. 이에 따라 순수출이 감소하고 무역수지 및 경상수지가 악화된다. 한편 국내 대비 외국 금융자산의 금리가 상승하면 차익거래의 의해 자본 유출이 발생하고 자본수지가 악화된다. 이 두 가지 경우 모두 외환시장에서 달러화 공급을 감소시키는 요인으로 작용한다. 달러화 공급 감소는 원화 대비 달러화 가치 상승(달러화 대비 원화 가치 하락)으로 이어진다.</div>
+  </div>
+</div>
+<div class="page-indicator">52 / 88</div>
+
+<div class="card" id="card52">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3052번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">53.</div>
+    <div class="q-text">아래는 외환시장에 영향을 미칠 수 있는 거시 변수들과 주요 이론을 정리한 것이다. 이를 근거로 2018년 말의 기대 원·달러 환율을 가장 올바르게 추정한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:08.066062100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card52', 1, 2)" data-num="1">① 980원/달러</li>
+    <li onclick="checkAnswer('card52', 2, 2)" data-num="2">② 990원/달러</li>
+    <li onclick="checkAnswer('card52', 3, 2)" data-num="3">③ 1,000원/달러</li>
+    <li onclick="checkAnswer('card52', 4, 2)" data-num="4">④ 1,010원/달러</li>
+    <li onclick="checkAnswer('card52', 5, 2)" data-num="5">⑤ 1.020원/달러</li>
+    </ul>
+    <div class="answer-result" id="card52-result"></div>
+  </div>
+  <div class="explanation" id="card52-expl">
+    <div class="label">해설</div>
+    <div class="text">화폐수량설이 성립할 때 한국의 물가 상승률은 통화증가율 4%에서 경제성장률 2%를 차감한 2%이며, 같은 방식으로 계산하면 미국의 물가 상승률은 3%다. 미국의 물가 상승률이 한국의 물가 상승률보다 1% 높기 때문에 구매력 평가설에 따르면 외환시장에서 달러화 가치는 원화 대비 1%가량 하락할 것으로 예상할 수 있다. 2017년 원·달러 환율이 1000원이었으므로 달러화의 가치가 1% 하락하면 원·달러 환율은 990원이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">53 / 88</div>
+
+<div class="card" id="card53">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3074번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">54.</div>
+    <div class="q-text">다음 중 원·달러 환율을 아래 그래프와 같이 변동시키는 원인을 |보기|에서 모두 고르면? (단, 다른 거시경제 조건은 동일)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:11.499671900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card53', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card53', 2, 1)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card53', 3, 1)" data-num="3">③ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card53', 4, 1)" data-num="4">④ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card53', 5, 1)" data-num="5">⑤ ㉡, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card53-result"></div>
+  </div>
+  <div class="explanation" id="card53-expl">
+    <div class="label">해설</div>
+    <div class="text">그래프에서 원·달러 환율은 지속적으로 상승하고 있다. 이는 외환시장에서 원화 가치가 하락해 달러화와 교환되는 원화의 양이 증가했음을 의미한다. 외환시장에서 달러화 공급이 감소하거나 원화 수요가 감소하면 원화 가치는 상대적으로 하락하게 된다. 미국 중앙은행이 긴축 통화정책을 시행하면 외환시장에서 달러화 공급이 감소해 원화 가치는 상대적으로 하락하고 달러화 가치는 상승하므로 원·달러 환율이 상승할 수 있다. 경상수지 악화 역시 원화 수요와 달러화 공급을 감소시킴으로써 원화 가치를 하락시키는 원인이 된다. 외국인들이 국내 투자를 늘리면 외환시장에서는 달러화 공급이 증가해 원화 가치는 상승하므로 원·달러 환율은 하락하게 된다. 한국은행이 기준금리를 인상하면 외환시장에서 원화 수요가 늘어 원화 가치가 상대적으로 상승하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">54 / 88</div>
+
+<div class="card" id="card54">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3082번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">55.</div>
+    <div class="q-text">최근 미국 연방준비제도이사회(FRB)가 기준금리를 인상할 가능성이 제기됨에 따라 한국 역시 기준금리를 인상해야 한다는 주장이 나오고 있다. 이와 관련해 한국이 기준금리를 인상하려는 목적으로 가장 적절한 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card54', 1, 3)" data-num="1">① 가계부채에 대한 이자 부담 완화</li>
+    <li onclick="checkAnswer('card54', 2, 3)" data-num="2">② 소비 지출 확대를 통한 경기 회복</li>
+    <li onclick="checkAnswer('card54', 3, 3)" data-num="3">③ 외국인의 국내 자본시장 이탈 방지</li>
+    <li onclick="checkAnswer('card54', 4, 3)" data-num="4">④ 설비투자 증대에 따른 고용률 개선</li>
+    <li onclick="checkAnswer('card54', 5, 3)" data-num="5">⑤ 우리나라 수출상품의 가격 경쟁력 강화</li>
+    </ul>
+    <div class="answer-result" id="card54-result"></div>
+  </div>
+  <div class="explanation" id="card54-expl">
+    <div class="label">해설</div>
+    <div class="text">미국 기준금리 인상은 신흥국 주식·채권시장에 투자된 자본을 미국으로 끌어들이는 효과가 있다. 이에 신흥국들은 자국 기준금리 인상을 고려하고 있다. 하지만 금리 인상은 경기를 위축시킬 수 있어 쉽게 결정을 내리지 못하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">55 / 88</div>
+
+<div class="card" id="card55">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3083번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">56.</div>
+    <div class="q-text">아래 &lt;그림&gt;은 중국 경제성장률 추이를 나타낸 것이다. 이를 근거로 향후 중국 정부 경제 정책을 올바로 추론한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:12.977242500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card55', 1, 5)" data-num="1">① 소비세율 인상</li>
+    <li onclick="checkAnswer('card55', 2, 5)" data-num="2">② 대출 규제 강화</li>
+    <li onclick="checkAnswer('card55', 3, 5)" data-num="3">③ 지급준비율 인상</li>
+    <li onclick="checkAnswer('card55', 4, 5)" data-num="4">④ 위안화 평가절상</li>
+    <li onclick="checkAnswer('card55', 5, 5)" data-num="5">⑤ 실업급여 지급 확대</li>
+    </ul>
+    <div class="answer-result" id="card55-result"></div>
+  </div>
+  <div class="explanation" id="card55-expl">
+    <div class="label">해설</div>
+    <div class="text">위 그림은 2010년 이후 중국 경제성장률이 지속적으로 하락하고 있는 것을 보여준다. 이같이 경제 성장세가 하락할 때 정부는 경기 활성화 정책을 시행한다. 일반적으로 경기를 부양하기 위해 정부는 지출을 늘리고 세율을 인하하는 적자 재정정책을 시행하며, 통화량을 증가시키고 금리를 인하하는 확장적 금융정책을 시행한다. 정부가 대출 규제를 강화하고 은행 지급준비율을 인상하면 시중 통화량이 감소한다. 위안화 가치가 상승하면 수출 감소로 중국 경제성장률은 더욱 하락할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">56 / 88</div>
+
+<div class="card" id="card56">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3086번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">57.</div>
+    <div class="q-text">아래 그래프는 경제 개방 전 A국의 컴퓨터 시장 상황과 국제가격을 나타낸 것이다. 컴퓨터 시장을 완전 개방했을 때 A국에 나타날 수 있는 경제현상을 |보기|에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:13.427426600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card56', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card56', 2, 5)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card56', 3, 5)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card56', 4, 5)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card56', 5, 5)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card56-result"></div>
+  </div>
+  <div class="explanation" id="card56-expl">
+    <div class="label">해설</div>
+    <div class="text">컴퓨터 시장을 개방하기 전 A국 컴퓨터 시장의 균형 가격은 2100달러이며 균형 거래량은 500대다. 국제시장에서 거래되는 컴퓨터 가격은 1200달러이므로 컴퓨터 시장을 완전 개방하면 A국 컴퓨터 시장 가격은 국제시장 수준으로 하락해 1200달러가 된다. A국의 컴퓨터 가격이 1200달러로 하락하면 컴퓨터 소비량은 500대에서 800대로 증가하게 된다. A국 컴퓨터 가격이 하락하면 국내 생산자들은 공급량을 500대에서 200대로 줄이게 되고 생산자들의 총잉여는 감소한다. 고용량도 감소하게 된다. 개방 후 A국에서 소비되는 800대 컴퓨터 가운데 200대는 국내에서 생산되며, 나머지 600대는 해외에서 수입하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">57 / 88</div>
+
+<div class="card" id="card57">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3090번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">58.</div>
+    <div class="q-text">아래 그래프는 외환시장에서 수요와 공급의 변동에 따른 환율 변화를 나타낸 것이다. 외환시장에서 ㉠, ㉡과 같은 현상이 발생하는 원인을 올바르게 짝지은 것은? (단, 다른 조건은 변화가 없다고 가정)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:14.213496500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card57', 1, 1)" data-num="1">① 신종 플루로 해외여행 감소 반도체 등 수출 증가</li>
+    <li onclick="checkAnswer('card57', 2, 1)" data-num="2">② 국제 원유 가격의 급등 외국인의 국내 투자 감소</li>
+    <li onclick="checkAnswer('card57', 3, 1)" data-num="3">③ 원유 수입 감소이자율 하락으로 달러 유출</li>
+    <li onclick="checkAnswer('card57', 4, 1)" data-num="4">④ 외국인 여행객 감소 수입 원자재 가격 하락</li>
+    <li onclick="checkAnswer('card57', 5, 1)" data-num="5">⑤ 자동차, 반도체 등 수출 증가 국제 원유 가격의 급등</li>
+    </ul>
+    <div class="answer-result" id="card57-result"></div>
+  </div>
+  <div class="explanation" id="card57-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠은 달러화 수요가 감소해 환율이 하락하는 상황이다. 해외 여행객이 줄거나 수입액이 감소할 때는 ㉠과 같이 달러화 수요가 감소해 환율이 하락한다. ㉡은 외환시장에서 달러화 공급이 증가해 환율이 하락하는 상황이다. 수출액이 늘거나 외국인의 투자가 증가할 때 달러화 공급이 증가한다.</div>
+  </div>
+</div>
+<div class="page-indicator">58 / 88</div>
+
+<div class="card" id="card58">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3094번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">59.</div>
+    <div class="q-text">이번 블랙프라이데이에 미국 온라인 쇼핑업체인 이베이와 아마존 매출이 전년 대비 약 30% 증가한 것으로 조사됐다. 특히 한국 등 미국 외 지역의 주문(해외직구)이 큰 폭 증가한 것으로 나타났는데, 이처럼 해외직구가 증가한 요인으로 꼽을 수 없는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card58', 1, 5)" data-num="1">① 통관절차 간소화</li>
+    <li onclick="checkAnswer('card58', 2, 5)" data-num="2">② 달러 대비 원화가치 상승</li>
+    <li onclick="checkAnswer('card58', 3, 5)" data-num="3">③ 구매·배송 대행업체 수 증가</li>
+    <li onclick="checkAnswer('card58', 4, 5)" data-num="4">④ 국내 카드사의 해외 결제 할인혜택 제공</li>
+    <li onclick="checkAnswer('card58', 5, 5)" data-num="5">⑤ 해외 브랜드의 국내 직영점 할인행사 확대</li>
+    </ul>
+    <div class="answer-result" id="card58-result"></div>
+  </div>
+  <div class="explanation" id="card58-expl">
+    <div class="label">해설</div>
+    <div class="text">해외직구의 증가 요인으로는 관련 비용 감소와 배송기간 단축 등을 들 수 있다. ②, ④는 해외직구 비용을 감소시킨다. 또한 ①은 해외직구 배송시간을 줄이고, ③은 해외직구의 접근성을 높이므로 해외직구의 증가 요인이다. 한편 국내에서 해외 브랜드 제품을 구입하려면 해외 브랜드의 국내 직영점을 이용하거나 해외직구를 이용할 수 있다. 해외 브랜드 국내 직영점은 해외직구에 비해 가격은 비싼 편이나 제품을 직접 보고 구입할 수 있다는 장점이 있고 사후 서비스 등을 이용하기가 편리하다는 점에서 유리하다. 따라서 해외 브랜드 국내 직영점의 할인행사 확대는 해외직구를 감소시키는 요인이다.</div>
+  </div>
+</div>
+<div class="page-indicator">59 / 88</div>
+
+<div class="card" id="card59">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3095번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">60.</div>
+    <div class="q-text">맥도널드 빅맥(Big Mac) 햄버거의 가격이 미국에서는 3달러, 한국에서는 1500원이라고 가정하자. 현재 환율이 달러당 1000원이라면 &#39;빅맥지수&#39;와 이에 근거한 균형 환율은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:17:52.016985" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:18:04.065341" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:18:41.501786" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:18:53.356234" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:19:11.759618" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card59', 1, 1)" data-num="1">① </li>
+    <li onclick="checkAnswer('card59', 2, 1)" data-num="2">② </li>
+    <li onclick="checkAnswer('card59', 3, 1)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card59', 4, 1)" data-num="4">④ </li>
+    </ul>
+    <div class="answer-result" id="card59-result"></div>
+  </div>
+  <div class="explanation" id="card59-expl">
+    <div class="label">해설</div>
+    <div class="text">영국 경제전문지 이코노미스트가 매 분기 발표하는 &#39;빅맥지수&#39;는 세계 각국의 물가 수준과 통화 가치를 비교하는 수단으로 활용되고 있다. 크기ㆍ재료ㆍ품질 면에서 표준화된 빅맥 햄버거 가격에 기초해 120여 개국의 물가와 환율을 측정한다. 빅맥지수는 각국 빅맥의 가격을 미국의 빅맥 가격(각국 통화 환율로 변환한 가격)으로 나눠 표시한다. 문제의 조건에서 한국의 빅맥 가격은 1500원, 미국의 빅맥 가격은 3000원(3달러×1000원)이다. 이에 따라 빅맥지수는 1500원/3000원=0.5다. 이를 기준으로 미국과 한국의 균형 환율을 구하면 달러당 500원이 돼야 한다. 현재 달러당 1000원의 환율은 빅맥지수로 판단할 경우 저평가됐다.</div>
+  </div>
+</div>
+<div class="page-indicator">60 / 88</div>
+
+<div class="card" id="card60">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3097번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">61.</div>
+    <div class="q-text">환율 변동은 다양한 측면에서 기업에 영향을 준다. 최근 지속되는 원화 강세 현상이 우리나라 기업에 미치는 영향으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card60', 1, 4)" data-num="1">① 수출 비중이 높은 기업은 매출이 증가한다.</li>
+    <li onclick="checkAnswer('card60', 2, 4)" data-num="2">② 외화금융부채가 있는 기업은 상환 부담이 커진다.</li>
+    <li onclick="checkAnswer('card60', 3, 4)" data-num="3">③ 외화표시자산이 많은 기업은 외화평가이익이 증가한다.</li>
+    <li onclick="checkAnswer('card60', 4, 4)" data-num="4">④ 해외에서 원재료를 조달하는 기업은 원가 부담이 줄어든다.</li>
+    <li onclick="checkAnswer('card60', 5, 4)" data-num="5">⑤ 해외 직원에게 외화 급여를 지급하는 기업은 인건비 부담이 커진다.</li>
+    </ul>
+    <div class="answer-result" id="card60-result"></div>
+  </div>
+  <div class="explanation" id="card60-expl">
+    <div class="label">해설</div>
+    <div class="text">원화가치가 상승하면 일반적으로 우리나라 상품의 수출가격은 상승하고, 수입 상품 가격은 하락한다. 따라서 수출 비중이 높은 기업은 가격 경쟁력 약화로 인해 매출이 하락할 수 있다. 또 원화 강세는 외환의 상대가격이 하락하는 것을 의미한다. 이는 외화금융부채와 외화표시자산의 실질가치를 감소시켜 상환 부담과 외화평가이익을 감소시킨다. 반면 해외에서 원재료를 조달하는 기업은 원화의 구매력이 커져 원재료 구매에 대한 원가 부담이 줄어든다. 해외 파견 직원 등에게 외화로 월급을 지급하는 기업도 마찬가지로 원화가치 강세로 인해 인건비 부담이 줄어든다.</div>
+  </div>
+</div>
+<div class="page-indicator">61 / 88</div>
+
+<div class="card" id="card61">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3104번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">62.</div>
+    <div class="q-text">다음 구매력 평가설(Purchasing Power Parity)에 대한 설명 중 올바른 것을 |보기|에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2025-09-28T21:43:04.969878" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card61', 1, 2)" data-num="1">① ㉠ ㉡</li>
+    <li onclick="checkAnswer('card61', 2, 2)" data-num="2">② ㉠ ㉢</li>
+    <li onclick="checkAnswer('card61', 3, 2)" data-num="3">③ ㉠ ㉣</li>
+    <li onclick="checkAnswer('card61', 4, 2)" data-num="4">④ ㉡ ㉢</li>
+    <li onclick="checkAnswer('card61', 5, 2)" data-num="5">⑤ ㉡ ㉣</li>
+    </ul>
+    <div class="answer-result" id="card61-result"></div>
+  </div>
+  <div class="explanation" id="card61-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력 평가설은 환율 결정에 있어서 각국 화폐의 구매력이 가장 중요한 요인이 된다는 이론이다. 예를 들어 동일한 자동차가 미국에서는 2만달러에 판매되고, 한국에서는 2000만원에 판매된다면 외환시장에서 원ㆍ달러 환율은 1000원이 된다는 것이다. 이는 글로벌 단위로 시장의 범위를 확장하더라도 여전히 일물일가의 법칙이 성립한다는 가정을 전제하고 있다. 따라서 구매력 평가설을 현실에 적용하기 위해서는 거래비용과 비교역재 존재 여부를 고려하지 않는다.물가가 상승했다는 것은 화폐의 가치가 떨어졌다는 것을 의미한다. 그러므로 구매력 평가설에 따르면 특정 국가의 물가가 상승하면 해당 국가의 화폐가치는 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">62 / 88</div>
+
+<div class="card" id="card62">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3114번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">63.</div>
+    <div class="q-text">우리나라는 변동환율제를 채택하고 있다. 다른 조건이 일정하다고 할 때 다음 보기 중 원ㆍ달러 환율을 상승(원화값 하락)시키는 상황은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card62', 1, 4)" data-num="1">① 해외의 경기가 호황일 때</li>
+    <li onclick="checkAnswer('card62', 2, 4)" data-num="2">② 미국의 이자율이 하락할 때</li>
+    <li onclick="checkAnswer('card62', 3, 4)" data-num="3">③ 국내 기업의 투자가 감소할 때</li>
+    <li onclick="checkAnswer('card62', 4, 4)" data-num="4">④ 국내 기업의 해외공장 설립이 증가할 때</li>
+    <li onclick="checkAnswer('card62', 5, 4)" data-num="5">⑤ 외국인 관광객의 국내 방문이 증가할 때</li>
+    </ul>
+    <div class="answer-result" id="card62-result"></div>
+  </div>
+  <div class="explanation" id="card62-expl">
+    <div class="label">해설</div>
+    <div class="text">다른 조건이 일정할 경우 외환시장에서 원화 공급이 증가하면 원ㆍ달러 환율이 상승하고(원화값이 떨어지고), 반대로 감소하면 원ㆍ달러 환율은 하락한다(원화값이 올라간다). 국내 기업의 해외공장 설립과 같은 해외투자는 외환시장에서 원화 공급을 늘려 원ㆍ달러 환율을 끌어올리는 요인이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">63 / 88</div>
+
+<div class="card" id="card63">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3115번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">64.</div>
+    <div class="q-text">원화값의 급격한 상승으로 외환시장의 불확실성을 가중시키는 투기성 자금에 대해 규제장치가 필요하다는 목소리가 높다. 단기 외환거래에 부과하는 금융거래세를 통칭하며, 국제 투기자본 유출입 때문에 각국 통화가 급등락하는 것을 방지하기 위한 금융거래세는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card63', 1, 1)" data-num="1">① 토빈세</li>
+    <li onclick="checkAnswer('card63', 2, 1)" data-num="2">② 버핏세</li>
+    <li onclick="checkAnswer('card63', 3, 1)" data-num="3">③ 소로스세</li>
+    <li onclick="checkAnswer('card63', 4, 1)" data-num="4">④ 핫머니세</li>
+    <li onclick="checkAnswer('card63', 5, 1)" data-num="5">⑤ 금융투기세</li>
+    </ul>
+    <div class="answer-result" id="card63-result"></div>
+  </div>
+  <div class="explanation" id="card63-expl">
+    <div class="label">해설</div>
+    <div class="text">노벨 경제학상 수상자인 제임스 토빈 교수가 1978년 처음 주장해 &#39;토빈세&#39;로 불린다. 그는 모든 국가가 외환거래에 대해 일정 세율로 거래세를 부과하면 국제 투기자본 유출입으로 각국 통화가 급등락하는 것을 막을 수 있다고 주장했다.</div>
+  </div>
+</div>
+<div class="page-indicator">64 / 88</div>
+
+<div class="card" id="card64">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3117번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">65.</div>
+    <div class="q-text">환율은 자국의 화폐와 외국 화폐의 교환비율을 의미한다. 다음 중 환율 상승(자국 화폐 가치 하락)으로 나타날 수 있는 현상이 아닌 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card64', 1, 5)" data-num="1">① 수입 원자재 가격이 상승한다.</li>
+    <li onclick="checkAnswer('card64', 2, 5)" data-num="2">② 수출이 증가하고 수입은 감소한다.</li>
+    <li onclick="checkAnswer('card64', 3, 5)" data-num="3">③ 내국인의 해외 여행 경비가 증가한다.</li>
+    <li onclick="checkAnswer('card64', 4, 5)" data-num="4">④ 외화로 지급하는 외채 상환 부담이 증가한다.</li>
+    <li onclick="checkAnswer('card64', 5, 5)" data-num="5">⑤ 경상수지가 악화되며 외환보유액 감소로 이어진다.</li>
+    </ul>
+    <div class="answer-result" id="card64-result"></div>
+  </div>
+  <div class="explanation" id="card64-expl">
+    <div class="label">해설</div>
+    <div class="text">외환시장에서 각 국가들의 화폐가 교환되는 비율을 환율이라고 한다. 환율은 경상수지, 이자율, 물가지수와 같은 거시변수들의 변동에 따라 민감하게 반응한다. 경상수지 흑자가 지속되거나 이자율이 상승하면 원ㆍ달러 환율은 하락한다. 거시변수들의 변화로 원화가치가 상승한 것이다. 반대로 물가가 상승하거나 경상수지 적자가 지속되면 원화가치가 하락해 환율은 상승하게 된다. 이러한 환율의 변동은 각 개인이나 기업이 처한 상황에 따라 유리할 수도 있고 불리할 수도 있다. 환율이 하락(자국 화폐 가치 상승)하면 수입을 주로 하는 기업이나 해외여행을 준비하는 사람은 이익을 얻을 수 있다. 하지만 수출기업이나 해외채권에 투자를 한 개인들은 환율 하락으로 손실을 볼 수 있다. 따라서 환율이 상승하거나 하락했다고 해서 경제 전체가 &#39;좋아진다&#39;거나 &#39;나빠진다&#39;고 단편적으로 판단할 수는 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">65 / 88</div>
+
+<div class="card" id="card65">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3137번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">66.</div>
+    <div class="q-text">다음은 환율 결정에 대한 기본적 이론인 구매력 평가설에 대한 설명이다. 이 중에서 가장 올바른 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card65', 1, 1)" data-num="1">① 한국에서 3%의 물가상승이, 미국에서 2%의 물가상승이 발생했을 경우, 구매력 평가설에 따르면, 원ㆍ달러 환율(1달러와 교환되는 원화금액)은 원화에 비해 달러화는 1%의 평가 절상이 발생하여 환율은 1% 상승한다.</li>
+    <li onclick="checkAnswer('card65', 2, 1)" data-num="2">② 구매력 평가설은 단기 환율 변동에도 적용할 수 있다.</li>
+    <li onclick="checkAnswer('card65', 3, 1)" data-num="3">③ 구매력 평가설은 물가수준의 국가 간 차이에 초점을 두기 때문에 비교역재가 많고 무역장벽이 높은 경우에도 적용되는 데 문제가 되지 않는다.</li>
+    <li onclick="checkAnswer('card65', 4, 1)" data-num="4">④ 구매력 평가설은 현재의 물가뿐만 아니라 예상물가도 명시적으로 다루고 있다.</li>
+    <li onclick="checkAnswer('card65', 5, 1)" data-num="5">⑤ 구매력 평가설은 일물일가의 법칙과는 무관한 개념이다.</li>
+    </ul>
+    <div class="answer-result" id="card65-result"></div>
+  </div>
+  <div class="explanation" id="card65-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력 평가설(Purchasing power parity theory)은 동일한 재화를 구매하기 위해 지급되는 양국의 화폐 비율이 환율이라고 설명한다. 따라서 우리나라에서 3%의 물가 상승이 발생하고, 미국에서 2%의 물가 상승이 발생했다면, 물가 상승 전에 비해 동일한 재화 구입 시 각각 3%, 2% 더 많은 원화와 달러화를 지불해야 한다. 때문에 원화와 달러화 모두 그 가치는 절대적으로 감소했지만, 원화가치가 더 많이 하락했으므로 달러화가 1% 평가 절상되었다. 환율을 미화 1달러에 대한 원화량으로 정의했다면, 달러화의 1% 평가 절상은 환율의 1% 상승으로 나타날 것이다. 구매력 평가설은 장기의 환율변동에만 적용할 수 있다. 단기 환율변동의 기본이론으로는 이자율 평가설이 있다. 구매력 평가설은 국가 간 차원에서 일물일가의 법칙에 근거를 두고 있다. 따라서 국가 간 비교역재가 많고 무역장벽이 높은 경우에는 이 이론을 적용하는 데 문제가 된다. 그리고 구매력 평가설은 국가 간 물가수준 차이에 근거할 뿐 예상물가변수는고려 대상이 아니다.</div>
+  </div>
+</div>
+<div class="page-indicator">66 / 88</div>
+
+<div class="card" id="card66">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3163번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">67.</div>
+    <div class="q-text">&#39;원 아시아(One Asia)&#39; 구상과 관련해 아세안(ASEAN)과 아시아 주요국 간 무역이 지역경제 발전을 위해 갈수록 중요해지고 있다. 아세안과 아시아 주요국 간 무역 패턴을 올바르게 설명한 내용이 아닌 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card66', 1, 4)" data-num="1">① 아세안 국가와 일본ㆍ중국 간 산업 내 무역은 수평적 산업 내 무역(HIIT)보다는 수직적 산업 내 무역(VIIT)이 중심을 이룬다.</li>
+    <li onclick="checkAnswer('card66', 2, 4)" data-num="2">② 서구와는 달리 직접투자에 의한 공정분업형 무역이 활발하다.</li>
+    <li onclick="checkAnswer('card66', 3, 4)" data-num="3">③ 제품의 분절화(fragmentation)와 국가 간 생산 공유(production sharing)에 의한 분업이 발달했다.</li>
+    <li onclick="checkAnswer('card66', 4, 4)" data-num="4">④ 산업 내 분업 과정에서 부품이나 구성품 교환보다는 기능과 디자인 등 속성에 따라 차별화된 완성품 교환이 크게 늘어나는 추세다.</li>
+    <li onclick="checkAnswer('card66', 5, 4)" data-num="5">⑤ 요소부존도나 생산기술 격차가 큰 일부 국가와는 원자재 등 서로 다른 산업의 상품을 교환하는 산업 간 무역이 활기를 띤다.</li>
+    </ul>
+    <div class="answer-result" id="card66-result"></div>
+  </div>
+  <div class="explanation" id="card66-expl">
+    <div class="label">해설</div>
+    <div class="text">&#39;원 아시아&#39;는 아세안과 일본 중국 한국 그리고 인도 호주 뉴질랜드까지 포괄하는 지역 경제공동체 구상이다. 일본 중국과 아세안 국가 사이에는 분업을 기초로 한 부품 교역이 주류를 이루는 수직적 산업 내 무역이 활발하다. 이에 반해 기능과 디자인 등 속성에 따라 차별화된 완성품 교환을 의미하는 수평적 산업 내 무역은 상대적으로 활성화되지 못하고 있다. 한국 인도 등과 아세안 사이에는 기술력이나 부존자원 차이에 의해 산업 간 무역이 증가하는 추세다. 원 아시아라는 측면에서 전문가들은 중국을 포함한 아시아가 앞으로 미국 유럽 등을 능가하는 세계 경제 성장을 이끄는 중추가 될 것으로 전망한다. 민유성 산은금융지주 회장은 "적어도 앞으로 20년간은 아시아가 중심이 될 것이고 그런 측면에서 한국은 상대적으로 우위에 있다"고 진단했다.</div>
+  </div>
+</div>
+<div class="page-indicator">67 / 88</div>
+
+<div class="card" id="card67">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3166번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">68.</div>
+    <div class="q-text">최근 원ㆍ달러 환율이 달러당 1000원대로 진입하는 등 원화값이 가파르게 상승하고 있다. 원화값 강세가 이어질 때 다음 보기 중 손해를 보는 경제 주체는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card67', 1, 2)" data-num="1">① 외국여행을 준비 중인 신혼부부</li>
+    <li onclick="checkAnswer('card67', 2, 2)" data-num="2">② 외국으로 제품을 수출하는 기업</li>
+    <li onclick="checkAnswer('card67', 3, 2)" data-num="3">③ 외국에서 제품을 사서 국내로 들여오는 수입상</li>
+    <li onclick="checkAnswer('card67', 4, 2)" data-num="4">④ 외국에 사는 가족에게 돈을 보내주는 기러기 아빠</li>
+    <li onclick="checkAnswer('card67', 5, 2)" data-num="5">⑤ 스마트폰 애플리케이션을 달러화로 결제하는 구매자</li>
+    </ul>
+    <div class="answer-result" id="card67-result"></div>
+  </div>
+  <div class="explanation" id="card67-expl">
+    <div class="label">해설</div>
+    <div class="text">환율은 국가 간 화폐를 교환하는 비율이다. 따라서 한 통화가 강세를 보인다는 것은 상대방 통화가 약세를 보인다는 의미다. 예를 들어 원ㆍ달러 환율이 1100원이라면 달러당 원화가치가 1100원이란 뜻이다. 원ㆍ달러 환율이 1100원일 때 1달러를 사려면 원화 1100원을 지불해야 한다. 그런데 원ㆍ달러 환율이 1000원으로 내려간다면(원화값 상승) 1달러를 사기 위해 필요한 원화는 1000원으로 줄어든다. 달러는 저렴해진 반면 원화는 가치가 높아진 것이다. 원화값이 강세를 보이면 우선 기러기 아빠들로서는 경제적 부담이 줄어든다. 외국에 있는 가족의 생활비와 학자금을 보내주기 위한 달러를 저렴하게 살 수 있기 때문이다. 수입품 구매가격도 내려가기 때문에 외국에서 제품을 구입해 국내로 들여오는 수입상이나 수입품을 선호하는 소비자들도 원화 강세를 반긴다. 달러화로 결제를 하는 스마트폰 유료 애플리케이션이나 국외 구매 대행 사이트 역시 원화가 강세를 보이면 달러를 원화로 환산한 결제액은 줄어든다. 외국여행을 떠나는 사람들도 신난다. 원화값 강세 덕에 외국에서 쓸 수 있는 돈이 사실상 늘어나기 때문이다. 그러나 국내 기업의 수출 담당자들은 비상이 걸린다. 수출 위주 기업들은 외국에 물건을 팔고 대금으로 달러를 받는다. 그런데 원화가 강세를 보이면 수출대금으로 받는 달러 가치가 떨어진다. 원ㆍ달러 환율 1100원일 때 100만달러를 수출한 기업이 수출대금을 원화로 환전하면 11억원을 받는다. 하지만 원ㆍ달러 환율이 1000원이라면 이 기업이 받게 될 원화는 10억원으로 줄어든다.</div>
+  </div>
+</div>
+<div class="page-indicator">68 / 88</div>
+
+<div class="card" id="card68">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3172번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">69.</div>
+    <div class="q-text">외환이 부족할 경우 국가 간 자금을 빌려주는 계약으로, 최근 우리 정부는 일본과 이 계약의 확대를 연장하지 않기로 결정했다. 비상시 안정적인 외환조달 역할을 하는 이것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card68', 1, 2)" data-num="1">① 통화선물</li>
+    <li onclick="checkAnswer('card68', 2, 2)" data-num="2">② 통화스왑</li>
+    <li onclick="checkAnswer('card68', 3, 2)" data-num="3">③ 화폐스왑</li>
+    <li onclick="checkAnswer('card68', 4, 2)" data-num="4">④ 통화옵션</li>
+    <li onclick="checkAnswer('card68', 5, 2)" data-num="5">⑤ 선물옵션</li>
+    </ul>
+    <div class="answer-result" id="card68-result"></div>
+  </div>
+  <div class="explanation" id="card68-expl">
+    <div class="label">해설</div>
+    <div class="text">1990년대 말 우리나라 경제를 강타한 외환위기는 국민에게 외환관리의 중요성을 일깨운 큰 사건이었다. 이후 우리나라는 충분한 외환 비축을 중요한 경제목표로 삼고 다양한 외환 조달창구 확보에도 많은 노력을 기울여 왔다. 하지만 한국과 일본 정부가 지난해 체결했던 570억달러 규모 통화스왑 확대 계약을 연장하지 않기로 최근 결정해 통화스왑이 관심사로 부상했다. 왜냐하면 통화스왑은 예상치 못한 환율 변동을 막고, 글로벌 금융위기에 안정적으로 외화를 조달하는 창구 역할을 했기 때문이다. 통화스왑은 쉽게 말해 외환 사정에 어려움을 겪을 때 비상금을 빌려주는 일종의 국가 간 약속이다. 이는 미국이 2차 세계대전 직후 자유 진영을 부흥시키고자 서독의 마르크화를 달러로 교환해 재건 자금으로 융통시켰던 것이 그 시초다. 우리나라는 외환위기 이후 비상시 사용할 수 있는 여유자금을 마련하기 위해 치앙마이이니셔티브 다자체제 기금, 중국, 미국, 일본 등과 함께 통화스왑을 체결해 왔다. 2011년에는 그 규모가 1644억달러에 달하면서 우리나라 외환보유액(약 3220억달러)의 절반에 육박하는 수준이 됐다. 이 중 일본과의 통화스왑은 작년 10월 기존 130억달러에서 총 700억달러 규모로 대폭 늘렸다. 늘어난 570억달러는 계약이 이달 말 만기가 돌아온다. 하지만 최근 두 나라 정부가 이 계약을 추가로 연장하지 않기로 결정하면서 양국 간 통화스왑 규모는 다시 130억달러로 줄게 됐다. 통화스왑 방식은 계약 체결국 요청시 상대국 통화를 달러 등으로 맞바꿔주는 것이다. 예로 2011년 10월 한국과 일본이 맺은 통화스왑을 살펴보자. 우리나라 정부가 일본 측에 700억달러 상당의 통화스왑을 요청하면 일본은 300억달러 규모 엔화와 400억달러를 지급한다. 반대로 일본 정부가 우리에게 요청하면 우리 정부는 300억달러 규모 원화와 400억달러를 지급한다. 교환되는 통화와 규모는 계약에 의해 달라질 수 있다. 통화스왑은 공짜가 아니다. 계약 체결시 이자 지급 조건을 정하고 원금을 갚을 때 약정한 이자를 붙여 상환한다. 이자 조건은 통상 은행 간 단기자금 거래에 적용되는 금리를 사용하기도 하는데 정확한 이자 지급 조건은 주로 비밀에 부쳐진다.</div>
+  </div>
+</div>
+<div class="page-indicator">69 / 88</div>
+
+<div class="card" id="card69">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3179번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">70.</div>
+    <div class="q-text">다음은 어느 나라의 국제 거래 내역입니다. 이 나라에서 1년간 이루어진 국제 거래가 다음으로 한정된다고 할 때 경상 수지와 자본 수지를 바르게 계산한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:37:19.568879" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:37:34.292950" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:37:42.729594" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:37:51.183833" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:38:00.835998" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:38:10.177" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card69', 1, 3)" data-num="1">① </li>
+    <li onclick="checkAnswer('card69', 2, 3)" data-num="2">② </li>
+    <li onclick="checkAnswer('card69', 3, 3)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card69', 4, 3)" data-num="4">④ </li>
+    </ul>
+    <div class="answer-result" id="card69-result"></div>
+  </div>
+  <div class="explanation" id="card69-expl">
+    <div class="label">해설</div>
+    <div class="text">국제 수지는 경상 수지와 자본 수지로 구성됩니다. 이 중 경상 수지는 상품의 수출입에 따른 상품 수지와 여행이나 특허권 사용료 등으로 구성되는 서비스 수지, 이자나 임금 등 소득 수지와 국제 원조와 같은 이전 수지로 구성됩니다. 자본 수지는 자본의 직접 투자나 증권 투자 등이 많은 비중을 차지하는데, 경상 수지가 적자일 경우에는 부족한 달러를 조달하기 위해 외국에서 단기 자금을 차입하는 경우가 많으므로 경상 수지와 자본 수지가 서로 상반된 흐름을 보이는 경우가 많아요. 우선 경상 수지 부문에서는 상품 수지가 42억달러 흑자, 소득 수지에서는 주식 투자 배당금과 축구 선수 연봉을 합하여 5100만달러 흑자, 서비스 수지에서는 여행 수지 200만달러 적자입니다. 따라서 경상 수지는 총 42억4900만달러 흑자이죠. 자본 수지는 50억200만달러 적자에, 4000만달러 흑자니 총 49억6200만달러가 적자입니다.</div>
+  </div>
+</div>
+<div class="page-indicator">70 / 88</div>
+
+<div class="card" id="card70">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3196번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">71.</div>
+    <div class="q-text">다음과 같은 상황이 지속적으로 나타날 경우 예상되는 현상을 바르게 말한 학생을 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-04-03T23:00:33.962981" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card70', 1, 1)" data-num="1">① 갑, 을</li>
+    <li onclick="checkAnswer('card70', 2, 1)" data-num="2">② 갑, 병</li>
+    <li onclick="checkAnswer('card70', 3, 1)" data-num="3">③ 을, 병</li>
+    <li onclick="checkAnswer('card70', 4, 1)" data-num="4">④ 을, 정</li>
+    <li onclick="checkAnswer('card70', 5, 1)" data-num="5">⑤ 병, 정</li>
+    </ul>
+    <div class="answer-result" id="card70-result"></div>
+  </div>
+  <div class="explanation" id="card70-expl">
+    <div class="label">해설</div>
+    <div class="text">국제 수지가 적자일 경우에는 외환 부족에 따른 외채 부담 증가로 국가 경제가 부실해질 수 있어요. 반면에 국제 수지가 흑자일 경우는 국민소득이 늘어나고 국내 고용이 확대되며, 국제 신뢰도가 높아져 외국 차관 도입이 쉬워지고 외국인 투자가 증가하는 등 많은 이점이 있습니다. 그러나 경상 수지 흑자가 항상 좋은 결과만 초래하는 것은 아닙니다. 지속적인 국제 수지 흑자는 통화량 증가를 가져와 국내 물가를 상승시킬 수 있으며, 교역 상대국과 무역 마찰을 불러일으킬 우려가 있습니다. 따라서 국제 수지는 중ㆍ장기적으로 균형을 이루는 것이 바람직하답니다.</div>
+  </div>
+</div>
+<div class="page-indicator">71 / 88</div>
+
+<div class="card" id="card71">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3203번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">72.</div>
+    <div class="q-text">그림은 외화의 수요와 공급 곡선을 나타낸 것이다. (가), (나)와 같은 균형점(E)의 변화를 가져오는 원인이 바르게 연결된 것을 찾으시오. (단, 다른 조건은 변화가 없다고 가정함)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:19.203522400" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:41:28.568722" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:41:47.702094" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:41:58.961662" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:42:07.658979" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:42:17.504199" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card71', 1, 1)" data-num="1">① </li>
+    <li onclick="checkAnswer('card71', 2, 1)" data-num="2">② </li>
+    <li onclick="checkAnswer('card71', 3, 1)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card71', 4, 1)" data-num="4">④ </li>
+    </ul>
+    <div class="answer-result" id="card71-result"></div>
+  </div>
+  <div class="explanation" id="card71-expl">
+    <div class="label">해설</div>
+    <div class="text">변동 환율 제도하에서 환율은 외환 시장에서 외화의 수요와 공급에 의해서 결정됩니다. 따라서 수요 곡선과 공급 곡선이 만나는 균형점에서 환율이 결정되는데, 그림 (가)는 외화의 수요 감소에 따른 환율 하락 상황입니다. 이러한 변화 요인은 해외 여행 감소나 원유 도입 감소와 같이 외환 시장에서 외화 수요가 감소할 때 나타나는 현상이지요. 한편 (나)는 외화의 공급 증가에 따른 환율 하락 상황입니다. 이는 수출 증가나 외국인 투자 증가 등의 요인으로 인해 나타납니다.</div>
+  </div>
+</div>
+<div class="page-indicator">72 / 88</div>
+
+<div class="card" id="card72">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3221번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">73.</div>
+    <div class="q-text">아래 기사의 내용 중 오류가 있는 부분은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:20.637021500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card72', 1, 5)" data-num="1">① </li>
+    <li onclick="checkAnswer('card72', 2, 5)" data-num="2">② </li>
+    <li onclick="checkAnswer('card72', 3, 5)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card72', 4, 5)" data-num="4">④ </li>
+    <li onclick="checkAnswer('card72', 5, 5)" data-num="5">⑤ </li>
+    </ul>
+    <div class="answer-result" id="card72-result"></div>
+  </div>
+  <div class="explanation" id="card72-expl">
+    <div class="label">해설</div>
+    <div class="text">세계화 현상으로 국가 간 무역이 국내 경제에서 차지하는 비중이 크게 높아지면서 소위 무역 전쟁이 일어나고 있어요. 특히 미국이 오랫동안 무역 적자를 보면서 중국을 비롯해 미국과의 무역에서 경상 수지 흑자를 보는 나라들에 대한 압력이 커지고 있지요. 미국 입장에서 보면 자국의 화폐 가치가 지나치게 높으면 외국 상품이 많이 들어오니까 중국 등 주요 무역 대상국에 대해 환율을 하락시킬 것을 요구하고 있어요. 그래야 미국 상품을 많이 수출하고, 미국으로 수입하는 상품의 단가를 높여 수입을 줄일 수 있으니까요. ③ 외국인 주식 투자가 확대되고 수출이 활기를 띠게 되면 국내 외환 시장에 외화의 공급이 증가하여 환율이 하락하게 됩니다. ④ 외국 자본 유입에 외환 거래세를 부과하게 되면 외화의 공급이 감소하게 되므로 환율 하락을 막을 수 있습니다. ⑤ 중국은 현재 고정환율제도를 고집하고 있어 미국의 달러화 가치가 하락하면 중국의 위안화도 함께 가치가 하락하여 미국으로부터 많은 압력을 받고 있습니다. 즉, 중국은 경상 수지 흑자가 엄청나게 많아서 변동환율제도를 택한다면 시장에서 환율이 하락하게 되므로 고정환율제도를 유지하여 수출에 유리한 환경을 조성하려 하고 있답니다. ※ 더블딥(Double dip) : 일정 기간 경기 침체가 두 번 계속된다는 것으로, 즉 2분기 연속 마이너스 성장을 보이던 경기가 잠시 회복세를 보이다가 다시 2분기 연속 마이너스 성장으로 추락하는 것을 말합니다. 금융 위기 이후 세계 경제가 침체에 빠졌다가 각국이 경기 부양책을 사용하면서 경기가 잠시 회복되었는데, 이후 부양 효과가 떨어지면서 세계 경제가 다시 침체로 가게 되면 이러한 더블딥 현상이 나타날 수 있습니다.</div>
+  </div>
+</div>
+<div class="page-indicator">73 / 88</div>
+
+<div class="card" id="card73">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3225번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">74.</div>
+    <div class="q-text">아래 왼쪽 그림에 나타난 환율 변동 상황이 우리 경제에 미칠 영향(수출과 원자재 수입 부문에 미치는 영향만 고려)을 오른쪽 그림에 나타낸다면, 새로이 나타날 국민 경제의 균형점은 어디가 될지 찾으시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:20.914206300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card73', 1, 3)" data-num="1">① (가)</li>
+    <li onclick="checkAnswer('card73', 2, 3)" data-num="2">② (나)</li>
+    <li onclick="checkAnswer('card73', 3, 3)" data-num="3">③ (다)</li>
+    <li onclick="checkAnswer('card73', 4, 3)" data-num="4">④ (라)</li>
+    <li onclick="checkAnswer('card73', 5, 3)" data-num="5">⑤ 변화 없음</li>
+    </ul>
+    <div class="answer-result" id="card73-result"></div>
+  </div>
+  <div class="explanation" id="card73-expl">
+    <div class="label">해설</div>
+    <div class="text">그림처럼 환율이 하락하여 화폐 가치가 상승하는 평가 절상이 이루어질 경우 어떤 현상이 나타나는지 살펴볼까요? 우선 환율이 하락하면 수출 상품의 가격 경쟁력이 떨어지게 되므로 수출은 감소하겠네요. 수출은 국민 경제에서 총수요에 영향을 미치므로 총수요의 감소를 가져오겠군요. 따라서 총수요 곡선은 왼쪽으로 이동하겠네요. 한편, 환율 하락은 수입 원자재 가격의 하락을 가져오지요. 수입 원자재나 중간재 가격이 하락하면 기업들의 생산 원가가 감소하므로 총공급의 증가를 가져오게 됩니다. 총공급 증가는 총공급 곡선의 오른쪽 이동을 가져오게 되므로 새로운 균형점은 (다)지점에서 형성되겠네요.</div>
+  </div>
+</div>
+<div class="page-indicator">74 / 88</div>
+
+<div class="card" id="card74">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3226번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">75.</div>
+    <div class="q-text">아래 그림을 보면 달러 대비 원화 환율이 하락하고 있는 가운데에서도 우리나라 수출 경기는 호조세를 유지하고 있다. 이처럼 환율 하락이라는 악재에도 불구하고 수출이 끄떡없는 이유는 무엇일지 원인이 될 수 있는 것을 있는 대로 골라 보시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:21.115464600" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:49:36.672726" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card74', 1, 4)" data-num="1">① ㄱ, ㄴ</li>
+    <li onclick="checkAnswer('card74', 2, 4)" data-num="2">② ㄱ, ㄷ</li>
+    <li onclick="checkAnswer('card74', 3, 4)" data-num="3">③ ㄴ, ㄷ</li>
+    <li onclick="checkAnswer('card74', 4, 4)" data-num="4">④ ㄱ, ㄴ, ㄷ</li>
+    <li onclick="checkAnswer('card74', 5, 4)" data-num="5">⑤ ㄴ, ㄷ, ㄹ</li>
+    </ul>
+    <div class="answer-result" id="card74-result"></div>
+  </div>
+  <div class="explanation" id="card74-expl">
+    <div class="label">해설</div>
+    <div class="text">환율이 상승하면 수출 상품의 가격 경쟁력이 높아집니다. 예컨대 운동화 한 켤레를 100달러에 미국에 팔 때 환율이 달러당 1000원이면 운동화를 수출하는 회사는 10만원의 수입을 올릴 수 있지요. 그런데 만약 환율이 1200원으로 올라가게 되면 똑같이 100달러에 팔아도 12만원을 벌게 되니까 운동화 수출 회사는 수출 가격을 90달러 정도로 낮출 수가 있습니다. 그래도 10만8000원을 벌 수 있게 되니까요. 반대로 환율이 하락하면 그만큼 가격을 올려야 수지 타산이 맞겠지요. 그런데 환율이 하락하는데도 수출이 증가하고 있다면 환율 하락에 따른 문제를 해결할 다른 긍정적 요인이 있다는 것이지요. 예컨대, 제품의 질이 좋아져서 가격이 비싸도 잘 팔린다든가, 아니면 다른 나라의 경기가 좋아져서 무역 상대국들이 국내 상품 수입을 많이 하는 경우가 이에 해당하지요. 해외 수출 시장에서 우리나라와 경쟁하는 국가의 화폐 가치가 평가 절하되어 대달러 환율이 상승하면 오히려 경쟁 국가 제품의 수출 가격 경쟁력이 향상되어 우리나라 제품의 수출은 감소하게 됩니다.</div>
+  </div>
+</div>
+<div class="page-indicator">75 / 88</div>
+
+<div class="card" id="card75">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3236번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">76.</div>
+    <div class="q-text">다음에서 설명하는 관세로 가장 올바른 것은? 정부는 최근 중국 등에서 수입되는 품목에 대해 6개월 또는 1년간 관세를 인하하기로 결정했다. 이들 제품은 중국에서 수입되는 비중이 커서 &#39;차이나플레이션(중국발 인플레이션)&#39;을 억제하는 효과도 기대된다. 이 같은 관세제도는 물가안정 등을 위해 기본관세율의 40%포인트 안에서 관세율을 한시적으로 인하해주는 탄력관세의 일종이다.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card75', 1, 3)" data-num="1">① 긴급관세</li>
+    <li onclick="checkAnswer('card75', 2, 3)" data-num="2">② 상계관세</li>
+    <li onclick="checkAnswer('card75', 3, 3)" data-num="3">③ 할당관세</li>
+    <li onclick="checkAnswer('card75', 4, 3)" data-num="4">④ 특혜관세</li>
+    <li onclick="checkAnswer('card75', 5, 3)" data-num="5">⑤ 덤핑관세</li>
+    </ul>
+    <div class="answer-result" id="card75-result"></div>
+  </div>
+  <div class="explanation" id="card75-expl">
+    <div class="label">해설</div>
+    <div class="text">할당관세는 일정 기간 일정 물량의 수입품에 대해 관세율을 일시적으로 낮춰 주는 제도다.</div>
+  </div>
+</div>
+<div class="page-indicator">76 / 88</div>
+
+<div class="card" id="card76">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3240번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">77.</div>
+    <div class="q-text">다음 중 비관세 장벽의 종류로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card76', 1, 3)" data-num="1">① 복잡한 통관절차</li>
+    <li onclick="checkAnswer('card76', 2, 3)" data-num="2">② 수입 쿼터 등 수량제한</li>
+    <li onclick="checkAnswer('card76', 3, 3)" data-num="3">③ 국내산업 보호를 위한 세이프가드</li>
+    <li onclick="checkAnswer('card76', 4, 3)" data-num="4">④ 조달정책, 생산보조금 등 정부 관여</li>
+    <li onclick="checkAnswer('card76', 5, 3)" data-num="5">⑤ 위생, 안전, 공업표준 등 엄격한 기준의 적용</li>
+    </ul>
+    <div class="answer-result" id="card76-result"></div>
+  </div>
+  <div class="explanation" id="card76-expl">
+    <div class="label">해설</div>
+    <div class="text">세이프가드는 비관세 장벽이 아닌 관세 장벽으로 특정 상품의 수입 급증으로부터 국내 산업을 보호하기 위해서 규제를 할 수 있는 제도로 무역 장벽 중 하나이다. 긴급수입제한조치라고도 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">77 / 88</div>
+
+<div class="card" id="card77">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3246번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">78.</div>
+    <div class="q-text">한국의 경제성장률이 4%고 통화증가율은 8%인 반면 미국의 경제성장률은 1%고 통화증가율은 4%라고 가정하자. 또한 실질이자율은 두 나라에서 동일하다고 한다. 화폐수량설과 구매력평가설이 성립하고 국제적 자본이동과 관련된 어떤 제한도 없다면 현재 원화환율이 1달러당 1000원일 때 1년 후 원화의 명목환율은 1달러당 얼마로 변화할 것으로 예상되나?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card77', 1, 4)" data-num="1">① 980원</li>
+    <li onclick="checkAnswer('card77', 2, 4)" data-num="2">② 990원</li>
+    <li onclick="checkAnswer('card77', 3, 4)" data-num="3">③ 1000원</li>
+    <li onclick="checkAnswer('card77', 4, 4)" data-num="4">④ 1010원</li>
+    <li onclick="checkAnswer('card77', 5, 4)" data-num="5">⑤ 1020원</li>
+    </ul>
+    <div class="answer-result" id="card77-result"></div>
+  </div>
+  <div class="explanation" id="card77-expl">
+    <div class="label">해설</div>
+    <div class="text">화폐수량설에 의하면 통화증가율은 물가상승률과 경제성장률의 합과 같아지므로 한국의 물가상승률은 4%, 미국의 물가상승률은 3%일 것이다. 두 나라의 실질이자율은 동일하므로 구매력평가설이 성립한다면 두 나라의 물가상승률의 차이가 명목환율의 변화로 이어진다. 즉 한국의 물가상승률이 미국의 물가상승률에 비해 1%포인트 높기 때문에 원화 가치가 미국 달러화에 비해 1% 하락하는 방향으로 명목환율이 변화하게 될 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">78 / 88</div>
+
+<div class="card" id="card78">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3253번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">79.</div>
+    <div class="q-text">환율과 주가의 관계를 설명하는 것으로 가장 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card78', 1, 4)" data-num="1">① 유량모형(flow model)에 근거한 전통적 접근법에 따르면 환율변동이 주가변동을 가져온다.</li>
+    <li onclick="checkAnswer('card78', 2, 4)" data-num="2">② 환율변동은 수출기업과 수입기업에 따라 각각 다른 영향을 미쳐 주가변동을 가져온다.</li>
+    <li onclick="checkAnswer('card78', 3, 4)" data-num="3">③ 포트폴리오 접근법에 따르면 주가의 변동이 환율의 변동을 초래한다.</li>
+    <li onclick="checkAnswer('card78', 4, 4)" data-num="4">④ 유량모형에 근거한 포트폴리오 접근법은 단기에 물가가 경직적이라는 가정을 도입한다.</li>
+    <li onclick="checkAnswer('card78', 5, 4)" data-num="5">⑤ 개방경제하에서 환율변동은 다국적 기업의 주가에 직접적인 영향을 미치고, 국내기업에는 간접적인 영향을 미친다.</li>
+    </ul>
+    <div class="answer-result" id="card78-result"></div>
+  </div>
+  <div class="explanation" id="card78-expl">
+    <div class="label">해설</div>
+    <div class="text">환율과 주가는 깊은 관련성을 지니면서 변동하고 있다. 예를 들면 우리나라 주가 하락과 원ㆍ달러 환율의 상승 또는 주가의 상승과 환율의 하락이 동시에 나타나는데, 이와 같은 관계는 금융시장의 자유화 및 개방화 이후 더욱 심화되고 있다. 대표적인 환율결정이론인 전통적 접근방법과 포트폴리오 접근방법은 각각 유량(flow) 개념과 저량(stock) 개념에 근거하고 있으며, 전통적 접근방법은 환율변동이 관련 기업의 수출과 수입에 상이한 영향을 미쳐 해당기업의 주가에 영향을 줄 수 있다는 것이다. 이와는 반대로 포트폴리오 접근법은 단기에 물가가 경직적이며, 장기에 물가가 신축적이라는 케인스 가정을 도입하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">79 / 88</div>
+
+<div class="card" id="card79">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3254번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">80.</div>
+    <div class="q-text">경상수지의 결정요인에 대한 다음의 설명 중 가장 옳지 않은 것을 고르면?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card79', 1, 4)" data-num="1">① 민간저축 증대는 경상수지를 개선시킬 수 있다.</li>
+    <li onclick="checkAnswer('card79', 2, 4)" data-num="2">② 투자수요 증가는 민간저축, 정부저축 또는 경상수지의 악화에 반영될 수 있다.</li>
+    <li onclick="checkAnswer('card79', 3, 4)" data-num="3">③ 정부지출 증가는 재정수지와 경상수지를 함께 악화시킬 수 있다.</li>
+    <li onclick="checkAnswer('card79', 4, 4)" data-num="4">④ 정부저축 증가는 투자수요에 반영될 수 없다.</li>
+    <li onclick="checkAnswer('card79', 5, 4)" data-num="5">⑤ 민간저축 증가는 투자수요에 반영될 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card79-result"></div>
+  </div>
+  <div class="explanation" id="card79-expl">
+    <div class="label">해설</div>
+    <div class="text">국민소득삼면등가법칙과 지출방정식으로부터 &#39;민간저축+정부저축=투자(수요)+경상수지&#39;의 관계가 성립한다. 여기서 좌변은 국민저축이며, 정부저축은 &#39;조세-정부지출&#39;이다. 1: 민간저축 증가는 경상수지 증가로 이어질 수 있다. 2: 투자수요 증가는 민간저축, 정부저축 증가나 경상수지 악화로 이어질 수 있다. 3: 정부지출 증가는 재정수지(=조세-정부지출) 악화나 경상수지 악화를 가져올 수 있다. 4: 정부저축 증가는 투자수요 증가로 이어질 수 있다. 5: 민간저축 증가는 투자수요 증가로 이어질 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">80 / 88</div>
+
+<div class="card" id="card80">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3259번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">81.</div>
+    <div class="q-text">아래 자료에 대한 분석으로 옳은 것을 찾아보세요. 표는 갑, 을 두 나라의 X재와 Y재 1단위를 생산하는 데 들어가는 비용을 생산요소(노동) 투입량으로 나타낸 것이다. 갑과 을 두 나라는 이익이 발생하는 한 서로 무역을 한다. (단, 갑국과 을국 두 나라만 존재하고, 생산 요소는 노동뿐이며, X재와 Y재 1단위당 생산비는 생산량과 관계없이 일정하다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:24.096653" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card80', 1, 5)" data-num="1">① 두 국가의 비교 우위 상품은 t년과 t+1년이 서로 다르다.</li>
+    <li onclick="checkAnswer('card80', 2, 5)" data-num="2">② t년에 비해 t+1년에 무역에 따른 을국의 이익은 증가한다.</li>
+    <li onclick="checkAnswer('card80', 3, 5)" data-num="3">③ 을국이 X재를 생산하는 데 따른 기회 비용은 t년보다 t+1년이 작다.</li>
+    <li onclick="checkAnswer('card80', 4, 5)" data-num="4">④ 절대 우위론에 따르면 t년에는 무역이 발생하나, t+1년에는 그러지 않는다.</li>
+    <li onclick="checkAnswer('card80', 5, 5)" data-num="5">⑤ 교역 조건이 1대1일 때 t+1년에는 무역이 발생하나 t년에는 그러지 않는다.</li>
+    </ul>
+    <div class="answer-result" id="card80-result"></div>
+  </div>
+  <div class="explanation" id="card80-expl">
+    <div class="label">해설</div>
+    <div class="text">①각 나라의 비교 우위 상품은 기회 비용을 계산해 구하는 것이 일반적입니다. t년에서 X재 1단위 생산에 따른 기회비용이 갑국은 Y재 5/6단위이며(X재 1단위 생산하는 데 들어가는 노동 10단위로 Y재를 5/6단위 생산할 수 있음), 을국은 8/9단위입니다(X재 1단위 생산하는 데 들어가는 노동 8단위로 Y재를 8/9단위 생산할 수 있음). X재의 기회비용이 갑국이 작기 때문에 갑국의 비교 우위 상품은 X재입니다(갑국의 비교 우위 상품이 X재이면 을국의 비교 우위 상품은 Y재가 됩니다). 기회비용은 작은 재화를 생산하는 것이 유리하기 때문입니다. 이를 똑같이 적용하면 t+1년 갑국의 비교 우위 상품은 X재(X재 생산의 기회비용이 갑국은 Y재 5/6단위, 을국은 Y재 7/6단위)가 되며, 을국의 비교 우위 상품은 Y재가 됩니다. 비교 우위 상품에는 변화가 없습니다. ②X재와 Y재의 교환 비율이 주어져 있지 않기 때문에 무역의 이익 증가는 말할 수 없습니다. ③앞에서 구하였듯이 을국의 X재 생산에 따른 기회비용은 t년 Y재 8/9단위, t+1년 Y재 7/6단위로, t+1년이 큽니다. ④언제나 을국이 두 상품에서 모두 절대 우위에 있습니다. 따라서 절대 우위론에 따르면 t년, t+1년 모두 무역이 발생하지 않습니다. ⑤t년에 갑국은 X재에, 을국은 Y재에 특화해 1:1로 교환한다고 합시다. 무역하기 전에 갑국은 Y재를 얻는 데는 노동 12단위가 들어갔지만, 이제는 노동 10단위가 들어가는 X재 하나만 주면 Y재를 얻을 수 있습니다. 따라서 무역에 따라 갑국은 노동 2단위만큼의 이익이 발생합니다. 그러나 을국은 노동 9단위가 들어가는 Y재를 하나 생산해 X재 1단위를 교환할 수 있는데, 무역하기 전 X재 1단위 생산에 들어가는 비용은 노동 8단위였습니다. 을국의 경우 노동 1단위 손해가 발생하며, 따라서 교역 조건이 1:1에서는 무역에 참여하지 않습니다. 똑같은 논리로 t+1년 갑국의 무역 이익은 노동 2단위, 을국의 무역 이익은 노동 1단위이므로, 갑국과 을국 모두 무역에 참여합니다.</div>
+  </div>
+</div>
+<div class="page-indicator">81 / 88</div>
+
+<div class="card" id="card81">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3260번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">82.</div>
+    <div class="q-text">그림은 미국 달러에 대한 한국ㆍ일본ㆍ중국 통화 가치 변동률을 보여 주고 있어요. (가), (나) 기간 중 변화에 대한 설명으로 옳은 것을 찾아 보세요.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:24.302297500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card81', 1, 1)" data-num="1">① (가) 기간에 한국ㆍ일본ㆍ중국 화폐와 비교하여 달러화 가치는 계속 하락하였다.</li>
+    <li onclick="checkAnswer('card81', 2, 1)" data-num="2">② (나) 기간에 달러로 환전해 중국 유학을 가려는 일본인 유학생의 부담은 감소하였다.</li>
+    <li onclick="checkAnswer('card81', 3, 1)" data-num="3">③ (가), (나) 기간 모두에서 한국 통화 가치가 가장 많이 상승하였다.</li>
+    <li onclick="checkAnswer('card81', 4, 1)" data-num="4">④ (가), (나) 기간 모두에서 달러 대비 엔화 가치는 지속적으로 하락하였다.</li>
+    <li onclick="checkAnswer('card81', 5, 1)" data-num="5">⑤ (가) 기간에 대출받은 달러 자금을 (나) 기간에 상환하는 국내 거주 한국인의 부담은 증가하였다.</li>
+    </ul>
+    <div class="answer-result" id="card81-result"></div>
+  </div>
+  <div class="explanation" id="card81-expl">
+    <div class="label">해설</div>
+    <div class="text">달러 대비 원화의 가치 변동률이 양수라는 것은 원화의 가치가 올라간다는 것, 즉 원ㆍ달러 환율이 떨어진다는 것을 의미합니다. 제시된 그림에 따르면 달러 대비 원화와 위안화의 통화 가치는 지속적으로 상승하고 있으며 (가) 기간에는 위안화가 원화보다 가치가 더 상승하고 있으며, (나) 기간에는 원화가 위안화보다 가치가 더 상승하고 있습니다. 그리고 엔화의 통화 가치 변동률은 지속적으로 떨어지고 있으나 (가) 기간에는 양수를, (나) 기간에는 음수를 기록하고 있습니다. ①(가) 기간에는 달러 대비 원화와 위안화의 가치가 지속적으로 상승하고 있음은 쉽게 알 수 있습니다. 그런데 엔화가 문제입니다. 그림에 따르면 엔화의 통화 가치 변동률은 떨어지고는 있으나 아직까지는 양수입니다. 이는 달러 대비 엔화의 가치 상승 속도는 떨어지고 있으나 달러 대비 엔화의 가치는 상승했음을 의미합니다. 따라서 (가) 기간 한국, 일본, 중국 화폐와 비교해 달러화의 가치는 지속적으로 하락했습니다. ②(나) 기간에는 위안화의 가치가 크게 높아지고 엔화의 가치는 떨어지고 있으므로 중국 유학을 가려는 일본인 유학생의 부담은 증가합니다. ③(가) 기간에서는 위안화의 통화 가치가 가장 많이 상승했습니다. ④(가) 기간에는 달러 대비 엔화의 가치가 상승했습니다. ⑤(가) 기간보다 (나) 기간에 원화 대비 달러 가치가 떨어졌으므로 국내 거주 한국인의 부담은 감소합니다.</div>
+  </div>
+</div>
+<div class="page-indicator">82 / 88</div>
+
+<div class="card" id="card82">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3263번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">83.</div>
+    <div class="q-text">A국은 노동력이, B국은 자본력이 풍부한 국가이며 두 국가만 존재한다고 가정할 때 이들 국가 사이의 무역에 대한 설명 중 적절하지 않은 것끼리 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:00:14.832791" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card82', 1, 3)" data-num="1">① a,d</li>
+    <li onclick="checkAnswer('card82', 2, 3)" data-num="2">② b,d</li>
+    <li onclick="checkAnswer('card82', 3, 3)" data-num="3">③ a,e</li>
+    <li onclick="checkAnswer('card82', 4, 3)" data-num="4">④ c,e</li>
+    <li onclick="checkAnswer('card82', 5, 3)" data-num="5">⑤ c,d</li>
+    </ul>
+    <div class="answer-result" id="card82-result"></div>
+  </div>
+  <div class="explanation" id="card82-expl">
+    <div class="label">해설</div>
+    <div class="text">A국가는 노동력이 풍부한 국가이기 때문에 B국가에 비해 임금이 상대적으로 낮고 이자율이 상대적으로 높다. 따라서 X재는 노동집약적 재화이기 때문에 임금이 낮은 A국에서 가격이 낮아 비교우위를 갖게 돼 A국가는 X재를 수출하게 되고, B국가는 Y재를 수출하게 된다. 무역 이후 A국에서는 노동집약적 상품인 X재 생산이 증가하고, 노동수요가 늘어나 임금은 상승한다. 반면 B국에서는 자본집약적 상품인 Y재 생산이 증가하고 자본수요가 늘어나 이자율은 상승한다. 자유무역이 이루어지면 A국의 생산요소 가격비율은 증가하고, B국의 생산요소 가격비율은 감소해 결국 같아질 수 있다. 자유무역이 이루어지면 X재에 비교우위를 갖는 A국가는 X재화의 생산이 늘어나며, Y재에 비교우위를 갖는 B국가는 Y재화의 생산이 늘어난다. 따라서 각국의 산업구조는 더욱 차별화된다.</div>
+  </div>
+</div>
+<div class="page-indicator">83 / 88</div>
+
+<div class="card" id="card83">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3267번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">84.</div>
+    <div class="q-text">아래 표는 갑국과 을국이 주어진 기술과 자원을 가장 효율적으로 사용하여 최대한 생산할 수 있는 X재와 Y재의 조합을 나타내고 있다. 이에 대한 분석으로 옳은 것?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:24.982097500" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:25.177281800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card83', 1, 3)" data-num="1">① 갑국은 을국에 비해 기술 수준이 높다.</li>
+    <li onclick="checkAnswer('card83', 2, 3)" data-num="2">② 을국은 갑국보다 X재, Y재 두 상품 모두에 절대 우위가 있다.</li>
+    <li onclick="checkAnswer('card83', 3, 3)" data-num="3">③ Y재로 나타낸 X재 생산의 기회 비용의 경우 을국이 갑국보다 크다.</li>
+    <li onclick="checkAnswer('card83', 4, 3)" data-num="4">④ 갑국과 을국은 교역 조건이 1:1일 경우에는 무역을 하지 않는다.</li>
+    <li onclick="checkAnswer('card83', 5, 3)" data-num="5">⑤ X재 생산 증가에 따른 기회 비용은 갑국에서는 증가하나 을국에서는 감소한다.</li>
+    </ul>
+    <div class="answer-result" id="card83-result"></div>
+  </div>
+  <div class="explanation" id="card83-expl">
+    <div class="label">해설</div>
+    <div class="text">제시된 표를 그림으로 나타내면 오른쪽과 같습니다. ① 그림에 나타나 있듯이, 갑국은 동일한 자원으로 최대한 생산할 수 있는 X재는 20단위, Y재는 10단위입니다. 그리고 을국은 X재는 10단위, Y재는 20단위입니다. 이를 가지고 갑국이 을국에 비해 기술 수준도 높다고 말할 수 없습니다. ② 갑국은 X재 생산에, 을국은 Y재 생산에 절대 우위가 있습니다. ④ 갑국과 을국이 무역을 할 경우, 양 국가는 비교 우위가 있는 제품에 특화하여 서로 교환하게 됩니다. 한 국가의 비교 우위 상품은 다른 국가와 비교하여 기회비용이 작은 상품이므로, 갑국은 X재, 을국은 Y재에 비교 우위가 있습니다. 따라서 갑국은 X재, 을국은 Y재에 특화하여 교환하게 되는데, X재와 Y재를 1:1로 교환했을 때 양국에 이익이 생기면 무역을 할 것입니다. 그렇다면 무역에 따른 이익이 생기는지 알아볼까요? 무역을 하기 전에 갑국은 Y재 1단위를 얻기 위해서는 X재 2단위를 포기해야 했습니다. 그러나 무역을 할 경우, 갑국은 Y재 1단위를 얻기 위해서는 X재 1단위만 을국에 보내면 됩니다(X재 1단위만 포기하면 됩니다). 무역을 하면 갑국에 이익이 발생합니다. 을국도 이익이 생기는지 알아볼까요? 무역을 하기 전에 을국은 X재 1단위를 얻기 위해서는 Y재 2단위를 포기해야 했습니다. 그러나 무역을 할 경우, 을국은 X재 1단위를 얻기 위해서는 Y재 1단위만 갑국에 보내면 됩니다(Y재 1단위만 포기하면 됩니다). 을국도 이익입니다. ⑤ 그림에서와 같이 생산 가능 곡선이 직선인 경우, X재 생산 증가에 따른 기회비용은 항상 일정합니다.</div>
+  </div>
+</div>
+<div class="page-indicator">84 / 88</div>
+
+<div class="card" id="card84">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3271번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">85.</div>
+    <div class="q-text">아래 표는 시기별 우리나라의 경상 수지와 환율의 변화를 보여 주고 있다. (가)~(라) 시기에 대한 옳은 설명을 &lt;보기&gt;에서 골라 보세요.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:26.119533600" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:01:38.017651" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card84', 1, 2)" data-num="1">① ㄱ, ㄴ</li>
+    <li onclick="checkAnswer('card84', 2, 2)" data-num="2">② ㄱ, ㄷ</li>
+    <li onclick="checkAnswer('card84', 3, 2)" data-num="3">③ ㄴ, ㄷ</li>
+    <li onclick="checkAnswer('card84', 4, 2)" data-num="4">④ ㄴ, ㄹ</li>
+    <li onclick="checkAnswer('card84', 5, 2)" data-num="5">⑤ ㄷ, ㄹ</li>
+    </ul>
+    <div class="answer-result" id="card84-result"></div>
+  </div>
+  <div class="explanation" id="card84-expl">
+    <div class="label">해설</div>
+    <div class="text">ㄱ. (가) 시기에는 경상 수지가 흑자이고 원ㆍ달러 환율은 상승하였습니다. 경상 수지의 흑자는 통화량을 증가시키고 원ㆍ달러 환율의 상승은 수입품의 가격을 상승시킵니다. 물가가 상승할 가능성이 크겠지요. ㄴ. 자본 수지의 적자 폭이 경상 수지의 흑자 폭을 초과할 경우, 종합 수지는 적자를 기록하게 됩니다. 종합 수지가 적자라는 것은 국내로 들어온 달러보다 해외로 나간 달러가 많다는 것을 의미하며, 국내에 달러가 전보다 줄어들면 환율은 상승합니다. ㄷ. 경상 수지가 적자일 경우 수출이 감소했을 가능성이 있습니다. 그런데 원ㆍ달러 환율이 상승하게 되면, 수출 기업들이 벌어온 달러를 원화로 환산했을 때 전보다 더 많은 원화를 받을 수 있게 됩니다. 즉, 수출 기업의 경우 수출 물량의 감소에도 불구하고 원화로 환산한 판매 수입은 늘 수 있기 때문에 수출업체의 이윤은 증가할 수도 있습니다. ㄹ. (라) 시기에는 원ㆍ달러 환율이 하락하고 있습니다. 이 경우 똑같은 액수의 원화를 가지고도 더 많은 달러로 환전할 수 있기 때문에, 자녀를 미국에 유학 보낸 학부모의 부담은 줄어듭니다.</div>
+  </div>
+</div>
+<div class="page-indicator">85 / 88</div>
+
+<div class="card" id="card85">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3280번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">86.</div>
+    <div class="q-text">두 나라가 모두 변동환율제를 채택하고 있고 자국과 외국 간 자본의 이동이 자유롭다고 할 때 투자수익률(무위험 이자율)이 각각 외국은 5%, 자국은 2%인 경우 국내 투자자의 합리적인 의사 결정끼리 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:04:06.956188" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card85', 1, 2)" data-num="1">① 가, 나</li>
+    <li onclick="checkAnswer('card85', 2, 2)" data-num="2">② 나, 다</li>
+    <li onclick="checkAnswer('card85', 3, 2)" data-num="3">③ 다, 라</li>
+    <li onclick="checkAnswer('card85', 4, 2)" data-num="4">④ 라, 마</li>
+    <li onclick="checkAnswer('card85', 5, 2)" data-num="5">⑤ 가, 마</li>
+    </ul>
+    <div class="answer-result" id="card85-result"></div>
+  </div>
+  <div class="explanation" id="card85-expl">
+    <div class="label">해설</div>
+    <div class="text">이자율 평가식(interest rate parity)에 따르면 양국 간 이자율 차이가 환율의 기대 변화율과 같으면 외국과 국내 투자 간 무차별해진다. 즉 자국 투자 수익률=외국 투자 수익률+환율의 기대 변화율이면 두 국가 간 투자 수익률은 같아진다. 위 사례에서 환율의 기대 변화율이 이자율 차이인 3%보다 낮은 경우는 나와 다며, 라와 마는 이자율 차이보다 높은 경우다. 따라서 보기 라와 마는 외국에 투자할 때 예상되는 수익률이 국내 투자 수익률보다 낮게 되어 합리적인 의사결정이 아니다. 아울러 환율변동을 고려하지 않고 외국에 투자할 경우 투자위험이 커서 합리적인 행위라고 보기 어렵다.</div>
+  </div>
+</div>
+<div class="page-indicator">86 / 88</div>
+
+<div class="card" id="card86">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3281번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">87.</div>
+    <div class="q-text">명목환율과 실질환율의 관계를 나타내는 다음 식에 대한 설명 중 틀린 것을 모두 고르시오. (q는 실질환율, E는 명목환율, P*는 외국 물가, P는 국내 물가를 의미한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:06:58.656599" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card86', 1, 4)" data-num="1">① 가, 나</li>
+    <li onclick="checkAnswer('card86', 2, 4)" data-num="2">② 다, 라</li>
+    <li onclick="checkAnswer('card86', 3, 4)" data-num="3">③ 가, 라</li>
+    <li onclick="checkAnswer('card86', 4, 4)" data-num="4">④ 나, 마</li>
+    <li onclick="checkAnswer('card86', 5, 4)" data-num="5">⑤ 다, 마</li>
+    </ul>
+    <div class="answer-result" id="card86-result"></div>
+  </div>
+  <div class="explanation" id="card86-expl">
+    <div class="label">해설</div>
+    <div class="text">실질환율 변동은 명목환율 변동뿐만 아니라 양국 간 물가 수준의 상대적 비율을 동시에 반영하고 있다. 따라서 단순히 양국 화폐가치 비율을 나타내는 명목환율보다 물가까지 반영한 실질환율의 변동이 수출입에는 더 큰 영향을 미친다고 볼 수 있다. 실질환율이 상승하면 외국 상품 한 단위와 교환되는 자국 상품 개수가 많아진다. 이는 수출상품 가격을 하락시켜 수출상품의 대외 가격경쟁력을 상승시키는 효과가 있다. 따라서 명목환율이 상승하더라도 양국 간 물가 수준의 상대비율이 더 큰 비율로 하락할 때 실질환율은 하락할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">87 / 88</div>
+
+<div class="card" id="card87">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3298번 · 경제</span>
+    <span class="badge">경제</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">88.</div>
+    <div class="q-text">다음은 금융시장의 이자율, 인플레이션율, 환율 등에 대한 설명이다. 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:11:31.243183" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card87', 1, 1)" data-num="1">① 가, 나</li>
+    <li onclick="checkAnswer('card87', 2, 1)" data-num="2">② 가, 다</li>
+    <li onclick="checkAnswer('card87', 3, 1)" data-num="3">③ 나, 라</li>
+    <li onclick="checkAnswer('card87', 4, 1)" data-num="4">④ 다, 라</li>
+    <li onclick="checkAnswer('card87', 5, 1)" data-num="5">⑤ 가, 다, 라</li>
+    </ul>
+    <div class="answer-result" id="card87-result"></div>
+  </div>
+  <div class="explanation" id="card87-expl">
+    <div class="label">해설</div>
+    <div class="text">인플레이션율이 높을 것으로 예상되는 경우에는 실질이자율이 손상되는 것을 막기 위해 명목이자율도 상승하는 경향이 있는데 이를 피셔 효과라고 한다. 따라서 인플레이션율이 높을 것으로 예상될 경우 명목이자율과 실질이자율 사이의 격차는 커지게 된다. 연동화된 계약의 경우에는 물가 상승률만큼 명목지급액이 증가하도록 계약한 것이므로 실질구매력은 물가 상승률에 영향을 받지 않는다. 피셔 효과에 따르면 인플레이션이 높은 시기에는 기대인플레이션율도 높게 되고 따라서 명목이자율도 그만큼 높아지기 때문에 실질이자율이 하락하지 않는다. 이자율 평가설은 국가 간 무위험 채권의 명목이자율에 차이가 있을 경우 두 나라의 투자 기회로부터 예상되는 수익이 동일해지려면 명목이자율이 높은 국가의 화폐가치가 하락하는 방향으로 명목환율이 변할 것으로 기대된다는 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">88 / 88</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 경영 일반(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">경영 일반(마추다) · 총 45문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 31번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">다음 중 주식회사와 관련된 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 5)" data-num="1">① 주식시장은 투자에 대한 대가를 언제든 회수 가능하다.</li>
+    <li onclick="checkAnswer('card0', 2, 5)" data-num="2">② 자본의 증권화는 기업의 주식을 분산시켜 소유와 경영이 분리가 되게 촉진시킨다.</li>
+    <li onclick="checkAnswer('card0', 3, 5)" data-num="3">③ 경영자가 기업가치를 증대시키는 투자를 기피하는 것 또한 대리인 문제라고 할 수 있다.</li>
+    <li onclick="checkAnswer('card0', 4, 5)" data-num="4">④ 사외이사제의 목적은 경영진의 권익보다는 주주의 권익을 증진시키고 보호하기 위해서다.</li>
+    <li onclick="checkAnswer('card0', 5, 5)" data-num="5">⑤ 주식회사의 주주들은 기업이 청산될 경우 채권자들과는 달리 잔여재산에 대해서 청구할 수 있는 권리가 없다.</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">주식회사는 회사 채권에 대해서는 책임을 지지 않고 자기가 인수한 주식의 금액을 한도로 출자의무를 지는(간접유한책임) 사원, 즉 주주만으로 구성된 회사다. 주식회사가 청산될 경우 주주들은 채권자들에게 배분된 이후의 잔여재산에 대해서 청구할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 45</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 38번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 보기의 내용 중 ㉠, ㉡에 해당하는 법칙으로 가장 올바르게 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:07.495097" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 5)" data-num="1">① ㉠ 한계비용 체감 ㉡ 한계비용 체증</li>
+    <li onclick="checkAnswer('card1', 2, 5)" data-num="2">② ㉠ 수확 체증 ㉡ 수확 체감</li>
+    <li onclick="checkAnswer('card1', 3, 5)" data-num="3">③ ㉠ 한계비용 체증 ㉡ 수확 체감</li>
+    <li onclick="checkAnswer('card1', 4, 5)" data-num="4">④ ㉠ 수확 체증 ㉡ 규모의 경제</li>
+    <li onclick="checkAnswer('card1', 5, 5)" data-num="5">⑤ ㉠ 수확 체감 ㉡ 수확 체증</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">토지, 노동, 자본 등과 같은 생산요소는 생산요소를 계속 투입해 나갈 경우 어느 시점이 지나면 발생되는 수확의 증가량이 감소하는 수확 체감의 법칙이 나타난다. 이에 반해 지적 자본은 수확 체증의 법칙이 나타나는데, 이는 지적 자본의 무한하고 새로이 개발되는 특징 때문이다.</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 45</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 39번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 지식기반산업에서 특히 ㉡ 효과가 크게 나타나는 이유로 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:07.767250300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 1)" data-num="1">① 고객의 학습효과가 시장을 잠그는(lock-in)역할을 하기 때문에</li>
+    <li onclick="checkAnswer('card2', 2, 1)" data-num="2">② 제품이 사용자들의 네트워크와 호환되지 않는 경우가 많기 때문에</li>
+    <li onclick="checkAnswer('card2', 3, 1)" data-num="3">③ 사람들이 많이 사면 살수록 어떤 개인들의 소비를 감소시키기 때문에</li>
+    <li onclick="checkAnswer('card2', 4, 1)" data-num="4">④ 연구개발비 투자에 비해 엄청나게 큰 단위당 생산원가가 소요되기 때문에</li>
+    <li onclick="checkAnswer('card2', 5, 1)" data-num="5">⑤ 다른 사람들에게 자신이 구입한 재화를 과시할 목적으로 소비되는 경향이 있기 때문에</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">지식기반산업에서 수확체증의 현상이 발생하는 이유는 제품이 사용자들의 네트워크와 호환되어야 하는 경우가 대부분이고, 단위당 생산원가에 비해 연구개발비가 많이 발생하기 때문이다. 또한 한 번 학습된 고객은 경쟁자의 제품을 사용하기 위해 다시 학습하지 않으려 해서 전환비용을 발생시킨다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 45</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 40번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">해외진출 기업이 신흥국과 개도국에서 성공적인 사업을 수행하기 위해서는 각종 리스크에 대한 우선적인 대비책 마련이 필요하다. 다음 중 이 같은 리스크와 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 3)" data-num="1">① 지적 재산권 침해</li>
+    <li onclick="checkAnswer('card3', 2, 3)" data-num="2">② 현지시장 개척 실패</li>
+    <li onclick="checkAnswer('card3', 3, 3)" data-num="3">③ 원자재 가격변동 심화</li>
+    <li onclick="checkAnswer('card3', 4, 3)" data-num="4">④ 현지 정부의 규제 변경</li>
+    <li onclick="checkAnswer('card3', 5, 3)" data-num="5">⑤ 뇌물 수수 등 윤리규정 위반</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">원자재 가격변동 심화는 개도국에서만의 리스크가 아니다. 개도국에서는 정부의 규제변경, 지적 재산권 침해, 현지 시장개척 실패, 뇌물 수수 등 윤리규정 위반 이외에 현지 인재확보 및 품질관리 실패 리스크가 중요하다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 45</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 45번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">다음 그림은 각국의 구매력을 기준으로 평가한 아시아 주요 국가별 1인당 GDP다. 이 자료에 근거하여 옳은 설명을 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:09.305258400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 3)" data-num="1">① 상품을 구매할 수 있는 능력은 우리나라가 가장 높다.</li>
+    <li onclick="checkAnswer('card4', 2, 3)" data-num="2">② 명목 GDP기준으로 대만은 1인당 GDP가 일본보다 높다고 할 수 있다.</li>
+    <li onclick="checkAnswer('card4', 3, 3)" data-num="3">③ 각국 물가가 동등하다는 가정하에 향후 대만이 일본보다 잘산다고 할 수 있다.</li>
+    <li onclick="checkAnswer('card4', 4, 3)" data-num="4">④ 각국의 물가수준을 비교한다면 싱가포르의 물가수준이 가장 높다고 할 수 있다.</li>
+    <li onclick="checkAnswer('card4', 5, 3)" data-num="5">⑤ 한국의 1인당 명목소득이 약 2만 달러라면 시장에서 대략 1만 달러가 고평가되었다.</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">구매력 기준 1인당 국민소득은 전 세계의 물가가 동등하다고 가정할 때, 상품을 구매할 수 있는 능력으로 명목소득을 환산한 것이고, 한 나라 국민의 실질적인 삶의 수준을 보여주는 수치로 쓰인다. 2011년도 한국의 1인당 명목소득이 2만 달러라는 점을 고려하면 약 1만 달러 정도 더 소비여력이 있다고 해석할 수 있다. 물가수준이 타국보다 낮을 경우 구매력평가 기준 소득을 높일 수 있는 요인이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 45</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 90번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">다음 중 &#39;이사회(board of directors)&#39;에 대한 설명으로 가장 옳은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 2)" data-num="1">① 기업의 운영과 관련된 의사결정을 총괄하는 집단이라고 할 수 있다.</li>
+    <li onclick="checkAnswer('card5', 2, 2)" data-num="2">② 기업의 주요 의사결정을 내리고 경영층을 견제하는 최고의결기구다.</li>
+    <li onclick="checkAnswer('card5', 3, 2)" data-num="3">③ 이사회는 회계감사 등 업무감사가 주요 업무이고 주총에서 선임한다.</li>
+    <li onclick="checkAnswer('card5', 4, 2)" data-num="4">④ 최고경영자를 보좌하고 기업의 각 기능에 대해 의사결정을 내리는 집단이다.</li>
+    <li onclick="checkAnswer('card5', 5, 2)" data-num="5">⑤ 3/4 이상이 외부전문가들로 이루어져 있고 이들을 사외이사라고 한다.</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">이사회는 회사의 업무집행에 관한 의사결정을 하기 위해서 이사로 구성되는 주식회사의 상설기관이다. 이사회는 주주를 대표하여 기업경영의 중요한 의사결정에 대해서 경영층을 견제하거나 감독을 하는 주식회사의 제도적 장치다. 이사회의 이사선임은 주주총회에서 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 45</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 91번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">세계적인 경영 컨설턴트 램 차란(Ram Charan)은 이사의 선택방식에 있어서 아래와 같은 &#39;스킬 매트릭스(skill matrix)&#39;를 활용하라고 제안했다. 이것은 이사회가 필요한 여러 자질을 가로 축에 놓은 다음, 이사회 멤버들마다 해당 자질을 갖추고 있는지 표시하는 것이다. 제시된 甲기업의 스킬 매트릭스를 보고 이사 선임과 관련한 설명 중 가장 옳지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:17.842346300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 2)" data-num="1">① 이 기업의 이사회는 기업 인수와 자본 조달에 대한 식견이 있다.</li>
+    <li onclick="checkAnswer('card6', 2, 2)" data-num="2">② 이 기업의 이사회 멤버는 내부 CEO 출신과 사외이사들로 구성되어 있다.</li>
+    <li onclick="checkAnswer('card6', 3, 2)" data-num="3">③ 차후 이사 선임 때 중국 등 이머징 마켓에 경험이 있는 인재를 영입할 필요가 있다.</li>
+    <li onclick="checkAnswer('card6', 4, 2)" data-num="4">④ 최고경영자가 제시한 경영 전략과 현안에 대해 적극적으로 논쟁을 벌일 수 있다.</li>
+    <li onclick="checkAnswer('card6', 5, 2)" data-num="5">⑤ 이사 A와 C는 맴버 중 가장 폭넓은 경험을 가졌고 특히 제조공정이나 IT에 조언이 가능하다.</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">스킬 매트릭스를 보면 지금 우리 이사회는 어떤 자질이 부족한지가 분명하게 드러난다. 이런 자질을 갖춘 이사를 찾아 선임하라는 게 램 차란의 충고다. 제시된 표를 보면 우선 이사회의 멤버들은 모두 경영진에 독립적임을 알 수 있다. 즉 경영진이 승인을 요청한 전략에 대해서 적극적인 논쟁도 가능한 환경임을 알 수 있다. 또 인수·합병에 대한 경험과 CFO의 경험을 토대로 기업에 자본 조달과 인수에 대한 유용한 조언도 가능하다. 그러나 신흥시장에 대한 지식이 있는 멤버는 없기 때문에 차후 추가적으로 이사회 멤버를 영입한다면 이 부분에 지식이 있는 인재를 영입할 필요가 있다. 그러나 이사회 멤버 구성이 사외 이사인지 내부 CEO 출신인지는 알 수 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 45</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 95번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 위 사례를 통해 기업이 추구해야 할 방향을 가장 잘 설명한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:18.627282900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 1)" data-num="1">① 소비자의 소비패턴을 하나의 제품이나 서비스 카테고리에 국한해서 분석하면 안된다.</li>
+    <li onclick="checkAnswer('card7', 2, 1)" data-num="2">② 기업은 기존 경쟁자에게 소비자를 얼마나 더 많이 끌어오느냐에 대한 고민을 해야 한다.</li>
+    <li onclick="checkAnswer('card7', 3, 1)" data-num="3">③ 기업은 아프리카 등 미개척 시장에 선발주자로 진입해서 인지도를 선점하는 것이 중요하다.</li>
+    <li onclick="checkAnswer('card7', 4, 1)" data-num="4">④ 제품을 경쟁제품과의 기능적 차별화를 지속적으로 부각시켜서 소비자에게 인식시켜야 한다.</li>
+    <li onclick="checkAnswer('card7', 5, 1)" data-num="5">⑤ 자사와 무관했던 업종이 경쟁관계가 되어서 협업의 폭이 더 줄어들고 자사의 브랜드가 중요한 원천이다.</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">라이프셰어란 브랜드가 소비자와 함께 공감하고 나아가 일상생활을 공유해야 한다는 고민에서 출발한 마케팅의 신개념이라는 것을 기본으로 한다. 전통적인 마케팅 패러다임에서는 업종 내 브랜드 간 경쟁이 핵심이었지만 소비자 행동을 중심으로 한 라이프셰어 마케팅에서는 업종 간 경쟁과 협업이 핵심으로 서로 무관해 보이는 업종이라도 소비자 행동 중심을 바라보면 새로운 경쟁관계와 협업관계가 생성되는 특징이 있다. 소비자를 얼마나 더 많이 끌어오느냐가 아니라 어떻게 소비자의 일상에 더 깊이 관여하고 공감하고 일상에 공유하는가가 중요하다.</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 45</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 99번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">채찍효과(bullwhip effect)는 하류의 고객주문의 수요가 상류 방향으로 전달될수록 단계별 수요의 변동성이 증가하면서 정보가 왜곡되고 확대되는 현상을 말하는데, 소를 몰 때 쓰는 긴 채찍의 경우 손잡이 부분에서는 작은 힘이 가해져도 끝 부분에서는 큰 파동이 생기는 데 착안하여 붙여진 이름이다. 이 같은 채찍효과가 발생하는 원인을 아래에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:18.898385400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 5)" data-num="1">① ㉡</li>
+    <li onclick="checkAnswer('card8', 2, 5)" data-num="2">② ㉠, ㉡</li>
+    <li onclick="checkAnswer('card8', 3, 5)" data-num="3">③ ㉠, ㉢</li>
+    <li onclick="checkAnswer('card8', 4, 5)" data-num="4">④ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card8', 5, 5)" data-num="5">⑤ ㉠, ㉡, ㉢</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">공급망에 있어서 소비자 수요의 작은 변동이 제조업체에 전달될 때는 확대되므로, 제조업체 입장에서는 수요의 변동이 매우 불확실하게 보이게 된다. 공급업체가 소수이고 도매업자들이 경쟁적으로 주문을 하거나, 주문발주에서 도착까지 시차가 크거나, 소매·도매로 올라갈수록 박스단위주문 등의 기본 주문단위가 클수록 수요의 예측을 어렵게 하고 가수요에 대한 왜곡을 만든다. 이러한 정보의 왜곡현상으로 공급망 전체로는 재고가 많게 되고 고객에 대한 서비스 수준도 떨어지며 생산능력 계획의 오류, 수송상의 비효율, 생산 계획상의 난맥 등과 같은 악영향이 발생하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 45</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 116번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">기업환경은 모든 기업에 공통적으로 영향을 미치는 &#39;일반환경&#39;과 기업과 매우 밀접한 관련을 가지고 기업활동에 직접적으로 영향을 미치는 &#39;과업환경&#39;으로 나눌 수 있다. 이 중 기업의 &#39;일반환경&#39;에 속하지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 1)" data-num="1">① 경쟁기업 출현</li>
+    <li onclick="checkAnswer('card9', 2, 1)" data-num="2">② 공정거래법 발효</li>
+    <li onclick="checkAnswer('card9', 3, 1)" data-num="3">③ 컴퓨팅 기술 발전</li>
+    <li onclick="checkAnswer('card9', 4, 1)" data-num="4">④ 저출산 시대 심화</li>
+    <li onclick="checkAnswer('card9', 5, 1)" data-num="5">⑤ 환율과 원유가격 변동</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">대외적인 기업환경은 크게 일반환경과 과업환경으로 나눌 수 있다. 모든 기업에 공통적으로 영향을 미치는 것은 일반환경이라고 하고, 과업환경은 기업과 매우 밀접한 관련을 가지면서 기업활동에 직접적으로 영향을 미치는 근접환경을 의미한다. 일반환경은 경제적·정치적·사회문화적·기술적 환경변화가 있고, 과업환경에는 공급자, 소비자, 경쟁자, 조직 등이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 45</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 117번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">다음 중 서로 관련된 개념으로 올바르게 연결된 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 1)" data-num="1">① 경쟁 제한 – 카르텔</li>
+    <li onclick="checkAnswer('card10', 2, 1)" data-num="2">② 증권 대위 – 협동 조합</li>
+    <li onclick="checkAnswer('card10', 3, 1)" data-num="3">③ 상호 부조주의 – 공기업</li>
+    <li onclick="checkAnswer('card10', 4, 1)" data-num="4">④ 기업의 합병 – 스핀오프</li>
+    <li onclick="checkAnswer('card10', 5, 1)" data-num="5">⑤ 기업 우선주 – 신주인수권</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">상호부조주의는 협동조합, 증권대위는 지주회사, 기업의 분사는 스핀오프(Spin-off)와 관련이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 45</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 118번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">다음의 도표는 우리나라 주요 수출품의 2010년 2분기 세계시장 점유율을 나타내고 있다. 이 같은 점유율을 보이는 제품은 무엇인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:21.973137600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 3)" data-num="1">① CPU</li>
+    <li onclick="checkAnswer('card11', 2, 3)" data-num="2">② LCD</li>
+    <li onclick="checkAnswer('card11', 3, 3)" data-num="3">③ DRAM</li>
+    <li onclick="checkAnswer('card11', 4, 3)" data-num="4">④ Smart phone</li>
+    <li onclick="checkAnswer('card11', 5, 3)" data-num="5">⑤ Flash memory</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">도표는 우리나라 기업의 DRAM 세계점유율을 나타내고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 45</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 119번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">지주회사의 특징에 대해 올바르게 설명한 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:22.206028900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card12', 2, 4)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card12', 3, 4)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card12', 4, 4)" data-num="4">④ ㉠, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card12', 5, 4)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">지주회사는 주식의 소유를 통해서 타 회사의 사업을 지배하는 것을 주된 사업으로 하는 회사를 말한다. 지주회사 체제는 기업지배구조의 투명성과 경영권 방어에 유리한 측면이 있다. 또한 새로 편입하는 회사와 인사, 조직상의 마찰 등의 합병비용이 크지 않고, 동일 자본으로도 다수의 자회사를 운영할 수 있어서 대형화를 통해 규모의 경제를 달성할 수 있다. 또 실적이 부실한 자회사를 퇴출하거나 새로운 신규 사업 진출 결정에 부담이 적다는 장점이 있지만 독립된 사업부들로 인하여 소통과 의사결정이 더디고 효과적이지 못할 수 있는 단점도 존재한다. 지주회사 중 타 회사를 지배하는 것 외 스스로도 어떠한 다른 사업을 영위하는 경우도 있는데 이러한 회사를 사업 겸영지주회사 또는 겸영지주회사라 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 45</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 120번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">기업의 사명(미션)에 대한 설명으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 4)" data-num="1">① 경쟁자와 다른 독창적인 가치를 제공하여 경쟁우위를 확보하고 조직의 생존을 도모하는 것이다.</li>
+    <li onclick="checkAnswer('card13', 2, 4)" data-num="2">② 일반적으로 기업의 5~10년 중장기 목표달성기간을 기준으로 측정 가능한 구체적인 목표가 제시된다.</li>
+    <li onclick="checkAnswer('card13', 3, 4)" data-num="3">③ 사업들을 구성할 방법과 구성한 사업부의 조정 문제가 핵심 고려 사항이고, 궁극적인 목표는 ‘가치의 창출’이다.</li>
+    <li onclick="checkAnswer('card13', 4, 4)" data-num="4">④ 기업이 존재하는 목적이나 이유를 설명하고 타기업과 해당 기업을 구별시켜주며 기업의 활동영역을 규정해 준다.</li>
+    <li onclick="checkAnswer('card13', 5, 4)" data-num="5">⑤ 수립과정에서 객관성을 유지하기 위해 주주, 이사회 등의 내부 관계자들보다는 고객, 정부 등의 외부 관계자들의 가치나 요구사항이 반영되도록 해야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">보기는 조직의 미션(Mission)인 사명의 예를 보여준다(스타벅스). 사명은 경영자가 성공적인 조직관리를 할 수 있도록 도와주고, 타기업과 해당 기업을 구별시켜주며, 그 활동영역을 규정해주는 것이다. 수립 시에는 조직의 내외부 관계자들의 가치를 포함시켜야 한다. 기간은 ①은 사업전략, ②는 비전, ③은 기업전략에 대한 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 45</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 139번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">다음은 최근 환율변화를 나타내는 차트다. 이를 통해 유추한 내용 중 옳은 것을 보기에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:27.553288500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 2)" data-num="1">① ㉠, ㉢</li>
+    <li onclick="checkAnswer('card14', 2, 2)" data-num="2">② ㉡, ㉣</li>
+    <li onclick="checkAnswer('card14', 3, 2)" data-num="3">③ ㉡, ㉤</li>
+    <li onclick="checkAnswer('card14', 4, 2)" data-num="4">④ ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card14', 5, 2)" data-num="5">⑤ ㉢, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">경기 둔화에 대한 우려가 커지고 엔화가 안전자산으로 부각되면서 엔고현상이 나타나고 있다. 직접적인 엔고 수혜자는 일본 기업과 세계시장에서 경쟁하는 한국 기업이다. 비싸진 일본제품에 비해 가격경쟁력을 가질 수 있기 때문이다. 또 엔고로 인해 한국을 방문하는 일본인 관광객이 증가할 수 있다. 철강업도 엔고로 인해 반사이익을 얻을 수 있다. 엔고는 일본 철강사들이 수출 경쟁력 약화로 인해 감산을 하게 만들고, 공급 우위에 있는 세계 철강시장에 영향을 미쳐 국제 철강가격 상승 요인으로 작용하기도 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 45</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 216번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">공기업의 설립과 운영에 관련된 다음의 설명 중 가장 잘못된 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 5)" data-num="1">① 국민의 생활안정이나 복지증진 등 사회정책적 목적을 위하여 설립되었다.</li>
+    <li onclick="checkAnswer('card15', 2, 5)" data-num="2">② 효율적인 경제운영을 목적으로 설립된 경우도 있다.</li>
+    <li onclick="checkAnswer('card15', 3, 5)" data-num="3">③ 인프라 구축 등 주요 공익사업을 직접 운영한다.</li>
+    <li onclick="checkAnswer('card15', 4, 5)" data-num="4">④ 국가가 필요로 하는 물자와 용역을 직접 생산하기 위해서 설립된 공기업도 있다.</li>
+    <li onclick="checkAnswer('card15', 5, 5)" data-num="5">⑤ 민간기업보다 경영고도화를 통한 체질개선 및 효율적 운영을 추구하는 경향이 높다.</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">공기업은 정부가 직·간접적으로 투자하고 있는 공공적 성격의 기업으로 국가가 소유권을 갖거나 통제하는 기업을 말한다. 국가 공기업은 정부기업, 정부투자기관, 정부출자기관, 정부투자기관 출자회사 등으로 구분된다. 정부기업은 철도, 체신 등과 같이 정부부처 형태로 운영되는 것이다. 정부투자기관과 정부출자기관은 정부가 소유하는 지분의 정도에 따라 구분되는데, 투자기관은 한국전력 등 50% 이상을 정부가 소유한 기업을 말하고, 출자기관은 납입자본금의 50% 미만을 소유한 경우다. 정부투자기관 출자회사는 투자기관이 출자해 세운 법인을 말한다. 공기업은 일반적으로 정부의 효율적인 경제운영과 사회 정책적 목적을 위하여 설립된다. 국가에 필수적인 재화와 용역을 직접 생산할 필요가 있어서 설립되기도 한다(예: 한국전력). 그러나 공기업은 민간기업만큼의 유연한 운영체계를 가지지 않아 운영의 효율성과 체질개선에 어려움을 겪는 경우가 많다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 45</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 217번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">동종 혹은 유사기업의 경쟁을 제한하고 시장의 독점적 지배를 위해 경제적·법률적으로 서로 독립성을 유지하며 기업 간 상호 협정에 의해 결합하는 기업집중의 형태는 어느 것 인가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 5)" data-num="1">① 트러스트(Trust)</li>
+    <li onclick="checkAnswer('card16', 2, 5)" data-num="2">② 콘체른(Concern)</li>
+    <li onclick="checkAnswer('card16', 3, 5)" data-num="3">③ 지주회사(Holding company)</li>
+    <li onclick="checkAnswer('card16', 4, 5)" data-num="4">④ 합작법인(Joint venture)</li>
+    <li onclick="checkAnswer('card16', 5, 5)" data-num="5">⑤ 카르텔(Cartel)</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">카르텔은 한 상품 또는 상품군의 생산이나 판매를 일정한 형태로 제한하거나 독점할 목적으로 조직된 회사나 개인의 연합체를 의미한다. 카르텔은 과점기업들이 상호 간에 치열한 가격 경쟁을 피하기 위해 가격과 수량을 협의하여 결정하는 일종의 담합이다. 시장지배를 위해서 결합하는 기업집중의 형태이지만 법률적으로는 서로 독립성을 유지한다. 카르텔보다 강력한 기업집중의 형태로서 시장독점을 위하여 각 기업체가 개개의 독립성을 상실하고 합동하는 것은 트러스트(Trust)라고 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 45</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 223번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">다음은 전사적 자원관리(ERP)에 대한 설명이다. 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 5)" data-num="1">① ERP소프트웨어는 회계, 생산, 구매 등 기업의 프로세스 향상을 위한 여러 데이터베이스의 통합이다.</li>
+    <li onclick="checkAnswer('card17', 2, 5)" data-num="2">② ERP의 목적 중 하나는 중간관리기능과 하위관리기능의 통합에 있다.</li>
+    <li onclick="checkAnswer('card17', 3, 5)" data-num="3">③ ERP는 의사결정자가 빠른 시간 내에 기업 내부정보를 이용할 수 있게 한다.</li>
+    <li onclick="checkAnswer('card17', 4, 5)" data-num="4">④ 항상 기업 시스템이 잘 작동되도록 유지시켜 주는 기업내부의 통제활동을 의미한다.</li>
+    <li onclick="checkAnswer('card17', 5, 5)" data-num="5">⑤ 기업내부와 외부거래 당사자 사이에서의 프로세스 및 정보·상품의 관계를 최적화시킴으로써 기업의 지속 가능한 경쟁우위를 달성하게 한다.</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">기업내부와 외부거래 당사자 사이에서의 프로세스 및 정보·상품의 관계를 최적화시킴으로써 기업의 지속 가능한 경쟁우위를 달성하게 할 목적의 경영정보시스템은 SCM이다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 45</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 226번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">다음의 설명과 가장 관련 있는 경영학 개념은 무엇인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:42.557901900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 4)" data-num="1">① 스놉(Snob)효과</li>
+    <li onclick="checkAnswer('card18', 2, 4)" data-num="2">② 베블런(Veblen)효과</li>
+    <li onclick="checkAnswer('card18', 3, 4)" data-num="3">③ 베르테르(Werther)효과</li>
+    <li onclick="checkAnswer('card18', 4, 4)" data-num="4">④ 밴드웨건(Bandwagon)효과</li>
+    <li onclick="checkAnswer('card18', 5, 4)" data-num="5">⑤ 네트워크(Network)효과</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">밴드웨건효과는 일종의 ‘편승효과’라고 하며, 유행에 따라 상품을 구입하는 소비현상을 말한다. 기업체에서 상품의 광고에 유명 스타연예인을 동원하는 등 많은 투자를 하는 것을 볼 수 있는데, 이는 소비자들이 이러한 광고를 통해서 스타가 사용하는 상품을 소비하고자 하는 욕구를 만들기 위해서다. 기업은 이를 위해서 특정 그룹의 오피니언 리더 계층을 적극 활용하여 이러한 소비심리를 자극한다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 45</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 227번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">다음 중 토마스 스튜어트(Thomas A. Stewart)가 설명하고 있는 이것은 무엇인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:42.783349500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 2)" data-num="1">① IT인프라</li>
+    <li onclick="checkAnswer('card19', 2, 2)" data-num="2">② 지적 자본</li>
+    <li onclick="checkAnswer('card19', 3, 2)" data-num="3">③ 지식경영</li>
+    <li onclick="checkAnswer('card19', 4, 2)" data-num="4">④ 지식정보화</li>
+    <li onclick="checkAnswer('card19', 5, 2)" data-num="5">⑤ 핵심역량</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">지적 자본에 대한 설명이다. 부가가치(이윤)로 전환될 수 있는 지식, 창의적인 생각이나 업무에 대한 노하우, 디자인, 컴퓨터 프로그램, 출판 등이 여기에 해당한다. 지적 자본은 인적 자원(Human resource)과 지적 자산(Intellectual assets), 지적 소유권(Intellectual property)으로 이루어진다. 인적 자원이란 피고용인의 경험과 업무수행 능력 등을 포괄하는 개념이며 지적 자산이란 그 권리를 인정받을 수 있는 명백하고 구체적인 지식으로 거래의 대상이 될 수 있는 것을 말한다. 지식의 일부를 저술하거나 컴퓨터에 입력하여 저장하는 형태도 지적자산으로 인정받을 수 있다. 지적 자산은 기업이 상품화시킬 수 있는 발명의 원천으로 대변된다. 지적 소유권이란 법률에 의해 보호받을 수 있는 지적 자산을 말하며 저작권 상표, 기업비밀 등이 여기에 속한다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 45</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 230번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">주식회사의 특징 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 2)" data-num="1">① 주주는 일반적으로 소유지분비율에 따라 의사결정권한을 나누어 갖는다.</li>
+    <li onclick="checkAnswer('card20', 2, 2)" data-num="2">② 출자자 중 오너경영자는 무한책임을 진다.</li>
+    <li onclick="checkAnswer('card20', 3, 2)" data-num="3">③ 출자자의 개인재산과 회사재산은 별개의 것으로 간주된다.</li>
+    <li onclick="checkAnswer('card20', 4, 2)" data-num="4">④ 주주총회, 이사회(대표이사), 감사(위원회) 3기관을 두어야 한다.</li>
+    <li onclick="checkAnswer('card20', 5, 2)" data-num="5">⑤ 자본의 증권화를 통해서 다수의 사람들이 기업의 소유권을 가질 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">주식회사의 자본은 주식(Stock)이라는 형태로 소액 균등 분할되는데, 이러한 주식은 증권 시장을 통하여 자유로이 매매할 수 있으며, 일반 대중의 투자 대상이 되어 대규모의 자본을 형성할 수 있다. 주주는 주식을 매입함으로써 회사에 대한 출자 의무를 지고 주주권을 행사할 수 있으며, 자금이 필요할 때에는 소유하고 있는 주식을 양도함으로써 주주의 지위에서 벗어날 수 있다. 주식회사의 주요 특징은 다음과 같다. •유한책임제도: 주주들은 자신이 출자한 금액 한도에서 회사 채무에 대해 책임을 지기 때문에 주식회사는 대규모의 자본을 쉽게 조달할 수 있다. •소유와 경영의 분리: 주식 회사는 증권제도를 도입하므로 주주의 규모가 크고 변동이 심하다. 대부분의 주주들은 경영의 참여보다는 이익 배당이나 주가 변동에 따른 시세 차익을 목적으로 주식을 취득하는 경우가 많다. 그래서 기업 경영은 일반적으로 전문 경영자가 담당하고, 전문 경영 활동은 소유와 경영의 분리를 가속화 시킨다. •주식회사의 기관: 주식회사의 기관에는 상설 기관으로 최고 의사 결정 기관인 주주 총회, 업무 집행 기관인 이사회와 대표 이사, 감독 기관인 감사가 있다. •주주 총회: 상법과 정관에 규정된 중요 안건 처리에 주주가 직접 참가하여 의사 표현을 하는 최고 의사 결정 기관이다. 주주 총회에는 정관의 변경, 자본의 증감 등 회사 내부의 의사 결정이 주된 임무이며, 이사와 감사의 선임, 결산의 승인과 같은 권한도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 45</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 232번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">다음 중 이사회(Board of directors)의 주요 역할과 관련하여 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 1)" data-num="1">① 감사의 선임</li>
+    <li onclick="checkAnswer('card21', 2, 1)" data-num="2">② 회사의 성과 평가</li>
+    <li onclick="checkAnswer('card21', 3, 1)" data-num="3">③ 경영진의 각 계획을 승인</li>
+    <li onclick="checkAnswer('card21', 4, 1)" data-num="4">④ 기업자산 및 관리자 감독</li>
+    <li onclick="checkAnswer('card21', 5, 1)" data-num="5">⑤ CEO의 고용·해고 및 보수결정</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">이사회는 회사의 업무집행에 관한 의사를 결정하기 위하여 이사 전원으로 구성되는 주식회사의 필요 상설기관이다. 이사회는 상설적 기관이지만 그 활동은 정기 또는 임시의 회의형식으로 하게 되며, 법령 또는 정관에 의하여 주주총회의 권한으로 되어 있는 것을 제외하고는 회사의 업무집행에 관한 모든 의사결정을 할 권한이 있다. 이사회의 권한내용으로서 그 의결사항은 1) 회사의 업무집행, 지배인의 선임 또는 해임, 지점의 설치·이전 또는 폐지, 2) 이사의 직무집행에 대한 감독, 3) 주주총회의 소집, 4) 대표이사 선정과 공동대표의 결정, 5) 업무집행의 감독, 6) 이사와 회사 간의 거래에 대한 승인, 7) 주식발행의 결정, 8) 사채발행의 결정과 같은 법정 권한이 있다. 그러나 감사의 선임은 주주총회에서 결정한다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 45</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 237번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">기업의 주주와 경영자 간에 발생하는 대리인 문제를 해결하기 위해서 마련한 방안으로 가장 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 1)" data-num="1">① 배당정책 제한</li>
+    <li onclick="checkAnswer('card22', 2, 1)" data-num="2">② 사외이사제의 강화</li>
+    <li onclick="checkAnswer('card22', 3, 1)" data-num="3">③ 집단 소송제도를 도입</li>
+    <li onclick="checkAnswer('card22', 4, 1)" data-num="4">④ 적대적 M&amp;A시장의 활성화</li>
+    <li onclick="checkAnswer('card22', 5, 1)" data-num="5">⑤ 주식옵션 등 경영자 인센티브제도를 도입</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">대리인 관계에 있어 경제 행위를 위임하는 자를 주인, 위임받는 자를 대리인이라고 간주하여 주·대리인 관계라고 칭하기도 한다(예: 전문 경영인과 주주관계). 대리인 관계가 성공적으로 유지되기 위해서는 대리인이 주인과의 계약을 성실히 이행하여야 한다. 경영은 경영자인 대리인이 하는 것이기 때문에 주주는 자신들의 이익을 대리인이 경영을 하는지를 제대로 알 수 없고 따라서 항상 대리인을 감시하려 들 것이다. 이같이 대리인과 주주 간 정보의 비대칭성으로 인하여 양질의 대리인이 시장에서 축출되는 역선택과 대리인의 태만으로 도덕적 해이(Moral hazard)로 인한 경제적 피해를 입을 수 있는데, 이러한 상황을 가리켜 대리인 문제라고 말한다. 이러한 대리인 문제를 해결하기 위해 다양한 방안들이 있는데, 가장 대표적인 사례는 사외이사제의 도입이다. 또 집단 소송제도와 적대적 M&amp;A를 활성화시키는 등 법적·시장적 제도를 통해서 대리인 문제를 줄일 수 있고, 주식옵션 등 경영자에 대한 인센티브를 통해 대리인 문제를 해결할 수도 있다. 배당은 대리인과 상관 없고 주로 주주와 관련된 사항임으로 거리가 멀다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 45</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 243번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">대량고객화(Masscustomization)에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 5)" data-num="1">① 소품종 대량생산방식은 선택하지 않는다.</li>
+    <li onclick="checkAnswer('card23', 2, 5)" data-num="2">② 델컴퓨터의 주문생산방식이 대량고객화의 사례로 들 수 있다.</li>
+    <li onclick="checkAnswer('card23', 3, 5)" data-num="3">③ 고객들의 다양한 요구를 충족시키면서도 저렴하게 생산하는 것이다.</li>
+    <li onclick="checkAnswer('card23', 4, 5)" data-num="4">④ 수요가 증가할수록 한계비용이 급격히 줄어드는 e-비즈니스의 특징이 반영된 전략이다.</li>
+    <li onclick="checkAnswer('card23', 5, 5)" data-num="5">⑤ 개발, 생산, 판매 등 모든 기업활동과정보다는 생산과정에서 고객에 맞출 수 있게 하는 것이 중요하다.</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">대량고객화는 대규모 고객집단의 개별적 요구에 맞춰 대응하는 개념이다. 고객의 개별적 요구에 대응하기 위해서는 개발·생산·판매·배달의 모든 기업활동의 과정에서 고객의 주문에 맞출 수 있는 가능성을 찾아내는 것이 관건이다. 델(Dell)컴퓨터의 주문생산방식이 대량고객화의 대표적인 사례로 볼 수 있는데, 이는 수요가 증가할수록 한계비용이 감소하는 e-business의 특징이 반영된 전략이라고 할 수 있다. 고객들이 공통적으로 요구하는 특징을 정확히 파악하고 범주화(Categorize)시켜 가능한 한 다양한 수요를 충족시키는 대량생산 방식이라고 할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 45</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 245번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">동일한 금액일 경우 일반적으로 미래의 현금보다는 현재의 현금을 더 선호하는데, 그 이유로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 3)" data-num="1">① 미래 현금유입의 불확실성 때문이다.</li>
+    <li onclick="checkAnswer('card24', 2, 3)" data-num="2">② 시간이 지날수록 물가상승의 위험이 있기 때문이다.</li>
+    <li onclick="checkAnswer('card24', 3, 3)" data-num="3">③ 현재소비에서 얻는 효용이 미래소비의 효용보다 작기 때문이다.</li>
+    <li onclick="checkAnswer('card24', 4, 3)" data-num="4">④ 현재의 현금에는 투자할 수 있는 기회가 존재할 수 있기 때문이다.</li>
+    <li onclick="checkAnswer('card24', 5, 3)" data-num="5">⑤ 사람들은 기본적으로 위험회피성향을 가지고 있다고 볼 수 있기 때문이다.</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">현재의 소비가 소비자에게 끼치는 효용의 증가가 미래소비보다 크다는 것을 들을 수 있다. 현재보다는 미래의 상황이 더 불확실하고, 투자원금 손실 유무는 현금의 시간선호와는 관련 없는 내용이다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 45</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 270번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">일본의 유명 의류회사인 유니클로의 창업자 &#39;야나이 다다시&#39;는 "매장은 고객을 위해 있고, 점원과 함께 번영하며, 점주와 함께 망한다"라는 말을 하였다. 이와 관련된 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 2)" data-num="1">① 생선은 머리부터 썩는다(서양 속담).</li>
+    <li onclick="checkAnswer('card25', 2, 2)" data-num="2">② 협력사에 대한 지원을 아끼지 말고 사업 관련 인프라를 지속적으로 제공하여야 한다.</li>
+    <li onclick="checkAnswer('card25', 3, 2)" data-num="3">③ 약은 사람을 위한 것이지 이윤을 위한 것이 아니다(A제약업체 미션).</li>
+    <li onclick="checkAnswer('card25', 4, 2)" data-num="4">④ 리더는 언제나 열심히 지식을 습득하고 자신을 갈고 닦아야 한다.</li>
+    <li onclick="checkAnswer('card25', 5, 2)" data-num="5">⑤ 위기는 매출이나 자금, 인사 등 조직 하부에서 생긴다기보다는 잘못된 리더십에서 생긴다.</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">야나이 다다시는 기업의 이윤추구보다는 고객에 대한 진정성, 종업원에 대한 존중, 적절한 리더십의 중요성에 대해서 이야기하고 있다. 협력사에 대한 지원은 제시된 말과 관련이 없는 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 45</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 273번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">제조물책임법(Product Liability, PL)에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 2)" data-num="1">① 제조물의 결함에 의해 발생한 손해에 대해제조업자가 책임을 지게 된다.</li>
+    <li onclick="checkAnswer('card26', 2, 2)" data-num="2">② 제조물책임법의 대표적인 적용의 예로는 리콜(Recall)제도가 있다.</li>
+    <li onclick="checkAnswer('card26', 3, 2)" data-num="3">③ 소비자 피해 구제에 있어서 소송보다 더 유용한 제도다.</li>
+    <li onclick="checkAnswer('card26', 4, 2)" data-num="4">④ 제조물의 유통업자도 제조물책임법 적용을 받는다.</li>
+    <li onclick="checkAnswer('card26', 5, 2)" data-num="5">⑤ 인적·물적뿐만 아니라 정신적 피해도 책임을 짊어질 수 있는 높은 손해배상제도다.</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">제조물책임법(PL)은 어떤 제품의 안전성이 미흡해 소비자가 피해를 입었을 경우, 제조 기업이 손해배상 책임을 부담하도록 규정한 법률로 통상 제품에 결함이 발생했을 때 수리·교환·환불은 제조자의 기본 의무라고 생각하고 있으나, 제조물책임은 제품의 결함으로 발생한 인적·물적·정신적 피해까지 공급자가 부담하는 한 차원 높은 손해배상제도다. 제품으로 인한 피해를 사전에 예방하기 위해 실시하는 리콜제도와는 다르다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 45</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 282번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">기업의 사회적 책임이 요구되는 이유로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 4)" data-num="1">① 시장에서 외부불경제효과가 존재하기 때문이다.</li>
+    <li onclick="checkAnswer('card27', 2, 4)" data-num="2">② 기업의 영향력이 점차 광범위해지고 그 정도가 증대되고 있기 때문이다.</li>
+    <li onclick="checkAnswer('card27', 3, 4)" data-num="3">③ 시장에서 효율적인 자원배분이 되지 않는 시장실패가 일어나기 때문이다.</li>
+    <li onclick="checkAnswer('card27', 4, 4)" data-num="4">④ 기업의 소유주와 경영자 간 대리인 문제가 발생될 가능성이 있기 때문이다.</li>
+    <li onclick="checkAnswer('card27', 5, 4)" data-num="5">⑤ IT기술과 산업의 고도화 등으로 사회를 구성하는 여러 요인들의 상호의존성이 심화되고 있기 때문이다.</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 이윤이 발생해야 유지 가능한 조직체다. 그러나 갈수록 사회에 대한 기업의 영향력이 증가되는 등의 이유로 기업은 본연의 이익창출 활동 외 사회에 대한 책임을 일정 분담해야 할 필요성이 생겼다. 즉, 기업이 영업활동을 영위하는 사회에 책임을 다함으로써 장기적으로 기업의 존속과 발전을 기할 수 있다는 관점이 기업의 사회적 책임을 요구하는 것이다. ④의 대리인 문제는 주주와 경영자 간의 정보비대칭 등의 이유로 발생하는 것으로 기업의 사회적 책임 이유와는 거리가 멀다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 45</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 286번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">다음과 같은 기사를 접하고 환율변화의 예상에 합리적으로 대응한 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:51.042435200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card28', 2, 5)" data-num="2">② ㉡, ㉣</li>
+    <li onclick="checkAnswer('card28', 3, 5)" data-num="3">③ ㉣, ㉤</li>
+    <li onclick="checkAnswer('card28', 4, 5)" data-num="4">④ ㉠, ㉢</li>
+    <li onclick="checkAnswer('card28', 5, 5)" data-num="5">⑤ ㉡, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">환율 하락 시(원화가치 상승)에는 달러의 가치가 떨어지기 때문에 달러자산을 서둘러 원화로 변경하고, 유학자녀의 송금을 가능한 한 늦추는 것(같은 원화로 더 많은 달러를 송금할 수 있기 때문에)이 바람직하다. 해외여행 중일 경우 바로 현금을 사용하기보다는 카드를 사용하여 결제일을 늦추는 전략이 효과적이다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 45</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1069번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">다음 중 주식회사에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 5)" data-num="1">① 자본의 증권화는 소유와 경영의 분리에 기여한다.</li>
+    <li onclick="checkAnswer('card29', 2, 5)" data-num="2">② 주식시장를 통해 투자에 대한 대가를 회수 가능하다.</li>
+    <li onclick="checkAnswer('card29', 3, 5)" data-num="3">③ 주주들은 기업이 청산 시 잔여재산에 대한 청구권을 가진다.</li>
+    <li onclick="checkAnswer('card29', 4, 5)" data-num="4">④ 운영 과정에서 정보 비대칭으로 인한 대리인 문제가 발생할 수 있다.</li>
+    <li onclick="checkAnswer('card29', 5, 5)" data-num="5">⑤ 이사회는 주주로부터 경영자의 권익을 지키기 위한 방법 중 하나다.</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">주식회사는 회사 채권에 대해서는 책임을 지지 않고 자기가 인수한 주식의 금액을 한도로 출자 의무를 지는(간접유한책임) 사원, 즉 주주만으로 구성된 회사다. 자본의 증권화를 통해 기업 운영에 필요한 자본을 조달하여 소유와 경영을 분리시키고, 주식시장에서 주식 거래를 통해 투자금 회수가 가능하다. 또한 주식회사가 청산될 경우 주주들은 채권자들에게 배분된 이후의 잔여재산에 대해서 청구할 수 있다. 주주와 경영자 사이의 정보 비대칭으로 인해 대리인 문제가 발생하며, 이를 방지하기 위한 방법 중 하나로 이사회를 활용하며, 이사회는 경영자를 견제하여 주주의 권익을 지키기 위한 역할을 담당하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 45</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1070번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">다음 중 아래 표에서 설명하는 기업의 종류를 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:12.022946300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 3)" data-num="1">① A 유한회사 B 합명회사 C 합자회사</li>
+    <li onclick="checkAnswer('card30', 2, 3)" data-num="2">② A 합명회사 B 유한회사 C 합자회사</li>
+    <li onclick="checkAnswer('card30', 3, 3)" data-num="3">③ A 합명회사 B 합자회사 C 유한회사</li>
+    <li onclick="checkAnswer('card30', 4, 3)" data-num="4">④ A 합자회사 B 합명회사 C 주식회사</li>
+    <li onclick="checkAnswer('card30', 5, 3)" data-num="5">⑤ A 합자회사 B 유한회사 C 주식회사</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">A는 합명회사, B는 합자회사, C는 유한회사의 특징을 설명하고 있다. 합명회사는 전원이 연대무한책임을 갖는다는 것이 특징이고, 합자회사는 유한회사와 합명회사의 중간 형태로 무한책임 및 유한책임사원이 공존한다. 유한회사는 유한책임사원으로 구성되어 주식회사와 유사하지만, 공개의 의무가 없고 감사를 생략할 수 있는 등 주식회사와 차별점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 45</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1214번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">다음 중 주식회사에 대한 올바르지 않은 특징은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 5)" data-num="1">① 자본의 증권화를 통한 대규모 자금 조달이 용이함</li>
+    <li onclick="checkAnswer('card31', 2, 5)" data-num="2">② 주주와 전문경영자 간의 대리인 문제가 발생할 수 있음</li>
+    <li onclick="checkAnswer('card31', 3, 5)" data-num="3">③ 주식시장에서 형성된 유통 주식의 공정가치 평가가 가능함</li>
+    <li onclick="checkAnswer('card31', 4, 5)" data-num="4">④ 기업 청산 시 주주와 채권자의 경우 잔여재산 분배 청구권 행사가 가능함</li>
+    <li onclick="checkAnswer('card31', 5, 5)" data-num="5">⑤ 주주로부터 경영자의 권익을 지키기 위한 이사회의 의무적 설치가 요구됨</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">주식회사는 회사 채권에 대해서는 책임을 지지 않고 본인이 인수한 주식의 금액을 한도로 출자 의무를 지는(간접유한책임) 사원, 즉 주주만으로 구성된 회사다. 자본의 증권화를 통해 기업 운영에 필요한 자본을 조달하여 소유와 경영을 분리시키고, 주식시장을 통한 유통 주식의 공정가치 평가가 가능하다. 또한, 주식회사가 청산될 경우 주주와 채권자들은 잔여재산에 대해 분배 청구를 할 수 있다. 주주와 전문 경영자 사이의 정보 비대칭으로 인해 대리인 문제가 발생하며, 이를 방지하기 위해 이사회를 활용한다. 이사회는 경영자를 견제하여 주주의 권익을 지키기 위한 역할을 담당하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 45</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1215번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">아래 사례의 특징에 해당하는 기업은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:38.716076200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 2)" data-num="1">① 무한회사</li>
+    <li onclick="checkAnswer('card32', 2, 2)" data-num="2">② 유한회사</li>
+    <li onclick="checkAnswer('card32', 3, 2)" data-num="3">③ 주식회사</li>
+    <li onclick="checkAnswer('card32', 4, 2)" data-num="4">④ 합명회사</li>
+    <li onclick="checkAnswer('card32', 5, 2)" data-num="5">⑤ 합자회사</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">해당 사례는 유한회사에 대한 특징이다. 유한회사는 유한책임사원으로 구성되며 기존의 주식회사와 달리 설립이 용이하며 외부감사와 재무제표 공개 의무가 없다는 점이 특징이었다. 그러나 최근 신외감법 개정 이후 주식회사뿐만 아니라 유한회사도 외부감사와 실적 공시가 의무화된다.</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 45</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1219번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">아래는 주식회사의 주체들 간 상호작용을 나타낸다. 다음 중 A 관계에서 발생하는 문제에 대한 올바른 설명으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:39.366104" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 4)" data-num="1">① 주주와 경영인 간의 정보 비대칭이 핵심 원인이다.</li>
+    <li onclick="checkAnswer('card33', 2, 4)" data-num="2">② 해결 방법으로 경영인에게 스톡옵션을 제공할 수 있다.</li>
+    <li onclick="checkAnswer('card33', 3, 4)" data-num="3">③ 영향력이 큰 대주주의 존재는 해결 방안으로 작용할 수 있다.</li>
+    <li onclick="checkAnswer('card33', 4, 4)" data-num="4">④ 전문경영인을 대표이사에 임명하는 방법으로 문제를 완화할 수 있다.</li>
+    <li onclick="checkAnswer('card33', 5, 4)" data-num="5">⑤ 경영인이 높은 급여를 유지하기 위해 주주가치 극대화보다 고위험, 고수익 사업안에 투 자하는 것이 대표적 사례다.</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">주주(주인)와 전문경영인(대리인) 사이의 대리인 문제를 설명한다. 소유와 경영의 분리로 인해 주주와 경영인 사이에 정보 비대칭이 발생하는데, 이 과정에서 경영인과 주주의 선호가 다르기 때문에 발생하는 일련의 문제 상황을 뜻한다. 즉 문제는 전문경영인이 주주보다 주인의식이 떨어짐에 기인하므로, 경영인에게 스톡옵션 제공, 대주주를 통한 경영 활동 감시 등의 해결 방안이 있다. 이사회 혹은 대표이사는 경영 활동을 감시하고 주주의 권리를 지켜줄 수 있는 임무를 수행하므로, 전문경영인을 대표이사에 임명하면 권한의 증대로 정보 비대칭의 수준이 더 높아질 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 45</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1220번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">다음 중 주주 친화 경영을 추구하는 사례에 해당하지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 2)" data-num="1">① 자사주 취득으로 주가 부양에 나선 A사</li>
+    <li onclick="checkAnswer('card34', 2, 2)" data-num="2">② 순환출자 강화로 계열사 확장에 나선 B사</li>
+    <li onclick="checkAnswer('card34', 3, 2)" data-num="3">③ 전자투표제 확대 도입으로 주주 편의성을 제고한 C사</li>
+    <li onclick="checkAnswer('card34', 4, 2)" data-num="4">④ 올해 첫 3개월 분기 배당을 실시해 주주 환원을 확대한 D사</li>
+    <li onclick="checkAnswer('card34', 5, 2)" data-num="5">⑤ 주주 추천 사외이사 공모제 시행으로 소통 강화에 나선 E사</li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 주주들이 투자한 자금을 기반으로 경영 활동을 영위해 기업 가치를 높이며, 기업에 투자한 주주들은 주식 보유에 따르는 이익을 획득하게 된다. 즉, 기업이 지속적으로 성장하기 위해서는 주주들의 신뢰를 확보하는 것이 중요하다. 이때 주주가치 제고와 주주 권익 보호 등을 최우선으로 하는 기업의 경영방식을 주주 친화 경영이라고 하며, 배당 확대, 자사주 매입, 주주의 의결권 행사 기회 확대, 이사회와 주주 간 소통 강화 등이 대표적인 정책이다. 한편 기업집단이 계열사 간 고리를 연결하는 형태로 출자해 지배구조를 유지하는 방법을 순환출자라고 하며, 순환출자 해소로 투명한 지배구조가 확립되면 주주가치를 높일 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 45</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1294번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">주식회사란 주주의 출자로 이뤄지며, 모든 주주는 투자금액을 한도로 하는 유한 출자의무를 진다. 다음 중 주식회사의 주요 기관에 해당하지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 3)" data-num="1">① 감사</li>
+    <li onclick="checkAnswer('card35', 2, 3)" data-num="2">② 이사회</li>
+    <li onclick="checkAnswer('card35', 3, 3)" data-num="3">③ 채권단</li>
+    <li onclick="checkAnswer('card35', 4, 3)" data-num="4">④ 경영자</li>
+    <li onclick="checkAnswer('card35', 5, 3)" data-num="5">⑤ 주주총회</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">주식회사의 주요 기관은 감사, 이사회, 경영자, 주주총회이다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 45</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3091번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">어떤 기업의 최고경영자가 전문경영자에서 오너경영자(소유경영자)로 변경됐고 이에 대한 시장의 평가가 호의적이었다. 그러한 이유로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 1)" data-num="1">① 오너경영자는 산업의 전문적인 지식이 더 풍부하고 학맥이나 인맥 등이 앞서기 때문이다.</li>
+    <li onclick="checkAnswer('card36', 2, 1)" data-num="2">② 오너경영자는 전문경영자보다 강력한 리더십을 통해 책임 있고 신속한 의사결정이 가능하기 때문이다.</li>
+    <li onclick="checkAnswer('card36', 3, 1)" data-num="3">③ 오너경영자는 전문경영자보다 단기 실적에 얽매이기보다는 장기적으로 판단하는 경향이 크기 때문이다.</li>
+    <li onclick="checkAnswer('card36', 4, 1)" data-num="4">④ 오너경영자는 전문경영자보다 주주들의 입김이 상대적으로 덜 작용해 소신 경영이 가능하기 때문이다.</li>
+    <li onclick="checkAnswer('card36', 5, 1)" data-num="5">⑤ 오너경영자는 주주와 대리인 간 정보 비대칭으로 발생하는 이른바 ‘대리인 문제’를 줄일 수 있기 때문이다.</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">일반적으로 경영환경이 어려울 때는 오너기업이 더 경쟁력을 갖는 것으로 평가된다. 오너경영의 장점은 신속한 의사결정, 스피드 경영, 장기적·전략적 안목으로 경영, 소신경영이 가능하다는 것과 상대적으로 높은 재무건전성, 낮은 인재 이탈률, 높은 내부 기술 축적 비율을 꼽는다. 하지만 일반적으로 전문경영자에 비해 산업 내 전문지식과 인맥 등의 경영자원이 상대적으로 부족한 점은 오너경영의 단점으로 지적된다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 45</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3130번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">다음 중 사외이사(outside director)의 역할과 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 1)" data-num="1">① 외부 회계감사</li>
+    <li onclick="checkAnswer('card37', 2, 1)" data-num="2">② 업무 집행의 감독</li>
+    <li onclick="checkAnswer('card37', 3, 1)" data-num="3">③ 이사의 집무 집행 감독</li>
+    <li onclick="checkAnswer('card37', 4, 1)" data-num="4">④ 기업 자산 및 관리자 감독</li>
+    <li onclick="checkAnswer('card37', 5, 1)" data-num="5">⑤ 이사와 회사 간의 거래에 대한 승인</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">사외이사제도란 대주주의 독단적인 경영과 전횡을 방지하기 위해 외부 인사를 이사회에 참여시키는 제도다. 따라서 최대주주의 특수관계인이나 회사 및 계열사 임직원 등은 사외이사가 될 수 없다. 우리나라에 사외이사제도가 본격적으로 도입된 것은 1998년이다. 증권거래법에 따르면 상장법인은 이사회 4분의 1 이상을 사외이사로 구성해야 한다. 또 자산 규모가 2조원 이상인 기업은 회사 이사 가운데 2분의 1 이상을 사외이사로 둬야 한다. 이에 따라 국내 기업들은 기업체 임직원, 대학교수, 퇴직 공무원들을 초빙해 사외이사로 임용하고 있다. 미국에서는 이사회에 감사위원회, 보수위원회, 기업지배구조위원회와 같은 하위 위원회를 설치하도록 하는데 이들 위원회는 반드시 사외이사들로만 구성하도록 하고 있다. 미국 사외이사들이 기업의 내부감사와 임금 결정, 이사 선임에 직접 관여함으로써 경영진을 보다 효과적으로 견제할 수 있도록 한 것이다. 이에 비해 국내 사외이사는 소위 &#39;거수기&#39;라고 불릴 정도로 제 역할을 하지 못한다는 평가를 받고 있다. 조사에 따르면 최근 7년간 국내 4대 금융지주그룹 이사회에서 발의된 888개 안건 가운데 단 2건만이 부결됐다. 구체적으로 총 7117개 표가 찬성 표에 써내 찬성률이 99.6%인 것으로 나타났다. 이는 실제적으로 사외이사들이 대주주와 경영진을 견제하는 역할을 수행하지 못하고 있다는 &#39;증거&#39;인 셈이다. 사외이사가 원래 취지에 맞게 경영진을 견제하는 역할을 제대로 하기 위해서는 해당 기업이 속한 산업의 전문지식을 갖춰야 한다. 또 기업 운영에 관한 사항을 이해하고 판단하기 위해 비즈니스 경험과 경영 관련 지식이 사외이사들에게 필요하다. 위 조건을 충족하는 사외이사들은 전문적인 지식을 보유하고 있으며, 전임하고 있는 업무에서 높은 소득을 얻고 있다. 따라서 비상근직이라고 할지라도 사외이사들이 다른 업무에 비해 상대적으로 낮은 액수를 받게 된다면 이들이 회사의 감독 업무를 성실히 수행할 것을 기대하기 어렵다. 그러므로 사외이사들이 이사 역할에 충실하도록 유인하기 위해서는 직무에 따른 적절한 보상이 필요하다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 45</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3143번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">다음 중 주식회사에서 이익의 배당, 이사 해임과 같은 기업의 주요한 사항들을 결정하는 기관은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 4)" data-num="1">① 감사</li>
+    <li onclick="checkAnswer('card38', 2, 4)" data-num="2">② 이사회</li>
+    <li onclick="checkAnswer('card38', 3, 4)" data-num="3">③ 채권단</li>
+    <li onclick="checkAnswer('card38', 4, 4)" data-num="4">④ 주주총회</li>
+    <li onclick="checkAnswer('card38', 5, 4)" data-num="5">⑤ 최고경영자</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 보통 12월 말이 되면 1년 동안의 성적표인 재무제표를 작성해 외부의 감사를 받는다. 그리고 완성된 결산자료를 확정하고 공시하기 위해 최종 절차인 주주총회를 개최한다. 대다수 기업의 주주총회는 재무제표 작성과 외부감사가 끝나는 시점인 2월에 개최된다. 상장사들이 주로 둘째, 셋째주 금요일에 집중적으로 정기 주주총회를 개최하는데, 이날을 흔히 &#39;슈퍼 주총 데이&#39;라고 한다. 기업의 주인은 기업의 주식을 소유한 주주들이다. 하지만 오늘날과 같은 복잡한 산업사회에서는 주주들이 기업을 직접 경영하기보다는 전문경영인이 대신 경영하는 형태가 보편적이다. 따라서 대부분의 소유와 경영이 분리된 기업들은 경영진이 일반적인 의사결정을 하고, 기업의 중대한 결정은 주주들의 모임인 주주총회를 통해 결정되거나 보고된다. 주주들은 주주총회에서 기업 재무제표의 승인, 이익에 대한 배당 결정, 이사 해임 등과 같은 기업 경영에 가장 핵심이 되는 사항들을 감독하고 결정한다. 주주총회는 결산기마다 정기적으로 개최되는 정기총회와 필요에 따라 수시로 개최되는 임시총회가 있다. 주주총회에서 결의는 보통 다수결의 원칙에 따른다. 하지만 사안에 따라서는 출석주주 과반수의 찬성을 필요로 하는 보통결의와 3분의 2 이상의 찬성을 필요로 하는 특별결의로 나눌 수 있다. 주주는 1주당 1개의 의결권을 가진다. 그래서 많은 주식을 보유한 대주주는 자신이 보유한 주식비중만큼 의결권을 행사할 수 있으므로 주주총회에서 목소리가 높고 기업 경영에 상당한 영향력을 발휘할 수 있다. 주식은 일반적으로 보통주와 우선주로 나눌 수 있는데, 의결권은 이 중 보통주에만 부여된다. 우선주는 보통주보다는 재산적 내용에 있어서 우선적인 지위를 인정받고 기업의 의결권은 행사할 수 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 45</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3158번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">증권회사 점포에 은행 영업소 등이 들어와 함께 운영되는 방식으로 최근 금융권을 중심으로 설립 붐이 일고 있는 이것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 2)" data-num="1">① 공통지점</li>
+    <li onclick="checkAnswer('card39', 2, 2)" data-num="2">② 복합점포</li>
+    <li onclick="checkAnswer('card39', 3, 2)" data-num="3">③ 포괄점포</li>
+    <li onclick="checkAnswer('card39', 4, 2)" data-num="4">④ 수직통합</li>
+    <li onclick="checkAnswer('card39', 5, 2)" data-num="5">⑤ 수평통합</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">최근 산업은행 등 금융권에서 여러 금융 기능을 함께 운영하는 점포를 설립해 이슈가 되고 있다. 이는 주로 은행과 증권사, 보험사 등 계열사를 둔 금융 지주사들을 중심으로 확산되고 있는데, 이러한 방식의 점포를 복합점포(BIBㆍBranch In Branch)라고 부른다. 복합점포는 기존 금융회사 점포 일부에 별도로 다른 금융회사가 영업소나 부스 형태로 들어와 운영하는 소규모 점포를 의미한다. 예를 들어 한 점포 내에 옷가게나 신발가게 또는 화장품점을 같이 운영해 손님에게 복합적인 서비스를 제공하는 식이다. 금융권에서는 기존 은행 점포에 소규모 증권 창구나 보험 창구를 신설해 운영하는 것이 일반적인 형태다. 복합점포는 크게 두 가지 장점이 있다. 우선 점포 비용을 절감할 수 있다. 새로 점포를 내기보다는 기존 점포를 활용하는 방식이다 보니 점포 추가 비용을 줄일 수 있다. 이렇게 비용이 절감되면 결국 고객에게도 이득이 된다. 예를 들어 복합점포로 한데 묶어 운영하면 금융사의 전체적인 점포 비용이 줄어 그만큼 예금 금리를 높일 수 있게 되는 것이다. 또 다른 장점으로는 같이 입점한 다른 금융권과 함께 정보와 인프라스트럭처 등을 공유하는 것이다. 고객에 대한 정보를 교류하고 이를 활용한 공동 마케팅을 펼치면 업무 효율성을 높이고 영업에 시너지 효과도 기대할 수 있다. 따라서 최근에는 영업 불황에 시달리는 증권사들이 신규 점포를 내는 대신 기존에 넓은 지점망을 갖춘 은행 점포에 입점하는 것을 선호한다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 45</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3161번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">정치권에서 재벌개혁이 주요 이슈로 부상할 때 빠지지 않는 단골 메뉴로, 기업이 순자산액의 일정 비율을 초과해 다른 기업에 출자할 수 없도록 한 제도는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 5)" data-num="1">① 금산분리제도</li>
+    <li onclick="checkAnswer('card40', 2, 5)" data-num="2">② 금융지주제도</li>
+    <li onclick="checkAnswer('card40', 3, 5)" data-num="3">③ 지주회사제도</li>
+    <li onclick="checkAnswer('card40', 4, 5)" data-num="4">④ 의결권제한제도</li>
+    <li onclick="checkAnswer('card40', 5, 5)" data-num="5">⑤ 출자총액제한제도</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">재벌 개혁과 관련된 논쟁이 벌어질 때마다 빠지지 않고 등장하는 정책이 출자총액제한제도(출총제)다. 출총제는 한 기업이 순자산의 일정 비율을 다른 기업에 출자할 수 없도록 제한하는 제도다. 이 제도는 사실상 대기업들을 타깃으로 하고 있다. 대기업들이 계열사에 대해 투자할 수 있는 지분을 제한해 과도한 사업 확장을 막고, 더불어 중소기업들도 보호한다는 취지다. 출총제는 1986년 우리나라에 처음 도입됐다. 이후 IMF 외환위기 때 구조조정을 유도하기 위해 잠시 사라졌다가 2001년 재시행되면서 부활했지만 2009년 다시 공식적으로 폐지됐다. 세계 주요 국가 가운데 출총제를 도입해 시행하고 있는 나라는 없다. 출총제가 폐지되기 전과 후를 비교해 보면 대기업의 출자총액은 2010년까지 약 93조원까지 늘어났다. 반면 설비투자 증가폭은 상대적으로 미미했다. 이 때문에 출총제 도입에 찬성하는 측은 대기업들이 미래동력 확보에는 신경 쓰지 않고 사세 확장에만 관심이 있다고 비판하면서, 재벌 총수들의 황제식 경영을 막고 대규모 기업집단의 문어발식 확장을 방지하기 위해서라도 출총제 도입이 필요하다고 목소리를 높이고 있다. 또 기업의 핵심역량 강화를 위해서라도 선택과 집중을 제도적으로 유도해야 한다고 주장한다. 기업은 본래 사세 확장 욕구가 강하기 때문에 출총제가 없으면 자칫 무분별한 확장으로 부실화를 초래할 수 있기 때문이다. 하지만 도입에 반대하는 측은 다각화와 전문화의 선택은 시장원리에 따라 기업 스스로 결정할 문제이고, 집단소송제 등 총수 전횡을 견제할 제도적 장치가 마련됐으며, 실제로 대기업의 계열사 지분율 또한 그리 높지 않아 실효성이 떨어진다고 주장하고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 45</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3164번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">기업이 결함이 있는 제품을 자발적으로 회수해 교환 또는 수리 등을 해주는 것으로, 정부의 강제적인 집행보다는 기업의 자발적 시행이 권고되는 이 제도는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 1)" data-num="1">① 리콜제</li>
+    <li onclick="checkAnswer('card41', 2, 1)" data-num="2">② 무상교환제</li>
+    <li onclick="checkAnswer('card41', 3, 1)" data-num="3">③ 제품수리제</li>
+    <li onclick="checkAnswer('card41', 4, 1)" data-num="4">④ 제조물책임제</li>
+    <li onclick="checkAnswer('card41', 5, 1)" data-num="5">⑤ 애프터서비스제</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">최근 미국에서 현대차의 연비 문제가 논란이 되면서 리콜에 대한 관심이 높아지고 있다. 리콜(Recall)제도는 제품에 결함이 있을 때 그 제품을 만든 기업이 제품을 회수해 수리해주거나 교환해 주는 제도다. 리콜은 사업자 스스로 시정조치를 하는 자발적 리콜이 있고 정부의 권고나 명령에 의한 리콜도 있다. 리콜은 기업에 양날의 검이다. 리콜을 잘해 다시 반석 위에 오른 기업이 있는가 하면 부정적 영향을 벗어나지 못해 결국 파산에 이른 기업도 있다. 한번 팔려나간 제품을 회수하는 것은 기업으로서 여간 부담이 아닐 수 없다. 제품의 신뢰성, 더 나아가 기업 브랜드에도 악영향을 미칠 수 있기 때문이다. 그러다 보니 기업은 자발적 리콜을 머뭇거리게 된다. 타이어 제조사 &#39;파이어스톤&#39;이 이런 경우다. 자사의 타이어가 장착된 차량의 횡전 문제로 불거진 리콜에 소극적으로 대처하다 된서리를 맞았다. 이 회사는 소비자의 비난은 물론 엄청난 리콜 비용을 감당치 못해 결국 파산을 맞았다. 반면 1982년 &#39;존슨 앤드 존슨&#39;사의 타이레놀 사건은 대표적인 리콜의 긍정적 사례다. 당시 타이레놀에 독극물을 주입해 8명이 숨지는 범죄사건이 발생했는데 존슨 앤드 존슨은 정부의 권고보다 더 적극적인 회수 조치를 시행했다. 이로 인해 이 회사는 당시 약 2억4000만달러의 막대한 손해를 봤지만 사장될 뻔한 타이레놀 브랜드를 지켜내 지금까지 큰 매출을 올리고 있다. 결국 리콜에 있어 중요한 것은 진정성이라 할 수 있다. 과거와 달리 회사 대응에 대한 소비자들의 피드백은 매우 빨라졌다. 대응 시기를 놓치면 이래저래 비난을 면하기 어렵게 된 것이다. 따라서 기업엔 큰 비용에 따른 부담감으로 미적거리는 것보다 오히려 한 발 빠른 조치가 경제적 비용을 줄이는 효율적인 방법이 될 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 45</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3165번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">다음 중 기업의 소유와 경영이 분리됨으로써 나타나는 현상으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 3)" data-num="1">① 기업 자본의 증권화</li>
+    <li onclick="checkAnswer('card42', 2, 3)" data-num="2">② 전문 경영인의 출현</li>
+    <li onclick="checkAnswer('card42', 3, 3)" data-num="3">③ 노동조합 운동의 위축</li>
+    <li onclick="checkAnswer('card42', 4, 3)" data-num="4">④ 대리인 문제 발생 가능</li>
+    <li onclick="checkAnswer('card42', 5, 3)" data-num="5">⑤ 경영 기능의 고도화ㆍ전문화</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">소유와 경영의 분리는 전문경영인 출현으로 경영 기능의 고도화ㆍ전문화를 가져왔고 자본의 증권화로 투자금 확보를 용이하게 했다. 다양한 주주 구성원들의 요구는 기업이 과거에 고려치 않았던 다양한 사외 문제들에 대해 관심을 갖게 하는 계기가 되었다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 45</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3187번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">최근 우리나라의 역외탈세 규모가 상당하다는 주장이 나와 논란이 됐다. 다음 중 소득에 대해 세금이 거의 부과되지 않아 역외탈세 등 목적으로 자금이 흘러 들어가는 곳은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 5)" data-num="1">① 세금공제국</li>
+    <li onclick="checkAnswer('card43', 2, 5)" data-num="2">② 세금이탈국</li>
+    <li onclick="checkAnswer('card43', 3, 5)" data-num="3">③ 조세우회국</li>
+    <li onclick="checkAnswer('card43', 4, 5)" data-num="4">④ 조세포탈처</li>
+    <li onclick="checkAnswer('card43', 5, 5)" data-num="5">⑤ 조세피난처</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">최근 영국 조세정의네트워크라는 시민단체가 1970년대 이후 주요 국가들의 자본 유출 규모를 추정 발표해 큰 파문이 일었다. 우리나라 사람들이 스위스나 케이맨 군도 같이 탈세나 자금 출처를 밝히지 않아도 되는 곳, 이른바 조세피난처로 빼돌린 자금 규모가 중국과 러시아에 이어 세계 3위라는 것이다. 조세피난처는 말 그대로 전 세계 역외탈세 자금을 끌어들이기 위해 세금이 아예 없거나 매우 적게 부과하는 나라나 지역을 말한다. 조세피난처가 주목받는 이유는 역외탈세의 창고 구실을 하기 때문이다. 역외탈세란 국내에서 발생한 소득에 대해 세금을 내지 않고 해외로 빼돌리거나, 해외에서 발생한 소득을 국내에 신고하지 않은 채 갖고 들어오는 것을 말한다. 과거 국가 간 교류가 적었던 시절에는 이런 탈세가 쉽지 않았다. 하지만 글로벌 단일경제 체제가 가속화되고 국가 간 자본 이동이 자유로워지면서 세금 관리가 어려워졌다. 또 납세 정보와 관련해 국가별 국세청 간 정보 교류가 제대로 이뤄지지 않다 보니 역외탈세 길을 열어주게 된 것이다. 보통 세금 징수 기준은 &#39;거주지&#39;다. 예를 들어 우리나라에 살면서 싱가포르에 있는 회사를 운영하는 사람에 대한 소득세는 우리나라와 싱가포르 중 누가 매길까. 세법에서는 소득이 발생하는 곳을 &#39;원천지국&#39;(싱가포르), 세금 납부자가 사는 곳을 &#39;거주지국&#39;(우리나라)이라고 한다. 경제협력개발기구(OECD) 등 세계적인 추세는 거주지국에 세금을 내는 쪽으로 의견이 모아지고 있다. 하지만 거주지에 대해 전 세계적으로 통용되는 기준이 없고 모호하다는 것이 단점이다. 특히 탈세 혐의자는 국내 체류일수를 조작하고 외국 영주권 등을 동원해 국내 거주자가 아니라고 주장할 가능성이 있다. 따라서 이를 해결하기 위해 국제공조가 필수다. OECD는 다자간 조세행정공조협약을 통해 국가 간 조세 정보를 교환하거나 체납 징수를 돕는 방안을 추진 중이다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 45</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3297번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">최근 도요타는 가속페달 결함과 관련하여 북미에 진출한 자사 모델 8개에 대해서 리콜(recall)을 실시했다. 리콜제도에 대한 다음의 설명 가운데 가장 올바르지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 5)" data-num="1">① 리콜이란 제품의 안전에 결함이 있다는 것을 출시 또는 유통 후에 발견했을 때 이 사실을 소비자에게 알리고 결함 제품을 시정조치해 소비자 피해 확산을 방지하는 제도다.</li>
+    <li onclick="checkAnswer('card44', 2, 5)" data-num="2">② 리콜은 시장점유율에 불리할 수 있지만 신속한 조치를 취할 경우 소비자들의 신뢰를 쌓는 기회가 될 수도 있다.</li>
+    <li onclick="checkAnswer('card44', 3, 5)" data-num="3">③ 리콜이 시행되면 기업은 해당 고객들에게 해당 제품을 특별점검을 받도록 알리되 공개적으로 실시해야 한다.</li>
+    <li onclick="checkAnswer('card44', 4, 5)" data-num="4">④ 콜의 대상은 물리적ㆍ화학적 실체가 있는 제품뿐만 아니라 서비스도 포함될 수 있다.</li>
+    <li onclick="checkAnswer('card44', 5, 5)" data-num="5">⑤ 리콜은 제품의 안전에 결함이 발견된 경우 기업이 자발적으로 취하는 조치로 법률상 강제이행 대상은 아니다.</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">리콜제도는 통상 자진 리콜, 리콜 권고, 리콜 명령으로 불리지만 소비자기본법에서는 이를 자진시정, 시정권고, 시정명령으로 구분하고 있다. 이 중 리콜 명령은 리콜 사유 발생 시 중앙행정기관의 장 또는 시ㆍ도지사가 해당 사업자에게 리콜을 실시하도록 명령하는 것이다. 사업자가 리콜 명령에 따르지 아니한 경우 3년 이하의 징역이나 5000만원 이하의 벌금에 처할 수도 있는 강제조항이다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 45</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 회계(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">회계(마추다) · 총 51문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 13번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">다음에서 설명하는 제도와 가장 가까운 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:02.426407400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 2)" data-num="1">① 상계(netting)</li>
+    <li onclick="checkAnswer('card0', 2, 2)" data-num="2">② 팩토링(factoring)</li>
+    <li onclick="checkAnswer('card0', 3, 2)" data-num="3">③ 당좌대월(overdrafts)</li>
+    <li onclick="checkAnswer('card0', 4, 2)" data-num="4">④ CP(Commercial Paper)</li>
+    <li onclick="checkAnswer('card0', 5, 2)" data-num="5">⑤ BA(Banker’s Acceptance)</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">팩토링에 대한 설명이다. 팩토링은 금융기관들이 기업으로부터 상업어음, 외상매출증서 등 매출 채권을 매입하여 이를 바탕으로 자금을 빌려주는 제도를 말하는 것으로 기업들이 상거래 대가로 현금 대신 받은 매출채권을 신속히 현금화하는 것이다. 제시문에서 설명한 것은 국제 금융에서의 팩토링이다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 51</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 52번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">2011년 상장사들은 IFRS기준에 맞춰서 재무정보를 공개해야 한다. IFRS의 도입의 특징은 아래 보기와 같다. 물음에 답하시오. IFRS의 도입이 기업에 미치는 영향에 대해서 올바르게 설명한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:11.865729100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 3)" data-num="1">① 토지자산이 많은 기업은 자산재평가 손실을 본다.</li>
+    <li onclick="checkAnswer('card1', 2, 3)" data-num="2">② 조선업과 건설업의 경우, 부채비율을 낮출 수 있게 되었다.</li>
+    <li onclick="checkAnswer('card1', 3, 3)" data-num="3">③ PBR이 1미만인 기업들이 재평가 수혜를 볼 수 있는 기회가 생겼다.</li>
+    <li onclick="checkAnswer('card1', 4, 3)" data-num="4">④ 대형 M&amp;A 중심의 기업은 그동안 누려온 장부상의 플러스 효과가 없어진다.</li>
+    <li onclick="checkAnswer('card1', 5, 3)" data-num="5">⑤ 지분 19%의 건실한 자회사가 있는 경우 모회사의 실적에 반영시켜야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">IFRS는 크게 연결재무제표와 공정가치에 의한 자산재평가 효과가 있다. 토지자산 등 유형자산이 많은 기업은 역사적 원가에서 공정가치로 평가체계가 바뀌어서 이득을 볼 수 있다. 특히 PBR이 1 미만의 기업들이 수혜를 볼 수 있다. 연결재무제표는 50% 이상의 지분을 가지고 있는 경우 모기업의 실적에 포함시켜서 한 기업처럼 평가를 해야 한다. 영업권 상각이 없어졌기 때문에 M&amp;A로 규모를 키워온 기업들은 장부상 플러스 효과를 볼 수 있다. 계약의 진행률에 의한 수익인식이 아니기 때문에 건설업과 조선업은 상대적으로 불리해졌고, 이런 경우 부채비율은 상승할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 51</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 55번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">다음 보기에서 기업들의 상황에 따른 재무결과를 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:12.585557200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 5)" data-num="1">① (가) - ㉠</li>
+    <li onclick="checkAnswer('card2', 2, 5)" data-num="2">② (가) - ㉢</li>
+    <li onclick="checkAnswer('card2', 3, 5)" data-num="3">③ (나) - ㉠</li>
+    <li onclick="checkAnswer('card2', 4, 5)" data-num="4">④ (나) - ㉡</li>
+    <li onclick="checkAnswer('card2', 5, 5)" data-num="5">⑤ (나) - ㉣</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">반도체 회사는 M&amp;A를 위해 자기자본의 2배나 되는 금액을 차입했기 때문에 재무건전성이 악화됐다. 그러나 앞으로 이익이 얼마나 될지 알 수 없기 때문에 향후 자기자본 이익률이 올라갈지 떨어질지는 알 수 없기 때문에 보기 중에는 답이 없다. 항공기 회사의 경우 항공기를 매각하면 부채를 갚을 수 있기 때문에 재무건전성이 좋아진다. 하지만 보유하고 있는 자산(비행기)이 줄어든 대신 매년 임대료를 내야 하기 때문에 수익성은 악화된다. 특히 20년간 항공기를 보유해서 항공기를 보유할 경우 발생되는 비용(감가상각비)보다 임대료가 비싸기 때문에 수익성은 악화된다. 마치 대출을 일으켜 집을 사면 재무건전성이 악화되지만 집을 팔고 나면 재무건전성이 좋아지는 것과 같은 맥락이다. 대신 집을 팔면 매월 월세를 내야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 51</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 56번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">기업의 재무상태 분석 시 ROE가 ROA보다 훨씬 큰 경우, 그 의미를 가장 잘 설명한 것은? * ROE: 자기자본이익률/ ROA: 총자산이익률</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 2)" data-num="1">① 기업의 수익성이 점차 감소하는 신호로 해석할 수 있다.</li>
+    <li onclick="checkAnswer('card3', 2, 2)" data-num="2">② 타인자본의 레버리지 효과를 활용하여 순이익을 창출하였다.</li>
+    <li onclick="checkAnswer('card3', 3, 2)" data-num="3">③ 부채를 사용하지 않는 독점적 기업의 형태일 가능성이 높다.</li>
+    <li onclick="checkAnswer('card3', 4, 2)" data-num="4">④ 타인자본보다 자기자본을 사용할 때 더 높은 수익이 창출된다.</li>
+    <li onclick="checkAnswer('card3', 5, 2)" data-num="5">⑤ 순자산 비율이 높고 부채 비율이 100% 이하인 건실한 기업이다.</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">ROE가 ROA보다 훨씬 크다는 것은 부채의 비중이 크고, 부채의 레버리지 효과를 활용하여 순이익을 창출한 것으로 해석된다. ROE와 ROA가 동시에 높을 경우 부채보다는 자기자본을 사용할 때 더 높은 수익이 창출됨을 의미하고, 독점적 기업의 형태일수록 ROA와 ROE가 동시에 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 51</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 98번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">한 회사가 다른 회사를 인수하면서 적정가보다 저렴하게 살 때 발생하는 이익으로, 예를 들어 500억 원짜리 회사를 400억 원에 인수하면 100억 원의 이것이 발생한다. 다음 중 이것은 무엇인가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 2)" data-num="1">① 인수 프리미엄</li>
+    <li onclick="checkAnswer('card4', 2, 2)" data-num="2">② 부의 영업권</li>
+    <li onclick="checkAnswer('card4', 3, 2)" data-num="3">③ 영업권 프리미엄</li>
+    <li onclick="checkAnswer('card4', 4, 2)" data-num="4">④ 유형자산평가이익</li>
+    <li onclick="checkAnswer('card4', 5, 2)" data-num="5">⑤ 투자자산평가이익</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">어떤 자산을 매입할 때 그 자산의 공정가액보다 낮은 값으로 매입한 경우 그 차액을 부의 영업권이라고 한다. 다른 회사를 인수할 때 지급하는 영업권 프리미엄과는 반대의 개념이다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 51</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 113번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">A기업은 매출변화에 따른 이익의 급변을 피하기 위해 영업레버리지를 낮추고자 한다. 다음 보기 중 영업레버리지를 낮추기 위하여 사용할 수 있는 일반적인 대안은 무엇인가? * 영업레버리지는 고정자산 등을 보유함으로써 고정영업비용을 부담하는 것을 의미</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:21.080527800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 4)" data-num="1">① ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card5', 2, 4)" data-num="2">② ㉠, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card5', 3, 4)" data-num="3">③ ㉡, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card5', 4, 4)" data-num="4">④ ㉡, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card5', 5, 4)" data-num="5">⑤ ㉢, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">영업레버리지를 낮추기 위하여 변동비를 확대하고 고정비를 축소하는 대안은 ㉡, ㉢, ㉤이다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 51</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 114번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">EBITDA는 이자, 세금, 감가상각비, 무형자산상각비 차감 전 이익을 의미한다. EBITDA는 단독으로 사용되기보다는 기업가치가 영업활동을 통한 이익의 몇 배인가를 나타내는 EV/EVITDA로 많이 활용되는데 보기에서 EV/EVITDA와 관련한 설명 중 옳은 것을 모두 고르면? * EV(enterprise value)는 주주와 채권자에게 귀속되는 기업가치를 의미하고 시가총액과 순차입금(차입금–현금성자산)의 합으로 정의</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:21.299334500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 2)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card6', 2, 2)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card6', 3, 2)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card6', 4, 2)" data-num="4">④ ㉠, ㉢</li>
+    <li onclick="checkAnswer('card6', 5, 2)" data-num="5">⑤ ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">EV를 EVITDA로 나눈 EV/EVITDA는 주주와 채권자의 지분을 모두 인수했을 경우 해당 기업의 현재 영업현금흐름으로 몇 년 만에 투자원금을 회수할 수 있는가를 나타내는 지표다. 이 비율이 높을수록 해당 기업이 수익가치에 비해 시장에서 고평가되어 있고, 비율이 낮을수록 주가가 상승할 여지가 크다고 볼 수 있다. 또 EV가 시가총액에 순차입금을 합해 산출되기 때문에 주주와 채권자의 가치를 동시에 고려할 수 있다. 또한 기업의 현금 창출능력 및 보유수준을 평가에 반영할 수 있는데, 현금성자산(유동성이 높은)이 많을수록 EV의 순차입금이 줄어들어서 EV/EVITDA 지표는 낮아지게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 51</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 115번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">다음은 A기업의 재무상태표 및 손익계산서 중 일부를 발췌한 내용이다. 물음에 답하시오. A기업이 속한 동종산업의 산업평균 재무정보는 다음과 같다. A기업의 재무상태를 산업평균과 비교한 다음의 설명 중 옳지 않은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:21.543158900" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:21.758937500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 4)" data-num="1">① 유동비율 및 운전자본으로 평가된 A기업의 유동성은 산업평균에 비하여 낮은 것으로 평가된다.</li>
+    <li onclick="checkAnswer('card7', 2, 4)" data-num="2">② 유동자산 중 재고자산의 비중은 A기업이 산업평균에 비하여 낮은 것으로 판단된다.</li>
+    <li onclick="checkAnswer('card7', 3, 4)" data-num="3">③ 당좌비율로 평가된 A기업의 유동성은 산업평균보다 높은 것으로 판단된다.</li>
+    <li onclick="checkAnswer('card7', 4, 4)" data-num="4">④ 재고자산회전율은 A기업이 산업평균보다 낮아 재고자산의 매각이 느린 것으로 판단된다.</li>
+    <li onclick="checkAnswer('card7', 5, 4)" data-num="5">⑤ 매출채권회전율은 A기업이 산업평균보다 높아 매출채권의 회수가 신속하게 이루어지는 것으로 판단된다.</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업 재무비율 운전자본: 100,000+50,000+50,000–00,000=100,000 유동비율: (100,000+50,000+50,000)÷100,000=2 당좌비율: (100,000+50,000)÷100,000=1.5 재고자산회전율: 300,000÷50,000=6 매출채권회전율: 450,000÷50,000=9 A기업의 유동비율은 낮으나 당좌비율은 높은 것은 산업평균보다 재고자산의 비중이 낮기 때문에 발생하는 것으로 판단된다. 재고자산회전율은 A기업이 산업평균보다 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 51</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 129번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">다음은 회사의 운영과 관련된 사건 중 회계거래만을 올바르게 고른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:24.444423600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 5)" data-num="1">① ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card8', 2, 5)" data-num="2">② ㉠, ㉡, ㉣</li>
+    <li onclick="checkAnswer('card8', 3, 5)" data-num="3">③ ㉠, ㉣, ㉤</li>
+    <li onclick="checkAnswer('card8', 4, 5)" data-num="4">④ ㉡, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card8', 5, 5)" data-num="5">⑤ ㉡, ㉢, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠, ㉣은 회사에 중요한 경제적 의미가 있는 사건이기는 하지만 현시점에서 회사의 재무상태에 아무런 영향을 미치지 않기 때문에 회계거래로 인식하지 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 51</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 140번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">제작비 및 홍보비가 5억 원이 소요되는 영화를 제작한다고 가정하자. 제작자는 DVD 및 해외 판권수익으로 제작비의 40%를 충당한다. 1인당 평균 티켓가격이 1만 원이고, 극장과 제작자가 6:4로 매출수익을 나눈다고 가정한다. 이때 제작자가 손익분기점을 달성하기 위하여 필요한 총 관객 수는 얼마인가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 4)" data-num="1">① 2만 명</li>
+    <li onclick="checkAnswer('card9', 2, 4)" data-num="2">② 3만 명</li>
+    <li onclick="checkAnswer('card9', 3, 4)" data-num="3">③ 5만 명</li>
+    <li onclick="checkAnswer('card9', 4, 4)" data-num="4">④ 7만 5,000명</li>
+    <li onclick="checkAnswer('card9', 5, 4)" data-num="5">⑤ 12만 5,000명</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">손익분기점=(5억 원×60%)/(1만 원×40%)=3억 원/4,000원=7만 5,000명.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 51</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 141번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">당신은 빙과류를 제조하는 A기업의 재무담당자다. 최근 고온 현상으로 인한 빙과류 수요증가에 대응하기 위해 A기업은 최신 설비를 도입하려 한다. 보기와 같은 신설비 투자에 대한 자료를 제출받았을 경우 아래의 물음에 답하시오. 위 내용을 토대로 매년 계상할 감가상각비는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:27.932253100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 3)" data-num="1">① 800만 원</li>
+    <li onclick="checkAnswer('card10', 2, 3)" data-num="2">② 850만 원</li>
+    <li onclick="checkAnswer('card10', 3, 3)" data-num="3">③ 900만 원</li>
+    <li onclick="checkAnswer('card10', 4, 3)" data-num="4">④ 1,000만 원</li>
+    <li onclick="checkAnswer('card10', 5, 3)" data-num="5">⑤ 1,100만 원</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">감가상각되는 가치=취득원가 5,000만 원-잔존가치(5,000만 원×10%=500만 원)=4,500만 원 매년 계상할 감가상각비=4,500만 원/내용연수5년=900만 원</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 51</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 142번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">당신은 빙과류를 제조하는 A기업의 재무담당자다. 최근 고온 현상으로 인한 빙과류 수요증가에 대응하기 위해 A기업은 최신 설비를 도입하려 한다. 보기와 같은 신설비 투자에 대한 자료를 제출받았을 경우 아래의 물음에 답하시오. 5년이 지나 설비를 처분할 때 세후잔존가치는 얼마인가(세후잔존가치는 설비 처분액에서 처분이익에 대한 세금을 차감한 금액)?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:28.171144100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 3)" data-num="1">① 500만 원</li>
+    <li onclick="checkAnswer('card11', 2, 3)" data-num="2">② 700만 원</li>
+    <li onclick="checkAnswer('card11', 3, 3)" data-num="3">③ 850만 원</li>
+    <li onclick="checkAnswer('card11', 4, 3)" data-num="4">④ 950만 원</li>
+    <li onclick="checkAnswer('card11', 5, 3)" data-num="5">⑤ 1,000만 원</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">세후잔존가치=(5년 후 시장가치 1,000만 원)-(자산처분이익에 대한 세금) 자산처분이익=5년 후 시장가치 1,000만 원-5년 후 장부가치 500만 원=500만 원 자산처분이익에 대한 세금=처분이익 500만 원×세율(0.3=150만 원) *세후잔존가치=1,000만 원-150만 원=850만 원</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 51</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 213번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">다음 중 기업의 단기부채에 대한 지급능력을 나타내는 지표로 주로 사용되는 재무비율은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 4)" data-num="1">① 고정비율</li>
+    <li onclick="checkAnswer('card12', 2, 4)" data-num="2">② 활동성비율</li>
+    <li onclick="checkAnswer('card12', 3, 4)" data-num="3">③ 자본회전율</li>
+    <li onclick="checkAnswer('card12', 4, 4)" data-num="4">④ 유동비율</li>
+    <li onclick="checkAnswer('card12', 5, 4)" data-num="5">⑤ 부채비율</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 회사의 지불능력을 판단하기 위해서 사용하는 분석지표로 유동부채의 몇 배의 유동자산을 가지고 있는가를 나타내며 이 비율이 높을수록 지불능력이 커진다. 주로 단기부채에 대한 지급능력을 분석하는 지표로 사용된다. 부채비율은 회사의 부채총액을 자기자본액으로 나눈 백분율로, 기업자본 구성의 안전도, 특히 타인자본 의존도를 표시하는 지표다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 51</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 239번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">당신이 회계담당자라면 아래의 출하일지를 보고 회계상 수익인식 기준에 근거하여 매 출수익을 기록해야 하는 시점은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:43.627201700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 4)" data-num="1">① 1월 3일</li>
+    <li onclick="checkAnswer('card13', 2, 4)" data-num="2">② 1월 10일</li>
+    <li onclick="checkAnswer('card13', 3, 4)" data-num="3">③ 1월 20일</li>
+    <li onclick="checkAnswer('card13', 4, 4)" data-num="4">④ 1월 27일</li>
+    <li onclick="checkAnswer('card13', 5, 4)" data-num="5">⑤ 1월 30일</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">현행 회계기준에 따르면 수익과 비용의 인식은 현금의 수취 또는 지급 시점과는 관계없이 수익과 비용의 발생 시점을 기준으로 인식하는 발생주의(Accrual basis) 회계를 채택하고 있다. 일반적으로 수익은 현금 수취 여부와 관계없이 제품을 인도하거나 용역을 제공한 판매 시점에서 위의 두 가지 조건이 충족된 것으로 본다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 51</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 244번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">다음 중 기업이 재무상태표의 자기자본을 확충할 수 있는 방법으로 거리가 먼 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2025-06-07T15:36:37.870740" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card14', 2, 4)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card14', 3, 4)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card14', 4, 4)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card14', 5, 4)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">대손충당금은 이익에서 빼내어 적립된다. 이에 충당금을 적립하면 이익이 감소해 자기자본비율이 악화된다. 사채를 발행하면 재무상태표의 부채가 증가한다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 51</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 251번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">손익계산서상 당기순이익 흑자로 나타나 있는 기업들이 부도가 났다. 이와 같은 일이 일어나는 이유에 대해서 다음 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 1)" data-num="1">① 경쟁자들의 등장으로 상품재고가 크게 증가</li>
+    <li onclick="checkAnswer('card15', 2, 1)" data-num="2">② 고객사의 자금사정으로 인해 기업의 매출채권이 증가</li>
+    <li onclick="checkAnswer('card15', 3, 1)" data-num="3">③ 미국 발 금융위기로 은행들이 BIS 기준을 맞추기 위해 기업들에 대출금 상환 독촉</li>
+    <li onclick="checkAnswer('card15', 4, 1)" data-num="4">④ 건설업의 경우 분양이 완료되어 매출은 증가하였으나, 미입주 건수가 증가</li>
+    <li onclick="checkAnswer('card15', 5, 1)" data-num="5">⑤ 기업의 우발채무가 증가</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">흑자부도는 기업이 흑자를 내고 있음에도 불구하고 일시적인 자금난으로 부도가 나는 것을 말한다. 손익계산서에서 당기순이익이 흑자인데도 부도가 났다면 그 기업의 현금흐름상 유동성 부족으로 인하여 자금난이 가중됨을 의미한다. 즉, 매출은 발생했으나 실제 현금은 발생하지 않은 상황이 많을 경우 발생할 수 있다. 기업에 현금이 아닌 매출채권만 증가하는 경우, 은행의 독촉으로 인하여 현금은 확보되지 않았는데 채무를 상환해야 하는 경우, 분양은 이뤄졌으나 실제 입주로 이어지지 않아 현금난이 가중되는 경우, 우발적인 채무가 증가하는 경우 등에 흑자 도산할 확률이 높아진다. 그러나 경쟁자 등장으로 재고가 증가하는 것은 기업의 경쟁력 하락에 따른 매출감소이기 때문에 흑자도산과는 거리가 멀다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 51</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 254번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">다음은 한 기업의 분기보고서 내용이다. 이를 바탕으로 해당 기업의 부채비율과 자기자본이익률(ROE)이 맞게 짝지어진 것을 고르시오. (A) 부채비율 (B) ROE</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:44.871972300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 1)" data-num="1">① (A) 50% (B) 12.5%</li>
+    <li onclick="checkAnswer('card16', 2, 1)" data-num="2">② (A) 30% (B) 25%</li>
+    <li onclick="checkAnswer('card16', 3, 1)" data-num="3">③ (A) 25% (B) 12.5%</li>
+    <li onclick="checkAnswer('card16', 4, 1)" data-num="4">④ (A) 50% (B) 25%</li>
+    <li onclick="checkAnswer('card16', 5, 1)" data-num="5">⑤ (A) 30% (B) 12.5%</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">•부채비율은 회사의 부채총액을 자기자본액으로 나눈 백분율로 기업자본 구성의 안전도, 특히 타인자본 의존도를 표시하는 지표(부채/자본=40/80=50%)다. •자기자본이익률(ROE)은 경영자가 주주의 자본을 사용해 어느 정도의 이익을 올리고 있는가를 나타내는 것으로, 주주지분에 대한 운용효율을 나타내는 지표(순이익/자본=10/80=12.5%)다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 51</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 261번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">다음은 A기업의 현금흐름표를 요약한 것이다. 다음 중 가장 잘못된 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:46.686794800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 1)" data-num="1">① 이 기업의 수익성은 좋아지고 있다.</li>
+    <li onclick="checkAnswer('card17', 2, 1)" data-num="2">② 이 기업의 매출액 변동은 알 수가 없다.</li>
+    <li onclick="checkAnswer('card17', 3, 1)" data-num="3">③ 이 기업은 외부에서 자금유입을 증대시키고 있다.</li>
+    <li onclick="checkAnswer('card17', 4, 1)" data-num="4">④ 이 기업은 계속적으로 유형자산을 구입하는 것으로 보인다.</li>
+    <li onclick="checkAnswer('card17', 5, 1)" data-num="5">⑤ 신규 설비를 들여와서 감가상각이 증대되는 것으로 예상할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">현금흐름표는 영업활동으로 인한 현금흐름, 투자활동으로 인한 현금흐름, 재무활동으로 인한 현금흐름으로 구분하여 표시하고, 이에 기초의 현금을 가산하여 기말의 현금을 산출하는 형식으로 표시한다. 이 표를 통해서 매출의 변동은 알 수 없고, 투자활동으로 인한 현금흐름이 계속 발생(현금의 지출 발생)하는 것은 계속 유형자산을 구입하는 것으로 해석할 수 있다. 비현금비용가산 증가는 감가상각과 같은 현금지출이 발생하지 않은 비용의 발생을 의미한다. 즉, 기계나 설비와 같은 마모성 자산이 증가함에 따라 감가상각비가 증가하고 있다고 볼 수 있다. 재무활동으로 인한 현금흐름이 발생하는 것은 외부에서 현금이 유입(자금유입)되고 있다는 것이다. 그러나 당기순이익이 하락하고 있기 때문에 채산성 측면에서는 악화되고 있다는 것을 알 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 51</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 279번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">다음은 기업의 무형자산에 대한 설명이다. 가장 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 2)" data-num="1">① 법률 상의 권리나 경제적 권리가 있어야만 한다.</li>
+    <li onclick="checkAnswer('card18', 2, 2)" data-num="2">② 산업재산권, 경상개발비, 창업비 등은 무형자산에 포함된다.</li>
+    <li onclick="checkAnswer('card18', 3, 2)" data-num="3">③ 물리적 실체가 없는 자산으로 잔존가액은 없는 것을 원칙으로 한다.</li>
+    <li onclick="checkAnswer('card18', 4, 2)" data-num="4">④ 무형자산 상각방법은 합리적이고 체계적이라면 사실상 모든 방법이 허용된다.</li>
+    <li onclick="checkAnswer('card18', 5, 2)" data-num="5">⑤ 식별가능성, 통제, 미래의 경제적 효익의 조건을 충족하면 무형자산으로 볼 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">기업의 무형자산은 기업경영에 유용하나 물리적 형태가 없는 자산을 말한다. 주로 산업재산권, 개발비, 특허권 등이 무형자산이고, 경상개발비와 창업비는 해당되지 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 51</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 280번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">다음을 읽고 갑(甲)기업의 제품 중 B모델의 손익분기점(BEP)을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:50.159818600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 4)" data-num="1">① 1,600개</li>
+    <li onclick="checkAnswer('card19', 2, 4)" data-num="2">② 1,700개</li>
+    <li onclick="checkAnswer('card19', 3, 4)" data-num="3">③ 2,000개</li>
+    <li onclick="checkAnswer('card19', 4, 4)" data-num="4">④ 4,800개</li>
+    <li onclick="checkAnswer('card19', 5, 4)" data-num="5">⑤ 6,800개</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">손익분기점(BEP)=FC(고정비용)/{P(가격)-VC(변동비)} FC(고정비용)=8,000만 원+1억 2,000만 원+4,000만 원=2억 4,000만 원 BEP=2억 4,000만 개/5만 개(20만 원-15만 원)=4,800개 단, B모형에 대한 제조설비투자 1억 원은 매몰비용이므로 계산에서 제외된다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 51</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 281번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">다음은 A기업의 유동성 비율을 기업이 속한 산업의 평균과 비교한 자료다. 가장 잘못된 해석은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:50.507233700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 3)" data-num="1">① 현재 창고에 재고자산을 많이 가지고 있다.</li>
+    <li onclick="checkAnswer('card20', 2, 3)" data-num="2">② 재고자산회전율이 산업평균에 비해서 낮을 것이다.</li>
+    <li onclick="checkAnswer('card20', 3, 3)" data-num="3">③ 산업평균에 비해 채무상환능력이 크다고 볼 수 있다.</li>
+    <li onclick="checkAnswer('card20', 4, 3)" data-num="4">④ 부채비율이 산업평균에 비해 더 높은지는 알 수 없다.</li>
+    <li onclick="checkAnswer('card20', 5, 3)" data-num="5">⑤ 현금과 유가증권 보유 수준이 산업평균에 비해 상대적으로 낮을 가능성이 높다.</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">당좌비율은 산업평균보다 낮지만, 유동비율은 산업평균보다 높기 때문에 A기업은 재고자산이 많다는 것을 유추할 수 있다. 그리고 유동비율이 높아도 당좌비율이 낮기 때문에 실질적인 유동성(채무상환능력)에 문제가 발생할 수도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 51</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1105번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">흑자도산이란 손익계산서상 당기순이익이 흑자로 나타나지만 부도가 난 경우를 말한다. 다음 중 흑자도산의 원인으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 2)" data-num="1">① 은행의 대출금 상환 독촉 증가</li>
+    <li onclick="checkAnswer('card21', 2, 2)" data-num="2">② 유상증자로 인한 자기자본 증가</li>
+    <li onclick="checkAnswer('card21', 3, 2)" data-num="3">③ 수요예측 실패로 과도한 재고 증가</li>
+    <li onclick="checkAnswer('card21', 4, 2)" data-num="4">④ 과다 투자로 인해 자금 유동성 감소</li>
+    <li onclick="checkAnswer('card21', 5, 2)" data-num="5">⑤ 거래처의 자금사정으로 외상매출금 증가</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">흑자도산은 기업이 흑자를 내고 있음에도 불구하고 일시적인 자금난으로 부도가 나는 것을 말한다. 손익계산서상 당기순이익이 흑자로 나타남에도 부도가 났다면 그 기업의 현금 유동성 부족으로 인해 자금난이 심해졌다는 것을 의미한다. 즉, 매출은 발생했으나 기업에 현금이 아닌 외상매출금만 증가하는 경우, 은행의 독촉으로 인하여 현금은 확보되지 않았는데 채무를 상환해야 하는 경우, 과다 투자로 인해 자금 유동성이 감소한 경우, 수요예측 실패로 재고 증가하는 경우 흑자도산이 발생한다. 그러나 유상증자는 기업의 현금 유입으로 유동성을 증가시킨다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 51</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1106번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">은행은 건전성과 안정성 확보를 위해 BIS비율을 최소 8% 이상 유지해야 한다. 다음 중 BIS비율을 높이는 재무활동에 해당하지 않는 것은? (* 자기자본비율=(자기자본/위험가중자 산)×100)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 5)" data-num="1">① 유상증자를 실시한다.</li>
+    <li onclick="checkAnswer('card22', 2, 5)" data-num="2">② 보유 주식을 매각한다.</li>
+    <li onclick="checkAnswer('card22', 3, 5)" data-num="3">③ 후순위채권을 발행한다.</li>
+    <li onclick="checkAnswer('card22', 4, 5)" data-num="4">④ 기업의 대출을 회수한다.</li>
+    <li onclick="checkAnswer('card22', 5, 5)" data-num="5">⑤ 국채를 매각하고 회사채를 매입한다.</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">BIS비율은 은행의 위험자산 대비 자기자본비율로 은행의 자기자본(기본자본+보완자본)을 위험가중자산으로 나눈다. 위험가중자산이란 빌려준 돈을 위험에 따라 다시 계산한 것으로, 은행의 자산을 신용도에 따라 분류하고 위험이 높을수록 높은 위험가중치를 적용하여 산출한다. 위험가중치는 거래 상대방에 따라 중앙정부·중앙은행은 0%, 국내 공공기관은 10%, 은행은 20%, 주택담보대출은 50%, 그 밖의 것은 100%를 적용한다. 은행이 유상증자를 실시하거나 후순위채권(보완자본)을 발행하면 자기자본이 늘어난다. 은행이 보유 주식을 매각하거나 위험기업의 대출을 회수하면 위험자산이 줄어든다. 국채를 매각하고 회사채를 매입하는 경우에는 위험자산이 늘어나 BIS비율이 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 51</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1107번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">아래 사례의 A기업의 F모델의 손익분기점(BEP)을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:18.154045500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 3)" data-num="1">① 1,500개</li>
+    <li onclick="checkAnswer('card23', 2, 3)" data-num="2">② 1,700개</li>
+    <li onclick="checkAnswer('card23', 3, 3)" data-num="3">③ 2,400개</li>
+    <li onclick="checkAnswer('card23', 4, 3)" data-num="4">④ 4,800개</li>
+    <li onclick="checkAnswer('card23', 5, 3)" data-num="5">⑤ 7,200개</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">손익분기점(Break – Even Point)은 당해 매출액과 비용이 일치하는 지점으로, 다시 말해 매출액이 그 이하로 감소하면 손실이 나며, 그 이상으로 증대하면 이익을 가져오는 기점을 말한다. 손익분기점을 구하려면 우선 고정비와 변동비를 구분할 수 있어야 한다. 고정비는 임대료 7,000만 원과 추가 생산설비 구축비 1억 4,000만 원, 영업장 임대료 3,000만 원으로 총 2억 4,000만 원이다. 변동비는 제품 한 단위당 소요되는 재료비 5만 원, 기타 변동제조비 5만 원으로 총 10만 원이다. 손익분기점을 구하는 공식으로는 ‘손익분기점(BEP)=FC(고정비용)/{P(가격) – VC(단위당 변동비)}=BEP=2억 4,000만 개/10만 원(=20만 원 – 10만 원)’으로 2,400개이다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 51</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1108번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">매출이 계속 증가하는 기업으로 설비 투자를 꾸준히 하고 은행으로부터 타인자본 자금조달을 하는 성장 기업의 현금흐름을 나타내는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 2)" data-num="1">① 영업활동으로 인한 현금흐름 : + + , 투자활동으로 인한 현금흐름 : − − , 재무활동으로 인한 현금흐름 : − −</li>
+    <li onclick="checkAnswer('card24', 2, 2)" data-num="2">② 영업활동으로 인한 현금흐름 : + + , 투자활동으로 인한 현금흐름 : − − , 재무활동으로 인한 현금흐름 : + +</li>
+    <li onclick="checkAnswer('card24', 3, 2)" data-num="3">③ 영업활동으로 인한 현금흐름 : − − , 투자활동으로 인한 현금흐름 : − − , 재무활동으로 인한 현금흐름 : − −</li>
+    <li onclick="checkAnswer('card24', 4, 2)" data-num="4">④ 영업활동으로 인한 현금흐름 : − − , 투자활동으로 인한 현금흐름 : + + , 재무활동으로 인한 현금흐름 : − −</li>
+    <li onclick="checkAnswer('card24', 5, 2)" data-num="5">⑤ 영업활동으로 인한 현금흐름 : − − , 투자활동으로 인한 현금흐름 : + + , 재무활동으로 인한 현금흐름 : + +</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">매출액 증가는 영업활동으로 인한 현금흐름의 현금 유입(+)이 나타나며, 설비 투자를 꾸준히 하는 것은 투자활동으로 인한 현금흐름의 현금 유출(–)이 나타난다. 또한 은행으로부터 타인자본 자금조달(은행차입)은 재무활동으로 인한 현금흐름의 현금 유입(+)이 나타난다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 51</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1109번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">상장회사인 A사가 액면분할을 할 경우 A회사에 미치는 재무 영향으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 1)" data-num="1">① 자본금이 증가한다.</li>
+    <li onclick="checkAnswer('card25', 2, 1)" data-num="2">② 부채비율은 변동 없다.</li>
+    <li onclick="checkAnswer('card25', 3, 1)" data-num="3">③ 주당순이익이 감소한다.</li>
+    <li onclick="checkAnswer('card25', 4, 1)" data-num="4">④ 발행주식수가 증가한다.</li>
+    <li onclick="checkAnswer('card25', 5, 1)" data-num="5">⑤ 주식 거래량이 증가한다.</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">액면분할이란 액면가를 낮추는 것을 의미한다. 예를 들어 액면가가 5,000원인 주식을 액면가 2,500원으로 조정하는 것을 의미하며, 대신 발행주식수가 2배가 되는 것을 의미한다. 즉 기업의 자본금은 액면가에 발행주식수를 곱한 금액인데, 자본금은 불변인 상태에서 액면가를 낮추고 발행주식수를 높여주는 행위를 뜻한다. 액면분할은 단순히 액면가를 낮추고 발행주식수를 높이는 행위에 불과하여 자본금 및 자기자본은 불변이고 기업가치에 아무런 영향이 없다. 다만 액면분할은 주식시장 내 거래량이 적은 기업이 유통 주식수를 늘려 거래를 활성화하는 효과가 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 51</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1110번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">환율 변동은 기업의 경영 활동에 많은 영향을 준다. 다음 중 원화 가치가 상승할 때 우리나라 기업에 미치는 영향으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 4)" data-num="1">① 수출 비중이 높은 기업의 매출 증가</li>
+    <li onclick="checkAnswer('card26', 2, 4)" data-num="2">② 외화 금융 부채가 있는 기업의 상환 부담 증가</li>
+    <li onclick="checkAnswer('card26', 3, 4)" data-num="3">③ 외화표시 자산이 많은 기업의 외화 평가 이익 증가</li>
+    <li onclick="checkAnswer('card26', 4, 4)" data-num="4">④ 해외에서 원재료를 조달받는 기업의 원가 부담 감소</li>
+    <li onclick="checkAnswer('card26', 5, 4)" data-num="5">⑤ 해외 직원에게 외화표시 급여를 지급하는 기업의 인건비 부담 증가</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">원화 가치가 상승하면 일반적으로 우리나라 상품의 수출 가격은 상승하고, 수입 상품 가격은 하락한다. 따라서 수출 비중이 높은 기업은 가격 경쟁력 약화로 인해 매출이 하락할 수 있다. 또 원화 강세는 외환의 상대 가격이 하락하는 것을 의미한다. 이는 외화 금융 부채와 외화표시 자산의 실질 가치를 감소시켜 상환 부담과 외화 평가 이익을 감소시킨다. 반면 해외에서 원재료를 조달하는 기업은 원화의 구매력이 커져 원재료 구매에 대한 원가 부담이 줄어든다. 해외 파견 직원 등에게 외화로 월급을 지급하는 기업도 마찬가지로 원화 가치 강세로 인건비 부담이 줄어든다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 51</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1111번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">A기업은 매출 변화에 따른 이익의 급변을 피하기 위해 영업레버리지를 낮추고자 한다. 다음 중 영업레버리지를 낮추기 위해 사용할 수 있는 대안은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 5)" data-num="1">① 연구 개발비 확대</li>
+    <li onclick="checkAnswer('card27', 2, 5)" data-num="2">② 외주 가공 대신 자가 제조 확대</li>
+    <li onclick="checkAnswer('card27', 3, 5)" data-num="3">③ 기본급 확대를 통한 성과급 축소</li>
+    <li onclick="checkAnswer('card27', 4, 5)" data-num="4">④ 임시직원 감축 및 상근직원 확대</li>
+    <li onclick="checkAnswer('card27', 5, 5)" data-num="5">⑤ 설비자산 매입 대신 임차나 리스 확대</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">영업레버리지는 고정자산 등을 보유함으로써 고정영업비용을 부담하는 것을 의미한다. 영업레버리지를 낮추기 위하여 변동비를 확대하고 고정비를 축소하는 것이다. 자가제조 확대와 기본급 확대, 상근직원을 확대는 고정비를 늘리는 의사결정이다. 설비자산 매입 대신 리스 계약을 맺어 자산을 활용하는 방안은 고정비를 낮출 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 51</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1112번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">아래 표는 A기업의 현금흐름표를 요약한 것이다. 다음 중 이에 대한 올바르지 않은 설명은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:18.354047200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 1)" data-num="1">① 수익성이 증가하고 있다.</li>
+    <li onclick="checkAnswer('card28', 2, 1)" data-num="2">② 매출액 변동은 알 수 없다.</li>
+    <li onclick="checkAnswer('card28', 3, 1)" data-num="3">③ 계속적으로 유형자산을 구입하고 있다.</li>
+    <li onclick="checkAnswer('card28', 4, 1)" data-num="4">④ 신규 설비로 감가상각비가 증가하고 있다.</li>
+    <li onclick="checkAnswer('card28', 5, 1)" data-num="5">⑤ 외부로부터의 자금조달을 증대시키고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">현금흐름표는 영업활동으로 인한 현금흐름, 투자활동으로 인한 현금흐름, 재무활동으로 인한 현금 흐름으로 구분해 표시하고, 이에 기초의 현금을 가산하여 기말 현금을 산출하는 형식으로 표시한다. 이 표를 통해 매출의 변동은 알 수 없다. 또한 투자활동으로 인한 현금흐름이 계속 발생(현금의 지출 발생)하는 것은 계속 유형자산을 구입하는 것으로 해석할 수 있다. 비현금비용가산 증가는 감가상각과 같은 현금지출이 발생하지 않은 비용의 발생을 의미한다. 즉, 기계나 설비와 같은 마모성 자산이 증가함에 따라 감가상각비가 증가하고 있다고 볼 수 있다. 재무활동으로 인한 현금흐름이 발생하는 것은 외부에서 현금이 유입(자금 유입)되고 있다는 것이다. 그러나 당기순이익이 하락하고 있기 때문에 채산성 측면에서는 악화되고 있다는 것을 알 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 51</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1113번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">다음 중 유동자산에 해당하지 않는 계정 항목은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 2)" data-num="1">① 미수금</li>
+    <li onclick="checkAnswer('card29', 2, 2)" data-num="2">② 선수금</li>
+    <li onclick="checkAnswer('card29', 3, 2)" data-num="3">③ 매출채권</li>
+    <li onclick="checkAnswer('card29', 4, 2)" data-num="4">④ 재고자산</li>
+    <li onclick="checkAnswer('card29', 5, 2)" data-num="5">⑤ 단기유가증권</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">재무상태표 계정을 구분할 수 있는지 묻는 문제로 ②번을 제외한 항목은 재무상태표상 유동자산에 속하는 계정이고, ②번 선수금은 유동부채에 속하는 계정이다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 51</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1114번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">아래는 ㈜한국이 고려하고 있는 투자안의 내용이다. 두 투자안의 예상 판매량은 각 100개이고, 매출액 등의 자료가 다음과 같을 때, 두 투자안에 대한 설명으로 올바른 것을 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:18.571743700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 5)" data-num="1">① A투자안의 공헌이익은 B투자안보다 크다.</li>
+    <li onclick="checkAnswer('card30', 2, 5)" data-num="2">② A투자안의 변동비율이 B투자안보다 낮다.</li>
+    <li onclick="checkAnswer('card30', 3, 5)" data-num="3">③ A투자안의 안전한계는 B투자안보다 작다.</li>
+    <li onclick="checkAnswer('card30', 4, 5)" data-num="4">④ A투자안의 단위당 공헌이익이 B투자안보다 크다.</li>
+    <li onclick="checkAnswer('card30', 5, 5)" data-num="5">⑤ A투자안의 손익분기점 판매량이 B투자안보다 적다.</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">공헌이익은 매출액 중에서 고정비를 회수하고 이익을 획득하는 데 공헌하는 금액으로 매출액에서 변동비를 차감한 값이다. A투자안의 공헌이익(=20,000 – 12,000)은 8,000원, B투자안의 공헌이익(=20,000 – 10,000)으로 10,000원이다. 단위당 공헌이익은 판매량 대비 공헌이익으로 A투자안의 단위당 공헌이익(=8,000÷100개)은 80원, B투자안의 단위당 공헌이익(=10,000÷100개)은 100원이다. 변동비율은 매출액 대비 변동비의 비율로 A투자안의 변동비율(=12,000 ÷ 20,000)은 60%, B투자안의 변동비율(10,000 ÷ 20,000)은 50%이다. 손익분기점 판매량은 고정비용÷(개당 판매가격 – 단위당 변동비용)으로 A투자안은 4,000÷(200 – 120)으로 50개, B투자안은 60개다. A투자안의 안전한계(=20,000 – (50개 X 200))는 10,000원이며 B투자안의 안전한계(=20,000 – (60개 X 200))는 8,000원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 51</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1264번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">아래 사례를 읽고 물음에 답하시오. 위 사례를 읽고 A사의 재무활동 이후 순자산부채비율을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:47.115757700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 3)" data-num="1">① 20%</li>
+    <li onclick="checkAnswer('card31', 2, 3)" data-num="2">② 25%</li>
+    <li onclick="checkAnswer('card31', 3, 3)" data-num="3">③ 40%</li>
+    <li onclick="checkAnswer('card31', 4, 3)" data-num="4">④ 45%</li>
+    <li onclick="checkAnswer('card31', 5, 3)" data-num="5">⑤ 50%</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">자산총계(=유동자산+비유동자산)는 100억원이고 부채총계는 50억원으로 회계등식(자산=부채+자본)에 의해 자본총계는 50억원으로 구할 수 있다. 이 회사가 유상증자 25억원을 실행하면 자기자본은 75억원으로 증가하며, 유입된 현금 25억원으로 차입금 20억원을 상환하면 부채는 30억원이 되며, 순자산부채비율은 40%(=30억원/75억원)가 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 51</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1265번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">아래 사례를 읽고 물음에 답하시오. 유상증자 활동이 A사에 미치는 영향 중 가장 거리가 먼 것은? (단, 이외의 수익, 주가 흐름은 고려하지 않는다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:47.303612" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 4)" data-num="1">① 현금이 유입된다.</li>
+    <li onclick="checkAnswer('card32', 2, 4)" data-num="2">② 자본금이 증가한다.</li>
+    <li onclick="checkAnswer('card32', 3, 4)" data-num="3">③ 발행주식 수가 증가한다.</li>
+    <li onclick="checkAnswer('card32', 4, 4)" data-num="4">④ 주당순이익(EPS)이 상승한다.</li>
+    <li onclick="checkAnswer('card32', 5, 4)" data-num="5">⑤ 기존 주주의 지분이 희석된다.</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">유상증자란 기업이 신주를 발행해 자금을 조달하는 것을 의미한다. 유상증자는 자본금이 증가할 뿐만 아니라 자본총계도 증가한다. 현금 유입으로 차입금의 상환 또는 설비투자를 위한 자금 확보가 가능해진다. 반면 신주 발행을 통해 발행주식 수가 증가해 기존 주주의 지분이 희석되며 주당순이익EPS은 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 51</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1266번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">아래는 단일 제품을 제조 및 판매하는 A사의 원가자료이다. A사의 고정원가는 400만 원이며 현재 1,000단위를 판매하고 있다. A사가 변동원가 1,200원을 증가시키는 부품을 제품에 추가하면 현재보다 450단위의 판매량 증가가 있을 것이다. 이때 영업이익은 1,000단위 판매 시보다 얼마나 증가하는가? (단, 판매가격과 고정원가는 변동이 없으며, 기초재고와 기말재고는 동일하다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:47.501158800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 3)" data-num="1">① 24만원</li>
+    <li onclick="checkAnswer('card33', 2, 3)" data-num="2">② 56만원</li>
+    <li onclick="checkAnswer('card33', 3, 3)" data-num="3">③ 78만원</li>
+    <li onclick="checkAnswer('card33', 4, 3)" data-num="4">④ 160만원</li>
+    <li onclick="checkAnswer('card33', 5, 3)" data-num="5">⑤ 238만원</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">영업이익(OI)은 단위당 판매가격(p), 단위당 변동원가(vc), 판매량(Q), 고정원가(FC) 관계식을 통해 구할 수 있다. (p-vc) × Q – FC = OI 에 대입해 보면, (8,000-2,400) × 1,000 – 4,000,000 = OI로, 부품을 추가하기 전 영업이익(OI)은 160만원이다. 변동원가 1200원 증가시키는 부품을 추가한 이후의 영업이익을 계산하면 (8,000-3,600) × 1,450 – 4,000,000 = 238만원이다. 영업이익은 부품 추가 이후에 78만원(=238만원 – 160만원) 증가했다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 51</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1267번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">다음 중 신생기업으로 초기 비용은 많이 지출됐고 매출액은 저조하다. 브랜드를 알리기 위해 마케팅비용을 집행하고 있으며, 설비투자를 위하여 은행과 회사채 발행을 통해 자금을 조달하고 있다. 이때의 이 기업의 현금흐름을 나타내는 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:47.689519" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 3)" data-num="1">① </li>
+    <li onclick="checkAnswer('card34', 2, 3)" data-num="2">② </li>
+    <li onclick="checkAnswer('card34', 3, 3)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card34', 4, 3)" data-num="4">④ </li>
+    <li onclick="checkAnswer('card34', 5, 3)" data-num="5">⑤ </li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">신생기업이므로 수익은 저조하고 초기비용은 지출된 상황이다. 따라서 영업활동으로 인한 현금흐름의 현금 유출(–이 나타나며, 설비 투자를 하고 있으므로 투자활동으로 인한 현금흐름의 현금 유출(–이 나타난다. 또한 은행으로부터 타인자본 자금조달(회사채 발행)은 재무활동으로 인한 현금흐름의 현금 유입(+)이 나타난다.</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 51</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1268번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">아래 〈표〉는 투자자가 각 채권에 부여된 권리를 행사했을 때 채권 발행회사의 자본금과 부채의 변화를 나타낸 것이다. A~C에 들어갈 내용을 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:48.073338200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 5)" data-num="1">① A 감소 B 감소 C 증가</li>
+    <li onclick="checkAnswer('card35', 2, 5)" data-num="2">② A 감소 B 감소 C 감소</li>
+    <li onclick="checkAnswer('card35', 3, 5)" data-num="3">③ A 증가 B 증가 C 변동없음</li>
+    <li onclick="checkAnswer('card35', 4, 5)" data-num="4">④ A 증가 B 변동없음 C 증가</li>
+    <li onclick="checkAnswer('card35', 5, 5)" data-num="5">⑤ A 증가 B 변동없음 C 변동없음</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">전환사채는 일반적인 사채에 주식전환권이 포함된 사채이다. 투자자가 권리를 행사하면 발행회사 입장에서는 자본금이 증가하며 부채도 감소한다. 신주인수권부사채는 사채에 신주를 배정받을 수 있는 권리가 부가된 사채이다. 발행회사 입장에서는 사채로 자금을 조달하면서 투자자가 신주인수권을 행사하면 주식을 발행해 추가자금이 납입되는 효과가 있다. 전환사채와 신주인수권부사채의 차이점은 투자자의 권리 행사 이후 부채의 소멸 여부다. 신주인수권부사채를 투자한 투자자가 신주인수권을 행사할 경우 발행회사의 자본금은 증가하며 부채는 소멸하지 않으므로 변동이 없다. 교환사채는 투자자가 권리를 행사하면 발행회사가 보유하는 다른 회사 주식으로 교환해주기 때문에 부채는 소멸되며, 발행회사의 자본금은 변동이 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 51</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1269번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">아래 기사를 읽고 원화 가치가 상승할 때 우리나라 기업에 미치는 올바른 영향을 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:48.262829" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 4)" data-num="1">① 수출 비중이 높은 기업의 매출 증가</li>
+    <li onclick="checkAnswer('card36', 2, 4)" data-num="2">② 외화 금융 부채가 있는 기업의 상환 부담 증가</li>
+    <li onclick="checkAnswer('card36', 3, 4)" data-num="3">③ 외화표시 자산이 많은 기업의 외화 평가 이익 증가</li>
+    <li onclick="checkAnswer('card36', 4, 4)" data-num="4">④ 해외에서 원재료를 조달받는 기업의 원가 부담 감소</li>
+    <li onclick="checkAnswer('card36', 5, 4)" data-num="5">⑤ 해외 직원에게 외화표시 급여를 지급하는 기업의 인건비 부담 증가</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">원화 가치가 상승하면 일반적으로 우리나라 상품의 수출 가격은 상승하고, 수입 상품 가격은 하락한다. 따라서 수출 비중이 높은 기업은 가격 경쟁력 약화로 인해 매출이 하락할 수 있다. 또 원화 강세는 외환의 상대 가격이 하락하는 것을 의미한다. 이는 외화 금융 부채와 외화표시 자산의 실질 가치를 감소시켜 상환 부담과 외화 평가 이익을 감소시킨다. 반면 해외에서 원재료를 조달하는 기업은 원화의 구매력이 향상돼 원재료 구매에 대한 원가 부담이 줄어든다. 해외 파견 직원 등에게 외화로 월급을 지급하는 기업도 마찬가지로 원화 가치 강세로 인건비 부담이 줄어든다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 51</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1270번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">아래는 삼성바이오로직스에 대한 애널리스트 보고서의 일부 내용이다. 다음 중 삼성바 이오로직스의 영업레버리지 확대 효과에 대한 올바른 추론은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:48.476679500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 1)" data-num="1">① 해외 공장설비 확대</li>
+    <li onclick="checkAnswer('card37', 2, 1)" data-num="2">② 고연봉 임원 고용 축소</li>
+    <li onclick="checkAnswer('card37', 3, 1)" data-num="3">③ 자가 제조 대신 외주 가공 확대</li>
+    <li onclick="checkAnswer('card37', 4, 1)" data-num="4">④ 상근직원 감축 및 임시직원 확대</li>
+    <li onclick="checkAnswer('card37', 5, 1)" data-num="5">⑤ 설비자산 매입 대신 임차나 리스 확대</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">영업레버리지는 고정자산 등을 보유함으로써 고정비로 발생하는 손익효과를 말한다. 예를 들어, 회사의 비용구조에 따라 다르겠지만, 매출액이 10% 늘면 영업이익은 10% 이상 증가한다. 이유는 바로 영업 레버리지 때문이다. 고정비는 대규모의 설비투자를 한다든지 높은 보수의 임원을 두면 비용이 커진다. 즉, 영업레버리지는 고정비의 비중이 높을수록 그 효과가 크게 나타난다. 영업레버리지를 높이기 위하여 고정비를 확대하는 것이다. 해외 공장설비 확대는 고정비를 높일 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 51</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1271번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">다음 중 유동비율을 상승시키는 활동이 아닌 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 2)" data-num="1">① 미수금 증가</li>
+    <li onclick="checkAnswer('card38', 2, 2)" data-num="2">② 선수금 증가</li>
+    <li onclick="checkAnswer('card38', 3, 2)" data-num="3">③ 선급금 증가</li>
+    <li onclick="checkAnswer('card38', 4, 2)" data-num="4">④ 매출채권 증가</li>
+    <li onclick="checkAnswer('card38', 5, 2)" data-num="5">⑤ 현금성 자산 증가</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 유동자산을 유동부채로 나눈 것으로, 유동자산이 증가하거나 유동부채가 감소하면 유동비율은 상승한다. ②번을 제외한 항목은 재무상태표상 유동자산에 속하는 계정이고, ②번 선수금은 유동부채에 속하는 계정이다. 따라서 선수금(유동부채)가 증가하면 유동비율은 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 51</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1272번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">A사는 2018년 초에 설립되었으며 2018년도 제조원가 및 재고자산과 관련된 자료는 다음과 같다. 2018년 매출원가를 계산하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:48.686056300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 4)" data-num="1">① 1,800원</li>
+    <li onclick="checkAnswer('card39', 2, 4)" data-num="2">② 2,200원</li>
+    <li onclick="checkAnswer('card39', 3, 4)" data-num="3">③ 2,600원</li>
+    <li onclick="checkAnswer('card39', 4, 4)" data-num="4">④ 2,800원</li>
+    <li onclick="checkAnswer('card39', 5, 4)" data-num="5">⑤ 3,600원</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">당기총제조원가(=직접재료원가+직접노무원가+제조간접원가)는 2,700원이다. 당기제품제조원가(=기초재공품+당기총제조원가-기말재공품)는 2,600원이다. 매출원가(=기초제품+당기제품제조원가-기말제품)는 2,800원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 51</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1273번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">영화제작사인 A사는 영화 ‘B처럼 사라진다’의 손익분기점 관객 수를 분석하고자 한다. 아래는 영화의 현재 관객 수와 비용을 보고 손익분기점 관객 수를 구하면? (단, 이외의 다른 수익 및 비용 항목은 없으며, 스태프와 영화배우의 인건비는 고정계약으로 진행됐다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:49.015689100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 3)" data-num="1">① 30만명</li>
+    <li onclick="checkAnswer('card40', 2, 3)" data-num="2">② 35만명</li>
+    <li onclick="checkAnswer('card40', 3, 3)" data-num="3">③ 40만명</li>
+    <li onclick="checkAnswer('card40', 4, 3)" data-num="4">④ 45만명</li>
+    <li onclick="checkAnswer('card40', 5, 3)" data-num="5">⑤ 45만 5천명</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">손익분기점은 당해 매출액과 비용이 일치하는 지점으로, 다시 말해 매출액이 그 이하로 감소하면 손실이 나며, 그 이상으로 증가하면 이익을 가져오는 기점을 말한다. 손익분기점을 구하려면 우선 고정비와 변동비를 구분할 수 있어야 한다. 인건비와 영화판권은 고정비로 30억원이며 변동비는 10억원이다. 매출액은 40억원(=관객 수 × 티켓 단가)이며, 해당 영화의 공헌이익은 매출액-변동비인 30억원이다. 변동비율은 0.25이며 공헌이익률은 0.75이다. 따라서 손익분기점매출액은 40억원(=30억원/0.75)이며, 손익분기점 관객 수는 40만명(=40억원/1만원)이다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 51</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3066번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">아래 &lt;표&gt;는 (주)한국전자의 손익을 나타낸 것이다. 다음 중 한국전자의 손익분기점 매출액을 구하면? (단, 한국전자는 단일 제품을 생산하며 제품의 판매가격은 5만원이다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:10.382852200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 2)" data-num="1">① 1억원</li>
+    <li onclick="checkAnswer('card41', 2, 2)" data-num="2">② 2억원</li>
+    <li onclick="checkAnswer('card41', 3, 2)" data-num="3">③ 3억원</li>
+    <li onclick="checkAnswer('card41', 4, 2)" data-num="4">④ 4억원</li>
+    <li onclick="checkAnswer('card41', 5, 2)" data-num="5">⑤ 5억원</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">회사에서 지출하는 비용은 크게 고정비와 변동비로 나뉜다. 변동비는 생산량이나 판매량이 늘어나면 같이 증가하는 비용이고, 고정비는 생산량 증감과 상관없이 발생하는 비용을 말한다. 회사 입장에서 고정비와 변동비를 고려해 얼마를 벌어야 이윤을 남길 수 있는지 알아보려면 손익분기점 매출액을 계산하면 된다. &#39;손익분기점(Break-even point)&#39; 매출액은 수익(매출액)과 비용이 동일해 이익도 손실도 나지 않는 지점의 매출액을 말한다. 손익분기점 매출액은 매출액에서 변동비를 차감한 공헌이익과 고정비가 같아지는 지점의 매출액, 즉 순이익이 0이 되는 매출액을 말한다. 회사가 이윤을 남기려면 손익분기점을 넘겨야 한다. 공헌이익이란 고정비를 회수하고 순이익을 증가시키는 데 이바지하는 이익을 말한다. 공헌이익은 매출액에서 변동비를 빼서 구할 수 있다. 따라서 공헌이익은 1억원이 되며 공헌이익률은 0.4(=공헌이익/매출액)이다. 즉 (주)한국전자의 고정비가 8000만원이므로 이 고정비를 모두 회수할 수 있는 수량이 손익분기점 판매량이 된다. 손익분기점 매출액은 고정비를 공헌이익률로 나눠서 계산할 수 있으며 2억원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 51</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3080번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">아래 &lt;표&gt;는 A사와 B사의 손익계산서와 비용에 대한 세부 내역을 보여주고 있다. 이를 보고 A사와 B사의 경영 실태를 가장 올바르게 분석한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:12.497410200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 2)" data-num="1">① 두 기업 모두 매출, 총비용, 이익이 같아 경영 상태는 동일하다.</li>
+    <li onclick="checkAnswer('card42', 2, 2)" data-num="2">② 경기가 불황일 때 A사가 B사에 비해 이익 창출 면에서 더 유리하다.</li>
+    <li onclick="checkAnswer('card42', 3, 2)" data-num="3">③ B사가 A사에 비해 고정비가 더 크기 때문에 구조조정에 더 유리하다.</li>
+    <li onclick="checkAnswer('card42', 4, 2)" data-num="4">④ B사는 변동비와 고정비 차이가 크지 않아서 환경 변동에 더 유리하다.</li>
+    <li onclick="checkAnswer('card42', 5, 2)" data-num="5">⑤ 총비용은 차이가 없지만 A사는 변동비가 많아 이익의 질은 B사가 좋다.</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">A와 B 두 기업은 매출액, 총비용, 이익이 모두 같아 겉으로 보기에는 마치 경영 상태에 별다른 차이가 없어 보인다. 그러나 각 기업은 변동비와 고정비 구조가 서로 다르기 때문에 세부적으로 차이가 있다. A사는 변동비가 많이 들어가는 비용 구조지만, B사에 비해 고정비 부담이 작아 손익분기점은 더 낮다. 이는 경기가 불황에 직면했을 때 A기업이 B기업보다 불황에 더 강한 구조를 가진다는 것을 의미한다. 따라서 외부 환경이 부정적으로 변할 때는 고정비 비중이 낮은 A기업이 B기업보다 더 유리할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 51</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3109번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">최근 기업가치, 기업경쟁력의 원천으로 무형자산의 중요성이 강조되고 있다. 다음 &lt;보기&gt;에서 무형자산에 대한 올바른 설명을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:26:54.657872" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 2)" data-num="1">① ㉠,㉡</li>
+    <li onclick="checkAnswer('card43', 2, 2)" data-num="2">② ㉠,㉣</li>
+    <li onclick="checkAnswer('card43', 3, 2)" data-num="3">③ ㉡,㉢</li>
+    <li onclick="checkAnswer('card43', 4, 2)" data-num="4">④ ㉡,㉣</li>
+    <li onclick="checkAnswer('card43', 5, 2)" data-num="5">⑤ ㉢,㉣</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">무형자산은 기업 경영에 유용하나 물리적 형태가 없는 자산으로 영업권, 광업권, 특허권, 라이선스, 저작권 등이 대표적인 예다. 무형자산을 소유한 기업은 다른 기업들로부터 해당 자산을 사용하지 못하도록 제한할 수 있는 배타적인 권한이 있어야 하고, 자산을 활용해 미래에 기업의 수익을 증가시키거나 원가를 절감할 수 있어야 한다. 일반적으로 무형자산의 잔존가액은 &#39;0&#39;으로 본다. 무형자산의 감가상각 기간은 법령으로 인한 예외적인 규정이 없는 한 20년을 초과할 수 없다. 합리적인 감가상각 방법을 정할 수 없을 때에는 정액법을 사용한다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 51</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3144번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">회사의 적자가 크게 늘어나 기존 잉여금이 바닥나고 심지어 납입자본금까지 마이너스가 되는 상황을 일컫는 용어는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 4)" data-num="1">① 감가상각</li>
+    <li onclick="checkAnswer('card44', 2, 4)" data-num="2">② 대손상각</li>
+    <li onclick="checkAnswer('card44', 3, 4)" data-num="3">③ 자본상각</li>
+    <li onclick="checkAnswer('card44', 4, 4)" data-num="4">④ 자본잠식</li>
+    <li onclick="checkAnswer('card44', 5, 4)" data-num="5">⑤ 흑자부도</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">시공능력 국내 13위인 쌍용건설이 이달 말 도래하는 약 600억원의 어음을 막지 못하면 최악의 경우 부도를 맞을 위기에 처했다.현재 쌍용건설이 보유한 결제 가능한 현금이 약 300억원 수준이기 때문에 자본잠식이 우려되는 상황이다. 자본잠식이란 회사의 적자폭이 커져 잉여금이 바닥나고 납입자본금이 마이너스가 되는 현상을 뜻한다. 기업의 자본은 초기 투입된 납입자본금과 내부에 유보된 잉여금으로 구성된다. 회사의 적자폭이 커져 유동성 위기가 오면 잉여금은 바닥을 드러내고 납입자본금을 까먹게 된다. 이를 부분자본잠식 상태라고 한다. 만약 누적적자가 커져 잉여금은 물론 납입자본금이 모두 잠식되면 자본이 바닥나게 되고 자본총계가 마이너스가 된다. 이를 자본전액잠식 또는 완전자본잠식이라 부른다. 쌍용건설은 지난해 말 기준으로 잠식률이 200%에 육박한 것으로 나타났다. 이는 자기자본이 자본금보다도 두 배가량 적은 상태의 완전 자본잠식 상태에 해당한다. 자본잠식에 들어가면 은행은 당장 대출금 회수에 나설 가능성이 높고, 증권거래소는 해당 기업에 대해 상장폐지 조치를 내린다. 위험성이 높은 주식 거래로 인해 투자자의 손실이 발생하지 않도록 하기 위한 조치다. 코스닥 등록 기업은 보통 자본전액잠식이면 즉시 퇴출되고 자본잠식률이 50% 이상인 일부 잠식 기업은 관리종목으로 지정된다. 자본잠식에 처한 기업은 자구책으로 자본금 자체를 줄이는 감자를 실시하거나, 은행 등의 대출금을 주식으로 전환해 기업의 부채를 조정하는 출자전환 등의 조치를 취한다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 51</div>
+
+<div class="card" id="card45">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3151번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">46.</div>
+    <div class="q-text">○○주식회사 기획부의 김 부장은 CEO로부터 최근 정체된 회사 이익률을 높일 수 있는 방안을 마련하라는 지시를 받았다. 김 부장은 기획부서 회의를 통해 아래 그림과 같이 이익 증대를 위한 여러 접근법을 도출했다. 각 방안의 특성에 따라 빈칸 (A), (B), (C)에 들어갈 방안들로 올바르게 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:33:02.188933" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:33:14.589852" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:33:25.742764" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:33:50.108764" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:34:35.965812" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:34:49.659945" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card45', 1, 2)" data-num="1">① </li>
+    <li onclick="checkAnswer('card45', 2, 2)" data-num="2">② </li>
+    <li onclick="checkAnswer('card45', 3, 2)" data-num="3">③ </li>
+    <li onclick="checkAnswer('card45', 4, 2)" data-num="4">④ </li>
+    </ul>
+    <div class="answer-result" id="card45-result"></div>
+  </div>
+  <div class="explanation" id="card45-expl">
+    <div class="label">해설</div>
+    <div class="text">이익 증대를 위해서는 공헌이익은 높이고 설비 등과 관련된 고정비용은 줄이는 두 가지 방법이 있다. 이 중 공헌이익을 증대시키는 방법은 새로운 시장을 개척해 매출 자체를 늘리거나 대량 구매를 통해 원재료비와 같은 변동비를 낮추는 방법이 있다. 고정비의 경우 생산설비의 가동률을 높이는 방식으로 비용을 낮출 수 있다. 이 문제는 기업의 이익 증대 방안에 대해 실무 차원에서 체계적으로 접근해볼 수 있도록 도와준다.</div>
+  </div>
+</div>
+<div class="page-indicator">46 / 51</div>
+
+<div class="card" id="card46">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3157번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">47.</div>
+    <div class="q-text">보험사에서 향후 보험금 지급에 차질이 발생하지 않도록 대비하기 위해 내부에 유보해 두는 자금은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card46', 1, 5)" data-num="1">① 법정준비금</li>
+    <li onclick="checkAnswer('card46', 2, 5)" data-num="2">② 이익준비금</li>
+    <li onclick="checkAnswer('card46', 3, 5)" data-num="3">③ 자본준비금</li>
+    <li onclick="checkAnswer('card46', 4, 5)" data-num="4">④ 지급준비금</li>
+    <li onclick="checkAnswer('card46', 5, 5)" data-num="5">⑤ 책임준비금</li>
+    </ul>
+    <div class="answer-result" id="card46-result"></div>
+  </div>
+  <div class="explanation" id="card46-expl">
+    <div class="label">해설</div>
+    <div class="text">보험은 그 특성상 계약 초기보다는 계약 체결 이후 시간이 지날수록 현금이 유출될 가능성이 높아진다. 종신보험을 예로 들면 계약 초기에는 가입자 사망률이 낮지만 시간이 지나면서 사망률이 높아지고, 이에 따라 지급해야 하는 환급금이나 보험금이 늘어나는 구조다. 따라서 보험사는 향후에 지출할 금액을 미리 준비해 두어야 한다. 금융당국은 보험업의 이러한 특성 때문에 향후에 지출할 금액을 &#39;책임준비금&#39;이라는 이름으로 적립하도록 의무화하고 있다. 책임준비금이란 보험사가 장래 보험계약자에게 지급할 보험금이나 해약환급금, 계약자 배당금 등을 말한다. 이는 은행의 지급준비금과 비슷한 성격으로 보험사 입장에서는 언젠가 외부로 지급될 부채다. 인생 100세 시대를 맞아 보험 가입자가 늘어나고 있다. 이에 따라 보험사가 일정 시간 이후 지급해야 할 보험료 규모도 점차 커지고 있다. 저성장ㆍ저금리 경제 환경으로 인해 보험사의 재무건전성이 악화될 가능성도 더욱 커졌다. 만약 보험사가 책임준비금과 같은 적립금을 사전에 충분히 보유하고 있지 않다면 향후 보험금 지급에 차질이 생길 가능성이 높아진다. 이는 시장에 큰 혼란을 초래할 수도 있다. 이러한 사태를 미연에 방지하기 위해 최근 금융감독원은 보험사들의 책임준비금 평가시스템을 강화한다고 밝혔다. 이는 보험사가 가입자에게 향후 지급해야 할 자금을 잘 적립하고 있는지 정밀하게 점검하는 것으로 갈수록 중요해지고 있는 금융소비자 보호 책무를 강화한다는 의미를 담고 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">47 / 51</div>
+
+<div class="card" id="card47">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3264번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">48.</div>
+    <div class="q-text">다음 상황에서 (주)AB가 최소 사내대체가격을 결정하기 위하여 필요한 중요한 정보가 아닌 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:00:35.178686" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card47', 1, 3)" data-num="1">① A부문이 생산한 창틀의 생산능력</li>
+    <li onclick="checkAnswer('card47', 2, 3)" data-num="2">② A부문이 생산한 창틀의 외부시장 판매가격</li>
+    <li onclick="checkAnswer('card47', 3, 3)" data-num="3">③ A부문이 생산한 창틀의 고정제조원가</li>
+    <li onclick="checkAnswer('card47', 4, 3)" data-num="4">④ A부문이 생산한 창틀의 변동제조원가</li>
+    <li onclick="checkAnswer('card47', 5, 3)" data-num="5">⑤ A부문이 생산한 창틀의 외부시장 수요</li>
+    </ul>
+    <div class="answer-result" id="card47-result"></div>
+  </div>
+  <div class="explanation" id="card47-expl">
+    <div class="label">해설</div>
+    <div class="text">기업 규모가 커지면서 부문별 성과 평가의 중요성도 커진다. 이와 관련해 판매 부문을 이익책임단위로 평가하기 위해 사내대체를 매출로 인식하게 되는데 이때 중요한 것이 사내대체가격의 결정이다. 사내대체가격을 결정하는 방법은 시장가격 기준, 원가 기준, 협상 등 여러 가지가 있으나 어떠한 기준을 적용하더라도 기본적으로 알아야 하는 기준이 최소 사내대체가격이다. 판매 부문이 사내대체와 관련한 제품을 생산할 충분한 여유생산능력을 보유한 경우에는 사내대체와 관련한 기회원가는 존재하지 않는다. 따라서 판매 부문의 생산능력과 외부시장 수요를 비교하여 생산능력이 외부시장 수요를 충족시키고 추가적인 사내대체를 충족하기 위한 여유생산능력이 있는지 확인해야 한다. 생산량과 관계없이 일정하게 발생하는 고정제조원가는 최소 사내대체가격 결정과 관련하여 중요한 결정 요인이 되지 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">48 / 51</div>
+
+<div class="card" id="card48">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3265번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">49.</div>
+    <div class="q-text">다음은 한 기업의 물품거래 내역이다. 회계상 수익인식 기준에 근거하여 매출 수익이 기록되는 날짜는 언제인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:00:55.434978" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card48', 1, 4)" data-num="1">① 2009년 12월 15일</li>
+    <li onclick="checkAnswer('card48', 2, 4)" data-num="2">② 2009년 12월 28일</li>
+    <li onclick="checkAnswer('card48', 3, 4)" data-num="3">③ 2010년 1월 23일</li>
+    <li onclick="checkAnswer('card48', 4, 4)" data-num="4">④ 2010년 1월 30일</li>
+    <li onclick="checkAnswer('card48', 5, 4)" data-num="5">⑤ 2010년 2월 15일</li>
+    </ul>
+    <div class="answer-result" id="card48-result"></div>
+  </div>
+  <div class="explanation" id="card48-expl">
+    <div class="label">해설</div>
+    <div class="text">현행 회계기준에 따르면 수익과 비용의 인식은 현금의 수취 또는 지급 시점과는 관계없이 수익과 비용의 발생 시점을 기준으로 인식하는 발생주의(accrual basis) 회계를 채택하고 있다. 이에 따라 수익은 자산 증가나 부채 감소와 관련해 경제적 효익이 증가하고 이를 신뢰성 있게 측정할 수 있을 때 인식하게 되고, 비용은 자산 감소나 부채 증가와 관련하여 경제적 효익이 감소하고 이를 신뢰성 있게 측정할 수 있을 때 인식하게 된다. 구체적으로 수익은 수익 창출에 따른 경제적 효익의 권리를 획득할 정도로 기업이 자신의 의무를 완료(가득기준)하고, 자신의 제품이나 서비스를 현금 또는 현금청구권과 교환한 경우(실현주의) 인식하게 된다. 일반적으로 수익은 현금 수취 여부와 관계없이 제품을 인도하거나 용역을 제공한 판매 시점에서 위의 두 가지 조건이 충족된 것으로 본다.</div>
+  </div>
+</div>
+<div class="page-indicator">49 / 51</div>
+
+<div class="card" id="card49">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3289번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">50.</div>
+    <div class="q-text">한국채택국제회계기준(K-IFRS)에 의거한 유형자산의 가치측정 모형에 대한 다음의 설명 중 적절하지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card49', 1, 1)" data-num="1">① 유형자산을 재평가할 경우에는 개별 유형자산에 대하여 개별적으로 재평가 여부를 결정하여 평가한다.</li>
+    <li onclick="checkAnswer('card49', 2, 1)" data-num="2">② 원가모형은 유형자산의 원가에서 감가상각누계액과 손상차손누계액을 차감한 금액을 장부가격으로 하는 방법이다.</li>
+    <li onclick="checkAnswer('card49', 3, 1)" data-num="3">③ 재평가모형을 적용함으로써 유형자산의 장부금액이 증가하는 경우에는 재평가잉여금을 기타포괄손익으로 인식한다. 그러나 이전에 동일한 유형자산에 대하여 당기손익으로 인식한 재평가감소액이 있다면 그 금액을 한도로 재평가증가액만큼 당기손익으로 인식한다.</li>
+    <li onclick="checkAnswer('card49', 4, 1)" data-num="4">④ 재평가모형을 최초로 적용할 경우에는 최초 적용 연도의 유형자산 장부금액을 공정가치로 수정하고, 이후 보고기간 말에 자산의 장부금액이 공정가치와 중요한 차이가 나지 않도록 주기적으로 재평가를 수행한다.</li>
+    <li onclick="checkAnswer('card49', 5, 1)" data-num="5">⑤ 재평가모형은 유형자산을 최초 인식한 후에 공정가치를 신뢰성 있게 측정할 수 있는 유형자산에 대하여 재평가일의 공정가치에서 이후의 감가상각누계액과 손상차손 누계액을 차감한 금액을 장부가격으로 하는 방법이다.</li>
+    </ul>
+    <div class="answer-result" id="card49-result"></div>
+  </div>
+  <div class="explanation" id="card49-expl">
+    <div class="label">해설</div>
+    <div class="text">한국채택국제회계기준(기업회계기준서 제1016호)에 따르면 유형자산의 평가는 유형자산을 취득할 때에 취득원가로 인식한 후, 유형자산을 원가모형(cost model)이나 재평가모형(revaluation model) 중에서 어느 한 방법을 선택하여 평가할 수 있다. 재평가모형은 원가모형과는 다르게 유형자산을 공정가치로 평가하는 방법으로, 기업이 재평가모형을 채택한 경우에는 개별 자산별로 재평가모형을 적용할 수 없고, 당해 자산이 포함되는 유형자산 분류 전체를 재평가하여야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">50 / 51</div>
+
+<div class="card" id="card50">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3291번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">51.</div>
+    <div class="q-text">최근 기업가치와 기업경쟁력의 원천으로 재조명받는 무형자산에 대한 설명 중 옳은 것을 고르면? ㉠ 산업재산권, 개발비, 특허권 등이 무형자산에 포함된다. ㉡ 기업이 보유하고 있는 물리적 형체가 없는 자산은 모두 포함한다. ㉢ 물리적 실체가 없는 자산으로 잔존가액은 이사회 합의를 원칙으로 한다. ㉣ 무형자산 상각기간은 특수한 사례를 제외하고는 20년을 초과하지 않는다. ㉤ 무형자산 상각이 복잡할 때는 정률법을 사용하도록 한다.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card50', 1, 2)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card50', 2, 2)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card50', 3, 2)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card50', 4, 2)" data-num="4">④ ㉢, ㉤</li>
+    <li onclick="checkAnswer('card50', 5, 2)" data-num="5">⑤ ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card50-result"></div>
+  </div>
+  <div class="explanation" id="card50-expl">
+    <div class="label">해설</div>
+    <div class="text">기업의 무형자산은 기업 경영에 유용하나 물리적 형태가 없는 자산으로 영업권ㆍ광업권ㆍ특허권ㆍ실용신안권ㆍ공업소유권 등이 있다. 무형자산 조건으로는 식별 가능하고 기업이 통제 가능해야 하며 미래에 경제적 효익이 있어야 한다. 무형자산 상각에 있어서 잔존가액은 없는 것을 원칙으로 한다. 일반적으로 상각기간은 20년을 초과하지 않는다. 상각방법으로는 합리적인 상각 방법을 정할 수 없을 때는 정액법을 사용한다.</div>
+  </div>
+</div>
+<div class="page-indicator">51 / 51</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>

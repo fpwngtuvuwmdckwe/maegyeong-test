@@ -1,0 +1,2929 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>매경TEST 테마별 풀이 - 재무(마추다)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .title-header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    margin-bottom: 10px;
+  }
+  .title-header h1 { font-size: 22px; font-weight: 700; color: #333; }
+  .title-header .subtitle { font-size: 14px; color: #888; margin-top: 4px; }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    margin: 0 auto 20px;
+    max-width: 640px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .card-header .test-num { font-size: 15px; font-weight: 600; color: #333; }
+  .card-header .badge {
+    background: #e8f4fd; color: #1a73e8;
+    font-size: 12px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  .card-body { padding: 18px 20px; }
+  .q-number { font-size: 16px; font-weight: 700; color: #1a73e8; margin-bottom: 10px; }
+  .q-text {
+    font-size: 14.5px; color: #333;
+    margin-bottom: 18px; line-height: 1.7; word-break: keep-all;
+  }
+
+  .q-image {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+
+  .choices { list-style: none; margin-bottom: 6px; }
+  .choices li {
+    padding: 10px 14px; margin-bottom: 6px; border-radius: 10px;
+    font-size: 14px; line-height: 1.6; color: #333; background: #f8f9fa;
+    word-break: keep-all;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+  }
+  .choices li:hover { background: #eef1f4; }
+  .choices li.correct {
+    background: #e8f8ee !important; border: 1.5px solid #56d27a; color: #1a7a3a;
+    cursor: default;
+  }
+  .choices li.wrong {
+    background: #fdeaea !important; border: 1.5px solid #ef6e6e; color: #b33;
+    cursor: default;
+  }
+  .choices li.dimmed {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .explanation {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 20px;
+    display: none;
+  }
+  .explanation.show { display: block; }
+  .explanation .label { font-size: 13px; font-weight: 700; color: #1a73e8; margin-bottom: 8px; }
+  .explanation .text { font-size: 13.5px; color: #555; line-height: 1.75; word-break: keep-all; }
+
+  .answer-result {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .answer-result.show { display: block; }
+  .answer-result.correct-msg { color: #56d27a; }
+  .answer-result.wrong-msg { color: #ef6e6e; }
+
+  .page-indicator {
+    text-align: center; padding: 10px;
+    font-size: 13px; color: #aaa; margin-bottom: 6px;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+    .choices li { cursor: default; }
+    .choices li.correct { display: list-item !important; }
+    .explanation { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div style="max-width:640px;margin:0 auto 12px;padding:12px 4px 0;"><a href="매경TEST_메인.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,0.06);text-decoration:none;color:#1a73e8;font-size:14px;font-weight:600;font-family:Noto Sans KR,sans-serif;">&#8592; 메인으로</a></div>
+<div class="title-header">
+  <h1>매경TEST 테마별 풀이</h1>
+  <div class="subtitle">재무(마추다) · 총 107문항 · 선택지를 클릭하면 정답이 표시됩니다</div>
+</div>
+
+<div class="card" id="card0">
+  <div class="card-header">
+    <span class="test-num">매경TEST 17번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">1.</div>
+    <div class="q-text">시가 20억 원 하는 건물을 소유하고 있는 심민아 씨는 1년 동안 화재 발생 확률이 p=0.004이며, 화재발생 시 발생할 손실액은 10억 원이라고 추산하고 있다. 그리고 심민아 씨는 손실액이 전액 보장되는 화재보험의 보험료로 최대한 1,000만 원을 지불할 용의가 있다. 그런데 심민아 씨가 연간 800만 원인 화재보험에 가입하였다면 심민아 씨의 위험프리미엄은 얼마인가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card0', 1, 3)" data-num="1">① 200만 원</li>
+    <li onclick="checkAnswer('card0', 2, 3)" data-num="2">② 400만 원</li>
+    <li onclick="checkAnswer('card0', 3, 3)" data-num="3">③ 600만 원</li>
+    <li onclick="checkAnswer('card0', 4, 3)" data-num="4">④ 800만 원</li>
+    <li onclick="checkAnswer('card0', 5, 3)" data-num="5">⑤ 1,000만 원</li>
+    </ul>
+    <div class="answer-result" id="card0-result"></div>
+  </div>
+  <div class="explanation" id="card0-expl">
+    <div class="label">해설</div>
+    <div class="text">위험프리미엄이란 위험을 회피하기 위해 기꺼이 지불하려는 최대의 액수다. 화재가 발생할 확률이 p=0.004이며 화재 시 발생할 손실액이 L =10억 원이므로 기대손실액(공정한 보험료)은 pL =400만 원이다. 그리고 ‘최대한의 보험료=공정한 보험료+위험프리미엄’이므로, ‘위험프리미엄은=1,000만 원–400만 원=600만 원’이다.</div>
+  </div>
+</div>
+<div class="page-indicator">1 / 107</div>
+
+<div class="card" id="card1">
+  <div class="card-header">
+    <span class="test-num">매경TEST 30번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">2.</div>
+    <div class="q-text">다음 사례를 읽고 A가 예상하는 ㉠, ㉡, ㉢을 구하시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:06.724591300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card1', 1, 2)" data-num="1">① ㉠ – 200만 원 ㉡ 3,000만 원 ㉢ 1,000만 원</li>
+    <li onclick="checkAnswer('card1', 2, 2)" data-num="2">② ㉠ – 200만 원 ㉡ 3,000만 원 ㉢ 1,400만 원</li>
+    <li onclick="checkAnswer('card1', 3, 2)" data-num="3">③ ㉠ – 200만 원 ㉡ 3,600만 원 ㉢ 1,000만 원</li>
+    <li onclick="checkAnswer('card1', 4, 2)" data-num="4">④ ㉠ 400만 원 ㉡ 3,600만 원 ㉢ 1,000만 원</li>
+    <li onclick="checkAnswer('card1', 5, 2)" data-num="5">⑤ ㉠ 400만 원 ㉡ 3,000만 원 ㉢ 1,400만 원</li>
+    </ul>
+    <div class="answer-result" id="card1-result"></div>
+  </div>
+  <div class="explanation" id="card1-expl">
+    <div class="label">해설</div>
+    <div class="text">경기가 좋지 않을 때에는 두 가계의 합은 800만 원이나 A는 B에게 1,000만 원을 지급해야 하므로 B의 수익은 –200만 원이 되는데 비해, 경기가 좋을 경우에는 두 가계의 수익의 합이 4,000만 원이되고 그중 B에게 1,000만 원을 지급하면 A의 수익은 3,000만 원이 된다. 각 가계에서의 연간 기대 수익이 1,200만 원(400×1/2+2,000×1/2)이므로 두 가계의 기대수익의 합은 2,400만 원이다. 이 중 B에게 1,000만 원을 지급하면 A의 연평균 기대수익은 1,400만 원이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">2 / 107</div>
+
+<div class="card" id="card2">
+  <div class="card-header">
+    <span class="test-num">매경TEST 32번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">3.</div>
+    <div class="q-text">다음은 기업을 주식시장에 상장시키는 기업공개(IPO)에 대한 설명이다. 기업공개가 기업에 미치는 영향에 대해 올바른 설명을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:07.013338600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card2', 1, 4)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card2', 2, 4)" data-num="2">② ㉡, ㉣</li>
+    <li onclick="checkAnswer('card2', 3, 4)" data-num="3">③ ㉢, ㉤</li>
+    <li onclick="checkAnswer('card2', 4, 4)" data-num="4">④ ㉠, ㉢</li>
+    <li onclick="checkAnswer('card2', 5, 4)" data-num="5">⑤ ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card2-result"></div>
+  </div>
+  <div class="explanation" id="card2-expl">
+    <div class="label">해설</div>
+    <div class="text">기업공개(IPO)를 하면 장기자금 조달을 통한 재무구조 개선, 공신력 향상, 전문경영인 체제에 의한 효율적 경영도모, 스톡옵션 등을 통한 우수인력 유치가 가능하다. 하지만 잠재적 위험 부담 및 소유권 분산에 따른 대주주의 경영권 약화, 의사결정 지연, 지분구조가 취약한 기업의 적대적 M&amp;A의 가능성이 높아진다.</div>
+  </div>
+</div>
+<div class="page-indicator">3 / 107</div>
+
+<div class="card" id="card3">
+  <div class="card-header">
+    <span class="test-num">매경TEST 42번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">4.</div>
+    <div class="q-text">다음의 사례에 해당하는 기업구조조정 방법은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:08.227006700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card3', 1, 4)" data-num="1">① LBI(leveraged buy-in)</li>
+    <li onclick="checkAnswer('card3', 2, 4)" data-num="2">② LBO(leveraged buy-out)</li>
+    <li onclick="checkAnswer('card3', 3, 4)" data-num="3">③ ABL(asset-based lending)</li>
+    <li onclick="checkAnswer('card3', 4, 4)" data-num="4">④ MBO(management buy-out)</li>
+    <li onclick="checkAnswer('card3', 5, 4)" data-num="5">⑤ M&amp;A(mergers &amp; acquisitions)</li>
+    </ul>
+    <div class="answer-result" id="card3-result"></div>
+  </div>
+  <div class="explanation" id="card3-expl">
+    <div class="label">해설</div>
+    <div class="text">보기는 경영자가 기존의 기업을 인수하는 MBO(경영자 매수)에 대한 사례다. MBO는 경영자에 의해 이루어지는 LBO이다. LBO(leveraged buy-out)는 인수기업이 인수대상기업의 자산을 담보로 외부에서 자금을 조달하고, 이 외부자금을 이용하여 인수대상기업의 주식을 매입하여 지배권을 확보하는 방법이다.</div>
+  </div>
+</div>
+<div class="page-indicator">4 / 107</div>
+
+<div class="card" id="card4">
+  <div class="card-header">
+    <span class="test-num">매경TEST 43번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">5.</div>
+    <div class="q-text">다음 그림은 자산유동화증권(ABS)의 발행구조다. 이를 보고 아래 물음에 답하시오. ABS 발행 구조에서 (가)와 관련된 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:08.521954" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:08.810436800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card4', 1, 1)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card4', 2, 1)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card4', 3, 1)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card4', 4, 1)" data-num="4">④ ㉠, ㉣</li>
+    <li onclick="checkAnswer('card4', 5, 1)" data-num="5">⑤ ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card4-result"></div>
+  </div>
+  <div class="explanation" id="card4-expl">
+    <div class="label">해설</div>
+    <div class="text">(가)는 SPC, 신탁과 같은 유동화전문 회사다. 은행이나 증권회사는 주로 업무수탁자이고, 자산보유자에게 자료제출요구 등 재산에 대한 조사 권한이 있는 기관은 금융위원회다. SPC는 특히 증권화하거나 프로젝트 파이낸싱을 하는 과정에서 자신의 이익획득에는 목적을 두지 않고, 단지 투자자들로부터의 자금 조달을 위해서 이용되는 사업체이며, ABS 상환이 완료되면 해산된다.</div>
+  </div>
+</div>
+<div class="page-indicator">5 / 107</div>
+
+<div class="card" id="card5">
+  <div class="card-header">
+    <span class="test-num">매경TEST 44번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">6.</div>
+    <div class="q-text">다음 그림은 자산유동화증권(ABS)의 발행구조다. 이를 보고 아래 물음에 답하시오. 자산유동화증권(ABS)의 발행 효과와 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:09.046323300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card5', 1, 5)" data-num="1">① 기업들은 자신이 보유하고 있는 부실채권을 쉽게 정리할 수 있다.</li>
+    <li onclick="checkAnswer('card5', 2, 5)" data-num="2">② 발행자는 기관 투자자, 외국인 투자자 등 다양한 투자자를 확보할 수 있다.</li>
+    <li onclick="checkAnswer('card5', 3, 5)" data-num="3">③ 기초자산은 기업이 보유한 매출채권, 회사채뿐만 아니라 부동산도 그 대상에 포함된다.</li>
+    <li onclick="checkAnswer('card5', 4, 5)" data-num="4">④ 투자자에게는 신용도가 높은 금융상품에 투자할 수 있는 기회를 제공한다.</li>
+    <li onclick="checkAnswer('card5', 5, 5)" data-num="5">⑤ 자산보유자 자체의 신용도보다는 낮은 신용등급으로 발행하지만 자금조달에 수월하다는 장점이 있다.</li>
+    </ul>
+    <div class="answer-result" id="card5-result"></div>
+  </div>
+  <div class="explanation" id="card5-expl">
+    <div class="label">해설</div>
+    <div class="text">자산유동화증권(ABS)를 발행하면 자산보유자 자체의 신용도보다 높은 신용등급으로 발행하여 저렴한 비용으로 자금조달이 가능한 장점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">6 / 107</div>
+
+<div class="card" id="card6">
+  <div class="card-header">
+    <span class="test-num">매경TEST 57번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">7.</div>
+    <div class="q-text">다음과 같은 주식베타(beta)를 가지는 4가지 주식에 대한 투자를 고려하고 있다. 다음 중 이에 대한 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:12.926504100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card6', 1, 1)" data-num="1">① ㉠, ㉡, ㉣</li>
+    <li onclick="checkAnswer('card6', 2, 1)" data-num="2">② ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card6', 3, 1)" data-num="3">③ ㉠, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card6', 4, 1)" data-num="4">④ ㉡, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card6', 5, 1)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card6-result"></div>
+  </div>
+  <div class="explanation" id="card6-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠ 베타가 마이너스인 경우 시장수익률과 반대로 움직인다. ㉡ 베타가 0인 경우는 시장과 개별주식의 상관계수가 0인 경우를 의미한다. ㉢ 부채비율이 증가하면 베타도 증가한다. ㉣ 시장수익률에 가장 민감하게 반응하는 주식은 베타계수가 가장 큰 주식이다. ㉤ 포트폴리오를 구성하는 경우 베타계수는 가중평균이다.</div>
+  </div>
+</div>
+<div class="page-indicator">7 / 107</div>
+
+<div class="card" id="card7">
+  <div class="card-header">
+    <span class="test-num">매경TEST 73번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">8.</div>
+    <div class="q-text">부도위기에 처한 A기업의 주가는 현재 주당 3,000원이다. 이 회사가 부도날 확률은 90%이며 만약 부도위기를 극복하게 되면 1년 뒤 1주당 3만 원으로 오를 것으로 예상되었다. 이에 대한 설명으로 옳은 것을 모두 고르면? 단, 부도가 날 경우 주가는 0이다.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:14.123836800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card7', 1, 4)" data-num="1">① ㉠, ㉢</li>
+    <li onclick="checkAnswer('card7', 2, 4)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card7', 3, 4)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card7', 4, 4)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card7', 5, 4)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card7-result"></div>
+  </div>
+  <div class="explanation" id="card7-expl">
+    <div class="label">해설</div>
+    <div class="text">이 기업 주식의 기대가치는 0×0.9+30,000×0.1=3,000원으로 현재 주가의 3,000원과 동일하므로 이 기업의 주식을 살 것인가 하는 게임(도박)은 공정게임이다. 공정게임이나 공정보험이면 위험기피자는 주식을 사지 않고, 위험선호자는 주식을 사며, 위험중립자는 무차별 행동을 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">8 / 107</div>
+
+<div class="card" id="card8">
+  <div class="card-header">
+    <span class="test-num">매경TEST 97번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">9.</div>
+    <div class="q-text">기업들은 해외 채권발행 시 세계 각국 금융시장의 금리와 환율 등을 분석해 가장 유리한 조건으로 발행하고자 한다. 만약 한국 기업이 영국에서 미 달러화 표시채권을 발행하였다면 이를 무엇이라고 하는가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card8', 1, 1)" data-num="1">① 유로달러본드</li>
+    <li onclick="checkAnswer('card8', 2, 1)" data-num="2">② 유로파운드본드</li>
+    <li onclick="checkAnswer('card8', 3, 1)" data-num="3">③ 양키본드</li>
+    <li onclick="checkAnswer('card8', 4, 1)" data-num="4">④ 불독본드</li>
+    <li onclick="checkAnswer('card8', 5, 1)" data-num="5">⑤ 김치본드</li>
+    </ul>
+    <div class="answer-result" id="card8-result"></div>
+  </div>
+  <div class="explanation" id="card8-expl">
+    <div class="label">해설</div>
+    <div class="text">유로본드란 발행기업이 소재국가가 아닌 곳에서 발행하는 국제채권 중 하나로 발행기업이 외국에서 해당 국가의 통화가 아닌 제3국의 통화표시로 발행하는 채권을 일컬으며 유로달러본드란 표시통화가 미 달러화인 경우를 의미한다.</div>
+  </div>
+</div>
+<div class="page-indicator">9 / 107</div>
+
+<div class="card" id="card9">
+  <div class="card-header">
+    <span class="test-num">매경TEST 102번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">10.</div>
+    <div class="q-text">우리나라 주식 시장에 관한 보기의 설명 중 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:19.137967800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card9', 1, 4)" data-num="1">① ㉠, ㉣</li>
+    <li onclick="checkAnswer('card9', 2, 4)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card9', 3, 4)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card9', 4, 4)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card9', 5, 4)" data-num="5">⑤ ㉠, ㉡, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card9-result"></div>
+  </div>
+  <div class="explanation" id="card9-expl">
+    <div class="label">해설</div>
+    <div class="text">우리나라 GDP 대비 코스피 시가총액은 100%를 넘었다. 과거 50~60%에 불과해 코리아 디스카운트라는 말이 유행했으나, 이젠 저평가됐다고 얘기하기 힘들 만큼 올랐다. 우리나라 증시가 선진화되고 있지만 아직 MSCI 지수에는 편입돼 있지 않다. 주식시장의 하루 가격제한폭은 ±30%다.</div>
+  </div>
+</div>
+<div class="page-indicator">10 / 107</div>
+
+<div class="card" id="card10">
+  <div class="card-header">
+    <span class="test-num">매경TEST 110번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">11.</div>
+    <div class="q-text">은행은 건전성과 안정성 확보를 위해 국제결제은행(BIS)이 정한 자기자본비율*인 BIS비율을 최소 8% 이상 유지해야 한다. 다음 중 은행이 BIS 비율을 높이는 노력과 거리가 가장 먼 것은? * 자기자본비율=(자기자본/위험가중자산)×100</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card10', 1, 5)" data-num="1">① 유상증자를 실시한다.</li>
+    <li onclick="checkAnswer('card10', 2, 5)" data-num="2">② 보유 주식을 매각한다.</li>
+    <li onclick="checkAnswer('card10', 3, 5)" data-num="3">③ 후순위 채권을 발행한다.</li>
+    <li onclick="checkAnswer('card10', 4, 5)" data-num="4">④ 중소기업들의 대출을 회수한다.</li>
+    <li onclick="checkAnswer('card10', 5, 5)" data-num="5">⑤ 국채를 매각하고 회사채를 매입한다.</li>
+    </ul>
+    <div class="answer-result" id="card10-result"></div>
+  </div>
+  <div class="explanation" id="card10-expl">
+    <div class="label">해설</div>
+    <div class="text">BIS비율은 은행의 위험자산 대비 자기자본비율이다. 위험가중자산이란 빌려준 돈을 위험에 따라 다시 계산한 것으로, 은행의 자산을 신용도에 따라 분류하고 위험이 높을수록 높은 위험가중치를 적용하여 산출한다. 위험가중치는 거래 상대방에 따라 중앙정부·중앙은행은 0%, 국내 공공기관은 10%, 은행은 20%, 주택담보대출은 50%, 그 밖의 것은 100%를 적용한다. 은행이 유상증자를 실시하거나 후순위 채권을 발행하면 자기자본이 늘어난다. 은행이 보유 주식을 매각하거나 중소기업 대출을 회수하면 위험자산이 줄어든다. 국채를 매각하고 회사채를 매입하는 경우에는 위험자산이 늘어나 BIS비율이 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">11 / 107</div>
+
+<div class="card" id="card11">
+  <div class="card-header">
+    <span class="test-num">매경TEST 111번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">12.</div>
+    <div class="q-text">금리만 인상되고 다른 조건은 모두 동일하다고 가정할 때 시중금리 인상으로 인한 주식과 채권의 본질적 가치변화에 대하여 다음의 설명 중 옳은 것만을 모두 묶은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:20.642299100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card11', 1, 1)" data-num="1">① ㉠, ㉣</li>
+    <li onclick="checkAnswer('card11', 2, 1)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card11', 3, 1)" data-num="3">③ ㉢, ㉣</li>
+    <li onclick="checkAnswer('card11', 4, 1)" data-num="4">④ ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card11', 5, 1)" data-num="5">⑤ ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card11-result"></div>
+  </div>
+  <div class="explanation" id="card11-expl">
+    <div class="label">해설</div>
+    <div class="text">금리는 기본적으로 주식과 채권의 가치에 대해 할인율 역할을 하므로 금리와 주식/채권의 가치는 반비례관계에 있다. ㉢의 경우 현금흐름의 변화 없이 단지 할인율만 변화한다면 주가하락률에 미치는 영향은 동일하다. ㉡ 채권의 경우는 표면이자율이 낮을수록, 만기가 길수록, 유통수익률이 낮을수록 가격의 하락 폭은 더 커지게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">12 / 107</div>
+
+<div class="card" id="card12">
+  <div class="card-header">
+    <span class="test-num">매경TEST 112번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">13.</div>
+    <div class="q-text">기업 가치는 해당 기업의 자본구조에 따라 달라진다. 자본구조에 대한 다음의 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:20.859780100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card12', 1, 5)" data-num="1">① ㉠, ㉡, ㉢</li>
+    <li onclick="checkAnswer('card12', 2, 5)" data-num="2">② ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card12', 3, 5)" data-num="3">③ ㉠, ㉣, ㉤</li>
+    <li onclick="checkAnswer('card12', 4, 5)" data-num="4">④ ㉡, ㉢, ㉤</li>
+    <li onclick="checkAnswer('card12', 5, 5)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card12-result"></div>
+  </div>
+  <div class="explanation" id="card12-expl">
+    <div class="label">해설</div>
+    <div class="text">㉡의 경우 부채비율이 증가하면 베타계수도 함께 상승해 자기자본비용도 높아진다. ㉣의 자기자본비용 계산을 위한 가중치 계산 시 주당장부가치는 보통주와 우선주가 동일하다. ㉤의 보통주 시가(market cap)는 ‘bpsⅹpbr×상장주식 수’를 통해 구할 수 있다. ㉠의 영업이익 변동성은 영업위험(business risk)과 관련된 것으로 자본구조와 상관이 없다. ㉢의 경우 채권의 시가는 시장에서 결정되는 유통(만기)수익률에 따라 변동하므로 장부가 기준과 동일할 수 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">13 / 107</div>
+
+<div class="card" id="card13">
+  <div class="card-header">
+    <span class="test-num">매경TEST 127번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">14.</div>
+    <div class="q-text">효율적 시장 가설과 배치되는 것으로 보이는 주식 수익률의 패턴을 시장의 이례현상(Anomalies)이라고 한다. 다음 중 그 예로 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card13', 1, 5)" data-num="1">① P/E 효과(P/E effect): P/E가 낮은 주식의 포트폴리오가 P/E가 높은 주식 포트폴리오 보다 평균수익률이 높은 현상</li>
+    <li onclick="checkAnswer('card13', 2, 5)" data-num="2">② 소기업 효과(Small firm effect): 시장가치가 작은 기업들에 대한 투자수익률이 초과수익률을 올리는 현상</li>
+    <li onclick="checkAnswer('card13', 3, 5)" data-num="3">③ 1월 효과(January effect): 1월 한 달 동안의 주식 수익률이 주식시장의 평균수익률을 초과하는 현상</li>
+    <li onclick="checkAnswer('card13', 4, 5)" data-num="4">④ 소외기업 효과(Neglected-firm effect): 덜 알려진 기업 주식에 대한 투자가 비정상수익률을 올리는 현상</li>
+    <li onclick="checkAnswer('card13', 5, 5)" data-num="5">⑤ 장부가치 대 시장가치 효과(Book-to-market ratio effect): 장부가치 대 시장가치의 비율이 낮은 주식에 투자하면 비정상수익률을 올리는 현상</li>
+    </ul>
+    <div class="answer-result" id="card13-result"></div>
+  </div>
+  <div class="explanation" id="card13-expl">
+    <div class="label">해설</div>
+    <div class="text">자기자본의 장부가치 대 시장가치 비율(Book-to-market ratio)이 높은 기업의 주가는상대적으로 저평가되어 있거나, 미래 수익률을 예측하는 능력이 있는 것처럼 보이기 때문이다.</div>
+  </div>
+</div>
+<div class="page-indicator">14 / 107</div>
+
+<div class="card" id="card14">
+  <div class="card-header">
+    <span class="test-num">매경TEST 128번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">15.</div>
+    <div class="q-text">A씨와 B씨는 모두 장미 1만 송이를 살 수 있는 옵션을 갖고 있다. 다음 각각의 상황에서 다른 모든 조건이 같다면 A씨가 B씨보다 유리한 경우를 모두 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:24.213959600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card14', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card14', 2, 5)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card14', 3, 5)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card14', 4, 5)" data-num="4">④ ㉠, ㉡, ㉣</li>
+    <li onclick="checkAnswer('card14', 5, 5)" data-num="5">⑤ ㉡, ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card14-result"></div>
+  </div>
+  <div class="explanation" id="card14-expl">
+    <div class="label">해설</div>
+    <div class="text">콜옵션의 가치는 현재가격, 옵션 행사가격, 가격의 변동성, 옵션 만기까지 남은 기간, 이자율 등에 따라 달라진다. 우선 만기까지 남은 기간이 길수록 옵션의 가치는 높아지고, 이자율이 높을수록 콜옵션 가치는 높아진다. 가장 중요한 변수는 가격의 변동성이다. 큰 폭으로 널뛰기하는 상품을 살 수 있는 권리는 그렇지 않은 상품을 살 수 있는 권리보다 가치가 더 나간다. 투자자들은 옵션가격에 반영된 변동성에 비해 실제 변동성이 더 클 것으로 분석되면 그 옵션을 사들인다.</div>
+  </div>
+</div>
+<div class="page-indicator">15 / 107</div>
+
+<div class="card" id="card15">
+  <div class="card-header">
+    <span class="test-num">매경TEST 133번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">16.</div>
+    <div class="q-text">다음은 최근 분사(Spin-off) 결정을 한 기업들에 대한 현황이다. 이를 보고 물음에 답하시오. 위 기업 중 ‘동부하이텍’의 사례에서 볼 수 있는 ‘물적 분할’에 대한 설명으로 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:25.684587700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card15', 1, 4)" data-num="1">① 존속회사의 자본과 부채를 결정 지분에 맞게 신규 회사가 승계하는 방식이다.</li>
+    <li onclick="checkAnswer('card15', 2, 4)" data-num="2">② 기존 주주는 기존 회사와 신규 회사에 있어서 각각의 주주가 될 수 있다.</li>
+    <li onclick="checkAnswer('card15', 3, 4)" data-num="3">③ 기존 법인의 자산을 결정 지분에 맞게 분할 비율대로 나눠 갖는 분사방식이다.</li>
+    <li onclick="checkAnswer('card15', 4, 4)" data-num="4">④ 기존 주주는 존속회사 지분만 갖고 존속회사가 100% 자회사를 두는 방식이다.</li>
+    <li onclick="checkAnswer('card15', 5, 4)" data-num="5">⑤ 기존 법인 주주가 존속회사와 신설 회사 지분을 종전 비율대로 똑같이 나눠 갖는 분사방식이다.</li>
+    </ul>
+    <div class="answer-result" id="card15-result"></div>
+  </div>
+  <div class="explanation" id="card15-expl">
+    <div class="label">해설</div>
+    <div class="text">물적 분할은 분리·신설된 회사의 주식을 모회사가 전부 소유하는 기업분할 방식을 말한다. 기존 회사가 분할될 사업부를 자회사 형태로 보유함으로써 자회사에 대한 지배권을 계속 유지한다.</div>
+  </div>
+</div>
+<div class="page-indicator">16 / 107</div>
+
+<div class="card" id="card16">
+  <div class="card-header">
+    <span class="test-num">매경TEST 137번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">17.</div>
+    <div class="q-text">다음의 설명을 읽고 키코(KIKO)와 관련한 수출기업들의 손익(Payoff) 그래프를 가장 올바르게 표현한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:26.928449300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card16', 1, 3)" data-num="1">① 그래프1</li>
+    <li onclick="checkAnswer('card16', 2, 3)" data-num="2">② 그래프2</li>
+    <li onclick="checkAnswer('card16', 3, 3)" data-num="3">③ 그래프3</li>
+    <li onclick="checkAnswer('card16', 4, 3)" data-num="4">④ 그래프4</li>
+    <li onclick="checkAnswer('card16', 5, 3)" data-num="5">⑤ 그래프5</li>
+    </ul>
+    <div class="answer-result" id="card16-result"></div>
+  </div>
+  <div class="explanation" id="card16-expl">
+    <div class="label">해설</div>
+    <div class="text">KIKO(Knock-In, Knock-Out)는 기업과 은행이 환율 상하단을 정해 놓고 그 범위 내에서 지정환율로 외화를 거래하는 상품을 말한다. 예를 들어, 한 수출기업이 환율 상하단 900~1,000원, 약정 환율 1,000원으로 1억 달러 키코 계약을 체결했을 때 환율이 상하단 범위 내인 910원이라면 달러당 90원씩 환차익을 누리게 된다. 반면, 환율이 900원 밑으로 내려가면(Knock-out) 계약은 자동으로 종료되고 업체는 환손실을 입는다. 반대로 환율이 상단보다 높은 1,050원이 됐을 때(Knock-in)는 달러당 50원씩 손해를 감수해야 한다. 결국 환율이 900~1,000원 사이에서 움직일 때만 손해를 보지 않는 구조다. 이를 가장 잘 표현한 그래프는 ③번으로 기업에 비해 은행이 최고 2배에 달하는 수익을 올리는 구조이기 때문에 기업의 손실부분은 수익부분과 2배 차이가 나야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">17 / 107</div>
+
+<div class="card" id="card17">
+  <div class="card-header">
+    <span class="test-num">매경TEST 138번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">18.</div>
+    <div class="q-text">다음에 제시된 자료를 이용한 A, B 각 기업에 대한 투자 설명으로 가장 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:27.272950300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card17', 1, 4)" data-num="1">① 일반적인 위험회피성향의 투자자는 A기업에 투자할 것이다.</li>
+    <li onclick="checkAnswer('card17', 2, 4)" data-num="2">② 기대수익률을 감안한 상대적 크기를 보면 B주식이 더 위험하다.</li>
+    <li onclick="checkAnswer('card17', 3, 4)" data-num="3">③ A기업보다 B기업에 투자하는 것이 수익률 측면에서 더 유리할 것이다.</li>
+    <li onclick="checkAnswer('card17', 4, 4)" data-num="4">④ 일반적으로 A기업보다 B기업에 투자하는 것이 투자 리스크(Risk)가 작다.</li>
+    <li onclick="checkAnswer('card17', 5, 4)" data-num="5">⑤ 확률분포를 보면 B기업보다 A기업의 주가가 경기변동에 상대적으로 안정적이라고 볼 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card17-result"></div>
+  </div>
+  <div class="explanation" id="card17-expl">
+    <div class="label">해설</div>
+    <div class="text">두 주식의 기대수익률은 각각 15%로 같다. 그러나 확률분포(표준편차)를 보면 A주식의 리스크가 B주식보다 더 큰 것을 알 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">18 / 107</div>
+
+<div class="card" id="card18">
+  <div class="card-header">
+    <span class="test-num">매경TEST 180번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">19.</div>
+    <div class="q-text">다음은 파생금융상품에 대한 설명이다. ㉠, ㉡, ㉢에 해당하는 용어로 가장 알맞게 짝지어진 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:36.890917900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card18', 1, 5)" data-num="1">① ㉠ 스왑 ㉡ 옵션 ㉢ 선물</li>
+    <li onclick="checkAnswer('card18', 2, 5)" data-num="2">② ㉠ 선물 ㉡ 스왑 ㉢ 옵션</li>
+    <li onclick="checkAnswer('card18', 3, 5)" data-num="3">③ ㉠ 옵션 ㉡ 스왑 ㉢ 선물</li>
+    <li onclick="checkAnswer('card18', 4, 5)" data-num="4">④ ㉠ 옵션 ㉡ 선물 ㉢ 스왑</li>
+    <li onclick="checkAnswer('card18', 5, 5)" data-num="5">⑤ ㉠ 선물 ㉡ 옵션 ㉢ 스왑</li>
+    </ul>
+    <div class="answer-result" id="card18-result"></div>
+  </div>
+  <div class="explanation" id="card18-expl">
+    <div class="label">해설</div>
+    <div class="text">㉠은 선물, ㉡은 옵션, ㉢은 스왑에 대한 설명이다.</div>
+  </div>
+</div>
+<div class="page-indicator">19 / 107</div>
+
+<div class="card" id="card19">
+  <div class="card-header">
+    <span class="test-num">매경TEST 212번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">20.</div>
+    <div class="q-text">다음은 순현재가치(NPV)에 대한 설명이다. 가장 잘못된 설명은 어느 것인가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card19', 1, 2)" data-num="1">① 투자비용과 현금흐름을 예측하고, 적당한 할인율을 사용하여 구한다.</li>
+    <li onclick="checkAnswer('card19', 2, 2)" data-num="2">② 기업이 해당 프로젝트에서 얻고자 하는 수익률이다.</li>
+    <li onclick="checkAnswer('card19', 3, 2)" data-num="3">③ 투자관련 의사결정을 내릴 때, 일반적으로 사용되는 방법이다.</li>
+    <li onclick="checkAnswer('card19', 4, 2)" data-num="4">④ 여러 개의 프로젝트 중 하나를 선택한다면, 가장 큰 NPV를 선택한다.</li>
+    <li onclick="checkAnswer('card19', 5, 2)" data-num="5">⑤ 한 개의 프로젝트일 경우, NPV가 0보다 크면 프로젝트를 채택해야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card19-result"></div>
+  </div>
+  <div class="explanation" id="card19-expl">
+    <div class="label">해설</div>
+    <div class="text">NPV는 Net Present Value의 약자로 순현재가치를 의미한다. 기업이 투자안의 경제성을 평가를 위해 사용하는 방법으로 IRR과 함께 널리 사용되고 있다. NPV는 투자안 각 연도에 발생하는 투자비용과 현금흐름을 적절한 할인율(보통 시장이자율)로 할인하여 현재가치를 구한다. 복수의 투자안에서 하나를 선택하는 경우에는 각각 구해진 NPV 중 가장 큰 NPV를 선택한다. 만약 한 개의 투자안일 경우, NPV가 0보다 크다면 채택하고 0보다 작은 경우에는 기각한다. 0보다 작은 경우에는 투자비용이 수익보다 더 크다는 것을 의미한다. NPV는 비율(%)이 아닌 값(가치)을 구하는 것이고, 수익률과 같이 비율을 구하고자 할 때는 IRR를 사용한다. *IRR(내부수익률): 어떤 투자안에 대해 사업기간 동안의 현금흐름을 현재가치로 환산하여 합한 값이 투자지출과 같아지도록 할인하는 이자율을 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">20 / 107</div>
+
+<div class="card" id="card20">
+  <div class="card-header">
+    <span class="test-num">매경TEST 218번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">21.</div>
+    <div class="q-text">다음은 무엇에 관한 설명인지 보기 중에 고르시오.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:42.337014400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card20', 1, 2)" data-num="1">① 코스닥</li>
+    <li onclick="checkAnswer('card20', 2, 2)" data-num="2">② 선물거래소</li>
+    <li onclick="checkAnswer('card20', 3, 2)" data-num="3">③ 경매시장</li>
+    <li onclick="checkAnswer('card20', 4, 2)" data-num="4">④ 나스닥</li>
+    <li onclick="checkAnswer('card20', 5, 2)" data-num="5">⑤ 펀드시장</li>
+    </ul>
+    <div class="answer-result" id="card20-result"></div>
+  </div>
+  <div class="explanation" id="card20-expl">
+    <div class="label">해설</div>
+    <div class="text">선물거래소는 가격변동으로 인한 위험을 관리하기 위하여 금리, 환율, 주가지수, 농산물, 귀금속 등에서 파생된 선물(先物)·옵션상품을 거래하는 기관으로서 선물시장을 개설하여 거래의 체결 및 결제를 공정하고 원활하게 하는 것을 목적으로 한다. 주요 기능은 한국 선물시장에 참여하는 국내외 투자자들에게 조직화된 시장과 안정적인 시스템을 제공하여 파생상품시장을 공정하고 투명하게 운영하는 것이다. 또한 시장 참여자들이 신뢰를 갖고 투자할 수 있도록 시장에 대한 감리활동과 정보제공 역할을 담당하고 있으며, 효율적인 시장기능을 극대화하기 위하여 청산기능도 동시에 수행한다.</div>
+  </div>
+</div>
+<div class="page-indicator">21 / 107</div>
+
+<div class="card" id="card21">
+  <div class="card-header">
+    <span class="test-num">매경TEST 221번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">22.</div>
+    <div class="q-text">A사는 경쟁사인 B사의 지분을 늘리며 적대적 인수·합병을 시도하고 있다. B사는 이를 대비해 회사정관에 적대적 M&amp;A에 의해서 경영진이 물러날 경우 ㉠ 거액의 퇴직금을 지급하는 조항을 명시하고 있다. 또한 B사와 ㉡ 우호적인 관계를 유지하고 있는 C사에 지분 일부를 매각하기로 결정했다. B사가 취하고 있는 M&amp;A 방어전략을 ㉠, ㉡ 순서대로 올바르게 나열한 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card21', 1, 5)" data-num="1">① ㉠ 포이즌 필 ㉡ 그린메일</li>
+    <li onclick="checkAnswer('card21', 2, 5)" data-num="2">② ㉠ 포이즌 필 ㉡ 백기사</li>
+    <li onclick="checkAnswer('card21', 3, 5)" data-num="3">③ ㉠ 포이즌 필 ㉡ 황금낙하산</li>
+    <li onclick="checkAnswer('card21', 4, 5)" data-num="4">④ ㉠ 황금낙하산 ㉡ 그린메일</li>
+    <li onclick="checkAnswer('card21', 5, 5)" data-num="5">⑤ ㉠ 황금낙하산 ㉡ 백기사</li>
+    </ul>
+    <div class="answer-result" id="card21-result"></div>
+  </div>
+  <div class="explanation" id="card21-expl">
+    <div class="label">해설</div>
+    <div class="text">적대적 M&amp;A의 대표적인 방어수단은 다음과 같다. •포이즌 필: 적대적 M&amp;A 시도가 있을 때 공격기업을 제외한 기존 주주들에게 저가로 신주를 매입할 수 있는 옵션부여 조항. •황금낙하산: 인수 시 피인수 기업 경영진에게 막대한 퇴직금을 지급하도록 하여 인수기업의 부담을 가중시키는 조항. •백기사: 공격대상기업의 기존 경영진에 우호적 역할을 수행하는 대주주를 일컬음. •자사주 취득: 자사주 취득을 통하여 유통주식 수를 감소시킴으로써 공격자의 주식확보를 방해하는 전략. •그린메일: 경영권을 담보로 보유주식을 시가보다 비싸게 되파는 행위로 기업사냥꾼들이 상장기업의 주식을 대량 매입한 뒤 경영진을 위협, 적대적인 인수·합병(M&amp;A)을 포기하는 대가로 자신들이 확보한 주식을 시가보다 훨씬 높은 값에 되사도록 강요하는 행위를 말한다.</div>
+  </div>
+</div>
+<div class="page-indicator">22 / 107</div>
+
+<div class="card" id="card22">
+  <div class="card-header">
+    <span class="test-num">매경TEST 228번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">23.</div>
+    <div class="q-text">위험회피적 투자자(Risk averter)가 택하는 투자방식으로 가장 어울리지 않는 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card22', 1, 2)" data-num="1">① 거래하던 물건을 매입한 후에 보험에 가입했다.</li>
+    <li onclick="checkAnswer('card22', 2, 2)" data-num="2">② 주식투자 종목을 당초 20개에서 5개로 줄였다.</li>
+    <li onclick="checkAnswer('card22', 3, 2)" data-num="3">③ 코스닥 주식을 팔아 국채와 은행 정기예금에 가입했다.</li>
+    <li onclick="checkAnswer('card22', 4, 2)" data-num="4">④ 농산물을 사기 전에 헤지를 하기 위해 선물거래를 했다.</li>
+    <li onclick="checkAnswer('card22', 5, 2)" data-num="5">⑤ 원화로만 갖고 있던 자산을 위안화와 달러화로 3등분했다.</li>
+    </ul>
+    <div class="answer-result" id="card22-result"></div>
+  </div>
+  <div class="explanation" id="card22-expl">
+    <div class="label">해설</div>
+    <div class="text">보험가입이나, 은행예금, 선물거래, 포트폴리오 상 분산은 위험회피적 투자자가 택할 수 있는 좋은 방법이다. 그러나 일반적으로 주식투자 종목을 20개에서 5개로 줄이는 것은 포트폴리오에 따른 분산효과가 줄어들기 때문에 위험회피적인 행동이라고 볼 수 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">23 / 107</div>
+
+<div class="card" id="card23">
+  <div class="card-header">
+    <span class="test-num">매경TEST 229번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">24.</div>
+    <div class="q-text">다음 중 &#39;선도거래&#39;와 &#39;선물거래&#39;에 대한 설명에 대해서 가장 올바르게 설명하고 있는 사람은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:43.018143300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card23', 1, 2)" data-num="1">① 철수: 선물거래는 조직화된 거래소가 없지만, 선도거래는 특정의 거래소시장을 통해서 거래가 이루어진다.</li>
+    <li onclick="checkAnswer('card23', 2, 2)" data-num="2">② 영희: 선도거래는 고객의 요구에 따라 상품의 조정이 가능하지만, 선물거래는 상품이 표준화되어 있다.</li>
+    <li onclick="checkAnswer('card23', 3, 2)" data-num="3">③ 병구: 선도거래는 결제이행을 청산기관이 보증하지만, 선물거래는 당사자들의 신용에 의하여 거래가 이루어진다.</li>
+    <li onclick="checkAnswer('card23', 4, 2)" data-num="4">④ 범수: 선도거래는 대부분이 만기이전에 반대매매가 이루어진다.</li>
+    <li onclick="checkAnswer('card23', 5, 2)" data-num="5">⑤ 가인: 선물거래는 거래 상대방과 합의 없이는 만기 이전에 결제가 불가능하다.</li>
+    </ul>
+    <div class="answer-result" id="card23-result"></div>
+  </div>
+  <div class="explanation" id="card23-expl">
+    <div class="label">해설</div>
+    <div class="text">해설이 제공되지 않은 문제입니다.</div>
+  </div>
+</div>
+<div class="page-indicator">24 / 107</div>
+
+<div class="card" id="card24">
+  <div class="card-header">
+    <span class="test-num">매경TEST 231번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">25.</div>
+    <div class="q-text">다음은 주주관계활동(IR)에 대한 설명이다. 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card24', 1, 5)" data-num="1">① 안정적이고 높은 주가를 유지시키는 데 효과적으로 활용될 수 있다.</li>
+    <li onclick="checkAnswer('card24', 2, 5)" data-num="2">② 현재 주주나 잠재투자자와 보다 밀접하고 우호적인 관계를 맺기 위해서 행해진다.</li>
+    <li onclick="checkAnswer('card24', 3, 5)" data-num="3">③ 기업의 재무 기능과 커뮤니케이션 기능을 결합한 형태로 적극적인 정보제공 활동이다.</li>
+    <li onclick="checkAnswer('card24', 4, 5)" data-num="4">④ 우호적인 주주기반을 확보함으로써 적대적 M&amp;A에 대한 위험을 줄일 수 있다.</li>
+    <li onclick="checkAnswer('card24', 5, 5)" data-num="5">⑤ 기업에 원활한 자금조달은 가능하나 자금조달비용을 높이는 단점이 있다.</li>
+    </ul>
+    <div class="answer-result" id="card24-result"></div>
+  </div>
+  <div class="explanation" id="card24-expl">
+    <div class="label">해설</div>
+    <div class="text">주주관계활동(Investor Relation)은 기업의 경영내용과 미래 전망에 대해 포괄적인 정보를 투자가들에게 제공하여 결과적으로 기업의 자금 조달을 원활하게 하는 활동을 말한다. 기업이 재무정보와 기업과 관련된 여러 정보들을 적극적으로 제공하는 형태로, 일반적으로 우호적인 주주기반을 확보하기 위해서 많이 활용된다. IR활동은 일반적인 채권발행보다는 주식발행을 통해서 원활한 자금조달은 물론 자금조달비용을 낮추는 장점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">25 / 107</div>
+
+<div class="card" id="card25">
+  <div class="card-header">
+    <span class="test-num">매경TEST 240번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">26.</div>
+    <div class="q-text">BSI지수가 110일 경우 이에 대하여 가장 옳은 해석을 하는 사람은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card25', 1, 3)" data-num="1">① 지훈: 기업들의 평균 자기자본비율이 부채대비 10% 더 큰 상태다.</li>
+    <li onclick="checkAnswer('card25', 2, 3)" data-num="2">② 상선: 기업의 당기 영업이익이 전기에 비해서 평균 10% 상승하였다.</li>
+    <li onclick="checkAnswer('card25', 3, 3)" data-num="3">③ 지숙: 향후 경기가 좋아질 것이라고 생각하는 기업인이 그렇지 않다고 생각하는 기업인보다 10% 많다.</li>
+    <li onclick="checkAnswer('card25', 4, 3)" data-num="4">④ 병구: 소득기준 하위 20%에 속하는 사람들의 소득이 상위 20%에 해당하는 사람들 소득의 10%에 불과하다.</li>
+    <li onclick="checkAnswer('card25', 5, 3)" data-num="5">⑤ 성실: 앞으로 생활형편이나 경기, 수입 등이 좋아질 것으로 보는 사람이 그 반대의 경우보다 10% 더 많다.</li>
+    </ul>
+    <div class="answer-result" id="card25-result"></div>
+  </div>
+  <div class="explanation" id="card25-expl">
+    <div class="label">해설</div>
+    <div class="text">BSI지수는 기업경기실사지수로서 경기동향에 대한 기업가들의 판단·예측·계획의 변화추이를 관찰하여 지수화한 지표다.</div>
+  </div>
+</div>
+<div class="page-indicator">26 / 107</div>
+
+<div class="card" id="card26">
+  <div class="card-header">
+    <span class="test-num">매경TEST 246번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">27.</div>
+    <div class="q-text">인덱스펀드(Index Fund)에 대한 설명 중 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card26', 1, 4)" data-num="1">① 개별펀드 간 성과의 편차가 크지 않다.</li>
+    <li onclick="checkAnswer('card26', 2, 4)" data-num="2">② 시장의 전 종목을 사는 효과와 똑같다.</li>
+    <li onclick="checkAnswer('card26', 3, 4)" data-num="3">③ 초과수익은 기본적으로 차익거래를 통해서 추구한다.</li>
+    <li onclick="checkAnswer('card26', 4, 4)" data-num="4">④ 액티브 펀드에 비해 신탁보수가 높다는 단점이 있다.</li>
+    <li onclick="checkAnswer('card26', 5, 4)" data-num="5">⑤ 펀드의 수익률이 기준지수(벤치마크)의 수익률과 동일하거나 비슷하게 움직인다.</li>
+    </ul>
+    <div class="answer-result" id="card26-result"></div>
+  </div>
+  <div class="explanation" id="card26-expl">
+    <div class="label">해설</div>
+    <div class="text">인덱스 펀드는 지수에 투자하는 펀드로 지수에 편입된 종목을 그대로 따르면서 지수의 움직임에 맞춰 수익률을 제공한다. 예를 들어 지수가 A와 B기업에 주가를 50%씩 반영해 만들었다고 한다면, 이 지수에 연계된 인덱스 펀드에 10만 원을 투자한 투자자는 2개 종목에 각각 5만 원씩 주식을 산 것이 된다. 단, 실제 운용에서는 지수 내 모든 종목을 담기보다는 일부만 편입할 때가 많다. 인덱스 펀드는 지수 내 종목을 단순히 담는 것이다 보니 운용 비용이 상대적으로 적게 들어 액티브 펀드에 비해 수수료율이 낮다. 한편, 다양한 종목에 분산 투자하기 때문에 위험은 낮고 보수는 적어 장기 투자에 적합하다. *액티브 펀드(Active Fund): 적극적이고 과감한 종목 선정과 운영방식을 통해 시장 초과 수익률을 추구하는 펀드를 말한다. 통상적으로 높은 판매수수료·보수·거래비용과 펀드 간 큰 수익률 격차를 특징으로 하며, 펀드매니저는 시장 예측을 통해 탄력적으로 자산을 배분하고, 좋은 종목 및 매매시점을 찾아 적극적으로 움직인다.</div>
+  </div>
+</div>
+<div class="page-indicator">27 / 107</div>
+
+<div class="card" id="card27">
+  <div class="card-header">
+    <span class="test-num">매경TEST 258번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">28.</div>
+    <div class="q-text">다음을 읽고 &#39;리얼옵션&#39; 기법에 대한 설명 중 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:45.959355800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card27', 1, 3)" data-num="1">① 본격적인 인수에 나서기보다 지분출자나 전략적 제휴를 우선적으로 실시한다.</li>
+    <li onclick="checkAnswer('card27', 2, 3)" data-num="2">② A전자는 DVD 이후 산업표준에 대해서 블루레이와 HD-DVD에 소규모 투자를 하였다.</li>
+    <li onclick="checkAnswer('card27', 3, 3)" data-num="3">③ 투자결정을 할 때 여러 대안 중 가장 높은 수익률을 올릴 수 있는 방안을 선택하여 집중한다.</li>
+    <li onclick="checkAnswer('card27', 4, 3)" data-num="4">④ 여러 기술적 대안에 조금씩 관심을 가지면서 시장흐름에 뒤처지지 않도록 한다.</li>
+    <li onclick="checkAnswer('card27', 5, 3)" data-num="5">⑤ 기업은 불확실성이 줄어들면 대규모 투자를 단행한다.</li>
+    </ul>
+    <div class="answer-result" id="card27-result"></div>
+  </div>
+  <div class="explanation" id="card27-expl">
+    <div class="label">해설</div>
+    <div class="text">리얼옵션 전략은 불확실성이 높은 상황에서 하나의 대안을 선택해서 투자하는 것이 아니라 복수의 대안에 대해 소규모 투자를 하는 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">28 / 107</div>
+
+<div class="card" id="card28">
+  <div class="card-header">
+    <span class="test-num">매경TEST 259번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">29.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 다음의 보기 중 ㉠ 에 맞는 용어는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:46.221487100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card28', 1, 4)" data-num="1">① 스왑</li>
+    <li onclick="checkAnswer('card28', 2, 4)" data-num="2">② 조건부가격청구권(CVR)</li>
+    <li onclick="checkAnswer('card28', 3, 4)" data-num="3">③ 콜백옵션</li>
+    <li onclick="checkAnswer('card28', 4, 4)" data-num="4">④ 풋백옵션</li>
+    <li onclick="checkAnswer('card28', 5, 4)" data-num="5">⑤ 차입매수(LBO)</li>
+    </ul>
+    <div class="answer-result" id="card28-result"></div>
+  </div>
+  <div class="explanation" id="card28-expl">
+    <div class="label">해설</div>
+    <div class="text">풋백옵션은 기업의 인수·합병 계약에서 기업 인수 후 추가부실 발생 시 손실보전을 해준다는 계약을 말한다. 주식이나 선물환 등 파생금융상품에서 일반적으로 사용되는 용어인 풋옵션을 기업의 인수·합병에 적용한 것이다. 풋옵션이란 일정한 실물 또는 금융자산을 약정된 기일이나 가격에 팔 수 있는 권리를 뜻한다. 인수시점에서 자산의 가치를 정확하게 산출하기 어렵거나 추후 자산가치의 하락이 예상될 경우 풋백옵션 계약을한다. 금호그룹의 대우건설 인수와 관련된 내용으로 금호그룹은 대우건설 인수 시 맺은 ‘풋백옵션’으로 그룹 전체가 구조조정에 들어가는 위기를 겪었다.</div>
+  </div>
+</div>
+<div class="page-indicator">29 / 107</div>
+
+<div class="card" id="card29">
+  <div class="card-header">
+    <span class="test-num">매경TEST 260번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">30.</div>
+    <div class="q-text">다음을 읽고 물음에 답하시오. 위 ㉠ 계약을 설명한 것으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:46.453954" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card29', 1, 5)" data-num="1">① 인수 기업이 인수·합병(M&amp;A) 자금을 끌어들이기 위해 재무적 투자자에게 주는 일종의 ‘당근’이다.</li>
+    <li onclick="checkAnswer('card29', 2, 5)" data-num="2">② 피인수 기업 주가가 일정 수준을 밑돌 경우 주식을 정해진 가격에 되사주기로 한 금융계약이다.</li>
+    <li onclick="checkAnswer('card29', 3, 5)" data-num="3">③ 피인수 기업 주가가 상승하면 인수 기업은 계약이행 부담이 사라진다.</li>
+    <li onclick="checkAnswer('card29', 4, 5)" data-num="4">④ 피인수 기업 주가가 하락하면 인수 기업은 계약 이행을 위한 책임이 발생한다.</li>
+    <li onclick="checkAnswer('card29', 5, 5)" data-num="5">⑤ 재무적 투자자는 원리금 회수보다 경영권 행사나 주식 시세차익에 관심을 갖는다.</li>
+    </ul>
+    <div class="answer-result" id="card29-result"></div>
+  </div>
+  <div class="explanation" id="card29-expl">
+    <div class="label">해설</div>
+    <div class="text">풋백옵션 투자자는 경영권보다는 원리금 회수에 관심을 더 많이 갖는다.</div>
+  </div>
+</div>
+<div class="page-indicator">30 / 107</div>
+
+<div class="card" id="card30">
+  <div class="card-header">
+    <span class="test-num">매경TEST 266번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">31.</div>
+    <div class="q-text">금융 분야에서 사용되는 &#39;스트레스 테스트(Stress test)&#39;에 대한 설명 가운데 가장 옳지 않은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card30', 1, 4)" data-num="1">① 예외적이지만 일어날 가능성이 있는 시나리오를 가정하여 금융시스템이 받게 되는 잠재적 손실을 측정하고 재무 건전성을 평가하는 것이다.</li>
+    <li onclick="checkAnswer('card30', 2, 4)" data-num="2">② 과거의 위기상황이나 가상의 상황을 설정하여 포트폴리오의 가치변화를 평가하는 &#39;시나리오 분석&#39;이 사용된다.</li>
+    <li onclick="checkAnswer('card30', 3, 4)" data-num="3">③ 금리나 환율 등 하나의 리스크 요인을 일정한 수준으로 변화시켜 포트폴리오의 가치변화를 평가하는 ‘민감도 테스트’가 동원된다.</li>
+    <li onclick="checkAnswer('card30', 4, 4)" data-num="4">④ 경제상황이 호전될 경우에 은행들의 수익성 개선 정도를 측정하기 위해 활용된다.</li>
+    <li onclick="checkAnswer('card30', 5, 4)" data-num="5">⑤ 개별 은행들의 자본확충 필요액을 파악하거나 은행산업에 대한 감독을 강화해 금융시장의 불안을 해소하는 것이 테스트의 주된 목적이다.</li>
+    </ul>
+    <div class="answer-result" id="card30-result"></div>
+  </div>
+  <div class="explanation" id="card30-expl">
+    <div class="label">해설</div>
+    <div class="text">‘스트레스 테스트’는 1990년대에 대형 투자은행들이 경제상황이 극도로 악화될 경우에 직면하게 될 영업중단의 위험을 측정하기 위해 활용한 것이 시초라고 알려져 있다. ‘시나리오 분석’이나 ‘민감도 테스트’를 통해 자산과 부채 등 재무상태를 정확히 측정하고 위험을 효율적으로 관리해 자기자본과 유동성 계획을 수립하는 데 도움이 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">31 / 107</div>
+
+<div class="card" id="card31">
+  <div class="card-header">
+    <span class="test-num">매경TEST 272번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">32.</div>
+    <div class="q-text">다음은 자동차부품업체인 A기업의 재무자료다. A기업의 주가수익비율(PER)과 이를 감안한 적정주가를 올바르게 짝지은 것은? (A) PER (B) 적정주가</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:48.308222800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card31', 1, 3)" data-num="1">① (A) 10 (B) 4만 원</li>
+    <li onclick="checkAnswer('card31', 2, 3)" data-num="2">② (A) 12 (B) 5만 원</li>
+    <li onclick="checkAnswer('card31', 3, 3)" data-num="3">③ (A) 15 (B) 6만 원</li>
+    <li onclick="checkAnswer('card31', 4, 3)" data-num="4">④ (A) 18 (B) 7만 원</li>
+    <li onclick="checkAnswer('card31', 5, 3)" data-num="5">⑤ (A) 20 (B) 8만 원</li>
+    </ul>
+    <div class="answer-result" id="card31-result"></div>
+  </div>
+  <div class="explanation" id="card31-expl">
+    <div class="label">해설</div>
+    <div class="text">PER(주가수익비율)은 특정 주식의 주당시가를 주당이익(EPS)으로 나눈 수치로, 주가가 1주당 수익의 몇 배가 되는지를 나타낸다. 따라서 A기업의 EPS는 300만 원/1,000주=3,000원, A기업의 PER은 4만 5,000원/3,000원=15배, A기업의 적정주가는 3,000원×20=6만 원.</div>
+  </div>
+</div>
+<div class="page-indicator">32 / 107</div>
+
+<div class="card" id="card32">
+  <div class="card-header">
+    <span class="test-num">매경TEST 278번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">33.</div>
+    <div class="q-text">다음은 A기업의 재무자료다. 적정주가를 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:49.909447" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card32', 1, 5)" data-num="1">① 1,000원</li>
+    <li onclick="checkAnswer('card32', 2, 5)" data-num="2">② 5,000원</li>
+    <li onclick="checkAnswer('card32', 3, 5)" data-num="3">③ 1만 원</li>
+    <li onclick="checkAnswer('card32', 4, 5)" data-num="4">④ 5만 원</li>
+    <li onclick="checkAnswer('card32', 5, 5)" data-num="5">⑤ 10만 원</li>
+    </ul>
+    <div class="answer-result" id="card32-result"></div>
+  </div>
+  <div class="explanation" id="card32-expl">
+    <div class="label">해설</div>
+    <div class="text">•적정주가=주당순이익(EPS)×주가수익비율(PER) •주당순이익(EPS)=1,000만 원/1,000주=1만 원 •적정주가=주당순이익(EPS)×PER=1만 원×10=10만 원</div>
+  </div>
+</div>
+<div class="page-indicator">33 / 107</div>
+
+<div class="card" id="card33">
+  <div class="card-header">
+    <span class="test-num">매경TEST 285번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">34.</div>
+    <div class="q-text">최근 이슈가 되고 있는 기업인수목적회사(SPAC)에 대한 올바른 내용을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:50.725271600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card33', 1, 2)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card33', 2, 2)" data-num="2">② ㉡, ㉢</li>
+    <li onclick="checkAnswer('card33', 3, 2)" data-num="3">③ ㉡, ㉤</li>
+    <li onclick="checkAnswer('card33', 4, 2)" data-num="4">④ ㉠, ㉢, ㉣</li>
+    <li onclick="checkAnswer('card33', 5, 2)" data-num="5">⑤ ㉡, ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card33-result"></div>
+  </div>
+  <div class="explanation" id="card33-expl">
+    <div class="label">해설</div>
+    <div class="text">기업인수목적회사(Special Purpose Acquisition Company, SPAC)는 기업인수를 유일한 목적으로하여 투자자로부터 일정 규모이상의 자금을 공모방식으로 모집·설립한 일종의 페이퍼 컴퍼니를 말한다. 경영진이 대상기업을 발굴하면, 주주가 기업인수 여부를 결정하는 구조를 가지고 있고, 투자대상은 우량비상장기업이다. 합병 실패 시에도 원금수준의 투자자금을 회수할 수 있다는 장점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">34 / 107</div>
+
+<div class="card" id="card34">
+  <div class="card-header">
+    <span class="test-num">매경TEST 287번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">35.</div>
+    <div class="q-text">부채를 자본으로 나눈 부채비율이 150%인 기업에서, 자기자본비용과 타인자본비용이,각각 12%와 10%라면 기업 전체가 부담하는 자본비용은? (단, 세금효과는 무시한다.)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card34', 1, 3)" data-num="1">① 5.4%</li>
+    <li onclick="checkAnswer('card34', 2, 3)" data-num="2">② 10.2%</li>
+    <li onclick="checkAnswer('card34', 3, 3)" data-num="3">③ 10.8%</li>
+    <li onclick="checkAnswer('card34', 4, 3)" data-num="4">④ 11.2%</li>
+    <li onclick="checkAnswer('card34', 5, 3)" data-num="5">⑤ 12.0%</li>
+    </ul>
+    <div class="answer-result" id="card34-result"></div>
+  </div>
+  <div class="explanation" id="card34-expl">
+    <div class="label">해설</div>
+    <div class="text">자본비용은 기업이 조달운용하고 있는 자본과 관련해서 부담하게 되는 비용으로 조달원천에서 보면 자기자본비용과 타인자본비용으로 분류된다. 타인자본비용은 차입금에 대한 이자, 사채이자 등이며 자기자본비용은 주주에 대한 배당에서 나타난다. 자본비용은 기업이 외부투자가나 채권자에게 지급하는 비용 외에 자본을 보다 유리하게 운영했을 경우에 기대되는 이익, 즉 기회비용으로 측정되는 경우도 있다. 자본비용을 구해보면 이 기업의 경우 부채비율이 150%는 부채와 자본이 각각 60%·40%의 비율임을 알 수 있다. 기업 전체의 자본비용은 다음 식과 같다. (40%×12%)+(60%×10%)=10.8%</div>
+  </div>
+</div>
+<div class="page-indicator">35 / 107</div>
+
+<div class="card" id="card35">
+  <div class="card-header">
+    <span class="test-num">매경TEST 300번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">36.</div>
+    <div class="q-text">효율적 시장 가설을 따르고, 다른 모든 조건들이 일정하다면, 보기와 같이 실제 순수익 변화가 확인된 시점의 주식시장에서 A기업의 주식가격의 변화로 가장 적절한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:53.502783700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card35', 1, 1)" data-num="1">① A기업 주식 가격이 하락한다.</li>
+    <li onclick="checkAnswer('card35', 2, 1)" data-num="2">② A기업 주식 가격이 상승한다.</li>
+    <li onclick="checkAnswer('card35', 3, 1)" data-num="3">③ A기업 주식 가격은 변화하지 않는다.</li>
+    <li onclick="checkAnswer('card35', 4, 1)" data-num="4">④ A기업과 경쟁 관계에 있는 B기업 주식 가격이 하락한다.</li>
+    <li onclick="checkAnswer('card35', 5, 1)" data-num="5">⑤ 실적 발표 직후에는 A기업 주식 가격이 하락하다가 일정 시간이 흐른 후에 다시 상승한다.</li>
+    </ul>
+    <div class="answer-result" id="card35-result"></div>
+  </div>
+  <div class="explanation" id="card35-expl">
+    <div class="label">해설</div>
+    <div class="text">효율적 시장 가설에 따르면 어떤 자산의 가격은 가능한 한 모든 정보를 동원한 최선의 예측과 동일한 수준에서 결정되고, 형성된 가격은 새로운 정보가 추가될 때 즉각적으로 추가된 정보를 반영해서 변화한다. 문제에서 A기업이 2009년 5월 말에 개최한 기업설명회에서 2분기에 25%의 순수익 증가가 예측된다고 발표했기 때문에 5월 말 A기업 주식가격은 25% 순수익 증가가 반영돼 형성된다. 하지만 실제 확인된 순수익 증가가 20%였다면, 이미 주식가격에 반영돼 있는 25% 순수익 증가에 미치지 못하기 때문에 실적 발표 이후 A기업 주식가격은 하락하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">36 / 107</div>
+
+<div class="card" id="card36">
+  <div class="card-header">
+    <span class="test-num">매경TEST 309번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">37.</div>
+    <div class="q-text">다음과 같은 상황에서 김 대리가 A사에서 계속 일하기 위한 최소한의 연봉은? 단, 창업 시 따르는 위험은 없으며, 김 대리는 위험중립자다.</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:11:55.754057900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card36', 1, 3)" data-num="1">① 8,500만 원</li>
+    <li onclick="checkAnswer('card36', 2, 3)" data-num="2">② 7,500만 원</li>
+    <li onclick="checkAnswer('card36', 3, 3)" data-num="3">③ 6,500만 원</li>
+    <li onclick="checkAnswer('card36', 4, 3)" data-num="4">④ 5,500만 원</li>
+    <li onclick="checkAnswer('card36', 5, 3)" data-num="5">⑤ 4,500만 원</li>
+    </ul>
+    <div class="answer-result" id="card36-result"></div>
+  </div>
+  <div class="explanation" id="card36-expl">
+    <div class="label">해설</div>
+    <div class="text">김 대리는 새로 벤처기업 전문 컨설팅사무소를 개업할 때 얻게 되는 이윤(기대이윤)만큼 연봉을 받아야 A사에서 계속 일할 것이다. 기대이윤을 계산하면, ‘기대 매출액-건물 임대료-연간 인건비-연간 관리비-기타 비용-보증금의 이자부담액’으로, ‘2억 원-5,000만 원-1,000만 원-4,000만 원-3,000만 원-500만 원=6,500만원’이다. 김 대리의 받아야 할 최소한의 연봉은 6,500만 원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">37 / 107</div>
+
+<div class="card" id="card37">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1115번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">38.</div>
+    <div class="q-text">아래 표는 A회사와 B회사의 현재 기업가치다. A회사가 B회사를 합병한 후의 회사를 AB 회사라고 할 때 AB회사의 가치는 700억 원이 될 것으로 예상된다. 합병 대상 기업인 B회사가 150억 원의 인수 가격을 요구했을 때 합병 NPV를 구하면? (단, 두 회사는 모두 부채가 없는 기업이다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:18.778512500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card37', 1, 3)" data-num="1">① 30억 원</li>
+    <li onclick="checkAnswer('card37', 2, 3)" data-num="2">② 40억 원</li>
+    <li onclick="checkAnswer('card37', 3, 3)" data-num="3">③ 50억 원</li>
+    <li onclick="checkAnswer('card37', 4, 3)" data-num="4">④ 70억 원</li>
+    <li onclick="checkAnswer('card37', 5, 3)" data-num="5">⑤ 100억 원</li>
+    </ul>
+    <div class="answer-result" id="card37-result"></div>
+  </div>
+  <div class="explanation" id="card37-expl">
+    <div class="label">해설</div>
+    <div class="text">합병의 NPV(순현재가치)는 합병 후의 기업가치에서 합병 전의 기업가치를 차감한 것이다. 합병의 NPV = 합병 후의 기업가치 – 합병 전의 기업가치 = (AB회사의 기업가치 – 인수비용) – A회사의 기업가치 = (700억 원 – 150억 원) – 500억 원 = 50억 원 NPV〉0이므로 두 회사는 합병을 할 것이며 합병의 NPV는 50억 원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">38 / 107</div>
+
+<div class="card" id="card38">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1116번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">39.</div>
+    <div class="q-text">아래 표는 각 주식의 베타(Beta)를 나타낸 것이다. 이에 대한 올바른 분석은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:18.969115600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card38', 1, 5)" data-num="1">① 주식 A는 KOSPI 지수 변화에 대해 둔감하게 반응하는 경기둔감주이다.</li>
+    <li onclick="checkAnswer('card38', 2, 5)" data-num="2">② KOSPI 지수가 하락할 것으로 예상되면 주식 A에 투자하는 것이 가장 유리하다.</li>
+    <li onclick="checkAnswer('card38', 3, 5)" data-num="3">③ 주식 B는 KOSPI 지수 변화에 대해 가장 민감하게 반응한다.</li>
+    <li onclick="checkAnswer('card38', 4, 5)" data-num="4">④ 주식 B와 주식 D에 자금의 절반씩을 투자하면 베타계수는 0.5보다 작아진다.</li>
+    <li onclick="checkAnswer('card38', 5, 5)" data-num="5">⑤ 주식 C는 KOSPI 지수의 등락여부와 상관없이 변동한다.</li>
+    </ul>
+    <div class="answer-result" id="card38-result"></div>
+  </div>
+  <div class="explanation" id="card38-expl">
+    <div class="label">해설</div>
+    <div class="text">주식 베타란 주식의 수익률이 시장수익률 변동에 대해 어느 정도 민감하게 반응하는지를 나타내는 지표로 위험을 의미한다. 베타가 마이너스인 경우 시장수익률과 반대로 움직인다. 베타가 0인 경우는 시장과 개별 주식의 상관계수가 0인 경우를 의미한다. 시장수익률에 가장 민감하게 반응하는 주식은 베타계수가 가장 큰 주식인 주식 A다. 포트폴리오를 구성하는 경우 베타계수는 투자 재원의 조달 비중에 따라 가중평균한 개념이다.</div>
+  </div>
+</div>
+<div class="page-indicator">39 / 107</div>
+
+<div class="card" id="card39">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1117번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">40.</div>
+    <div class="q-text">A기업의 주식은 현재 코스닥 시장에서 1,000원에 거래된다. B기업의 주식은 코스피 시장 에서 10,000원에 거래되고 있다. 만약 내년 경기 상황과 각 경제 상황에 대한 A, B의 주가 전망치가 다음과 같을 때 A, B기업의 기대수익률은? (단, 배당은 없다고 가정한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:19.157559600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card39', 1, 1)" data-num="1">① A기업 : 5%, B기업 : –5%</li>
+    <li onclick="checkAnswer('card39', 2, 1)" data-num="2">② A기업 : 5%, B기업 : –10%</li>
+    <li onclick="checkAnswer('card39', 3, 1)" data-num="3">③ A기업 : 10%, B기업 : –10%</li>
+    <li onclick="checkAnswer('card39', 4, 1)" data-num="4">④ A기업 : 10%, B기업 : –5%</li>
+    <li onclick="checkAnswer('card39', 5, 1)" data-num="5">⑤ A기업 : 20%, B기업 : –20%</li>
+    </ul>
+    <div class="answer-result" id="card39-result"></div>
+  </div>
+  <div class="explanation" id="card39-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업 주식의 기대수익률 E(A) = (0.5 X 1,200) + (0.5 X 900) =1,050원으로 현재 주가 대비 기대수익률은 5%에 해당한다. B기업 주식의 기대수익률은 E(B) = (0.5 X 11,000) + (0.5 X 8,000) = 9,500원으로 현재 주가 대비 기대수익률은 –5%에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">40 / 107</div>
+
+<div class="card" id="card40">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1118번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">41.</div>
+    <div class="q-text">아래 사례에서 설명하고 있는 개념은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:19.355741800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card40', 1, 4)" data-num="1">① 스왑(Swap)</li>
+    <li onclick="checkAnswer('card40', 2, 4)" data-num="2">② 콜옵션(Call Option)</li>
+    <li onclick="checkAnswer('card40', 3, 4)" data-num="3">③ 풋옵션(Put Option)</li>
+    <li onclick="checkAnswer('card40', 4, 4)" data-num="4">④ 공매도(Short Selling)</li>
+    <li onclick="checkAnswer('card40', 5, 4)" data-num="5">⑤ 풋백옵션(Put Back Option)</li>
+    </ul>
+    <div class="answer-result" id="card40-result"></div>
+  </div>
+  <div class="explanation" id="card40-expl">
+    <div class="label">해설</div>
+    <div class="text">스왑(Swap)이란 거래 당사자가 보유하고 있는 지급수단과 거래 상대방이 보유하고 있는 지급수단을 교환하는 금융 계약을 말한다. 콜옵션(Call Option)은 정해진 가격으로 특정 기초자산을 만기일이나 만기일 이전에 살 수 있는 권리가 부여된 옵션을 말하며, 팔 수 있는 권리가 부여된 옵션을 풋옵션(Put Option)이라고 한다. 또한, 공매도(Short Selling)는 해당 주식이나 채권을 보유하지 않은 상태에서 매도 주문을 내는 기법으로 주로 초단기 매매 차익을 노리는 데 사용된다. 풋백옵션(Put Back Option)은 기업의 인수합병 계약에서 기업 인수 후 추가 부실 발생 시 손실보전을 해준다는 계약이다.</div>
+  </div>
+</div>
+<div class="page-indicator">41 / 107</div>
+
+<div class="card" id="card41">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1119번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">42.</div>
+    <div class="q-text">다음 중 선도거래와 선물거래에 대한 올바른 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card41', 1, 3)" data-num="1">① 선도거래는 증거금과 일일정산제도가 있다.</li>
+    <li onclick="checkAnswer('card41', 2, 3)" data-num="2">② 선물거래는 계약당사자 간 1:1 합의로 거래가 가능하다.</li>
+    <li onclick="checkAnswer('card41', 3, 3)" data-num="3">③ 선물거래는 특정의 거래소시장을 통해서 거래가 이루어진다.</li>
+    <li onclick="checkAnswer('card41', 4, 3)" data-num="4">④ 선도거래는 선물거래와 달리 결제이행을 청산기관이 보증한다.</li>
+    <li onclick="checkAnswer('card41', 5, 3)" data-num="5">⑤ 선도거래는 만기이전에 반대매매를 통해 중도 청산이 가능하다.</li>
+    </ul>
+    <div class="answer-result" id="card41-result"></div>
+  </div>
+  <div class="explanation" id="card41-expl">
+    <div class="label">해설</div>
+    <div class="text">선도거래는 조직화된 거래소가 없고 계약 당사자 간 1:1합의로 거래가 가능하다. 계약 이행의 보증을 해주는 청산소가 없으며 계약의 이행은 쌍방의 신용도에 좌우된다. 또한 표준화된 계약조건이 없으며 거래 상대방과 합의 없이는 만기 이전에 결제가 불가능하며 증거금과 일일정산제도가 없다. 반면 선물거래는 조직화된 거래소가 있으며 다수가 경쟁호가 방식으로 가격을 결정한다. 선도거래와 달 청산소가 있으며 대상의 품질, 수량, 인도 시점 등 표준화된 계약조건이 존재한다. 만기 전에 반대매매를 통해 중도 청산이 가능하며 계약이행의 보증을 위해 증거금과 일일정산제도가 존재한다.</div>
+  </div>
+</div>
+<div class="page-indicator">42 / 107</div>
+
+<div class="card" id="card42">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1120번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">43.</div>
+    <div class="q-text">현재 주식시장 종합주가지수(시장포트폴리오)의 기대수익률이 15%이고, 국고채 수익률이 5%라고 할 때, A주식의 수익률이 20%일 것을 기대하고 있고, 이 주식의 베타는 2.0이라고 한다. 자본자산가격결정(CAPM)모형에 의하면 A주식은 시장균형 포트폴리오보다 어떠한가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card42', 1, 3)" data-num="1">① 안전함</li>
+    <li onclick="checkAnswer('card42', 2, 3)" data-num="2">② 저평가</li>
+    <li onclick="checkAnswer('card42', 3, 3)" data-num="3">③ 고평가</li>
+    <li onclick="checkAnswer('card42', 4, 3)" data-num="4">④ 적정 평가</li>
+    <li onclick="checkAnswer('card42', 5, 3)" data-num="5">⑤ 비교 불가</li>
+    </ul>
+    <div class="answer-result" id="card42-result"></div>
+  </div>
+  <div class="explanation" id="card42-expl">
+    <div class="label">해설</div>
+    <div class="text">CAPM은 E(Ri)=Rf+βi[E(Rm) – Rf]이므로 시장이 균형이라면 E(Ri)=0.05+2(0.15–0.05)=25%여야 한다. 그런데 A주식의 기대수익률은 20%에 불과하므로 가격 면에서는 비싼 상태다. 따라서 고평가되어 있다. 가격과 수익률은 역의 관계에 있기 때문에, 균형 대비 수익률이 낮다는 것은 가격이 비싸다는 것을 의미한다. 따라서 지금 A주식을 사면 높은 가격에 사는 것이니 향후 기대수익률이 낮다는 것을 의미한다. 그래서 A주식은 지금 고평가(과대평가)되어 있다고 할 수 있다. 반대로 균형 대비 기대수익률이 높다면 가격이 싸다는 얘기고, 따라서 저평가된 주식라고 할 수 있다. 투자를 고려하고 있는 투자자 입장에서는 당연히 저평가된 주식을 선호한다.</div>
+  </div>
+</div>
+<div class="page-indicator">43 / 107</div>
+
+<div class="card" id="card43">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1121번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">44.</div>
+    <div class="q-text">포트폴리오 위험은 분산투자를 함으로써 제거할 수 있는 비체계적 위험과 분산투자를 하더라도 제거할 수 없는 체계적 위험으로 나눌 수 있다. 각 위험의 종류를 올바르게 짝지은 것을 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:19.562893400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card43', 1, 2)" data-num="1">① A 경기침체, B 환율 변동</li>
+    <li onclick="checkAnswer('card43', 2, 2)" data-num="2">② A 제품 리콜, B 인플레이션</li>
+    <li onclick="checkAnswer('card43', 3, 2)" data-num="3">③ A 이자율 변동, B 경영진 배임</li>
+    <li onclick="checkAnswer('card43', 4, 2)" data-num="4">④ A 인플레이션, B 특허권 소송</li>
+    <li onclick="checkAnswer('card43', 5, 2)" data-num="5">⑤ A 노사 분규, B 매출 감소</li>
+    </ul>
+    <div class="answer-result" id="card43-result"></div>
+  </div>
+  <div class="explanation" id="card43-expl">
+    <div class="label">해설</div>
+    <div class="text">A는 비체계적 위험, B는 체계적 위험이다. 비체계적 위험은 기업 특유의 위험으로 포트폴리오로 제거가 가능한 위험이다. 대표적으로 제품 리콜, 노사분규, 경영진 배임 횡령, 법적 소송, 매출 감소가 있다. 체계적 위험은 시장 위험으로 포트폴리오로 분산이 불가능하다. 대표적으로는 환율 변동, 인플레이션, 경기침체, 이자율 변동 등이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">44 / 107</div>
+
+<div class="card" id="card44">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1122번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">45.</div>
+    <div class="q-text">순자산부채비율이 150%인 기업에서, 자기자본비용과 타인자본비용이 각각 12%와 10%라면 기업 전체가 부담하는 자본비용은? (단, 세금효과는 무시한다.)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card44', 1, 3)" data-num="1">① 5.4%</li>
+    <li onclick="checkAnswer('card44', 2, 3)" data-num="2">② 10.2%</li>
+    <li onclick="checkAnswer('card44', 3, 3)" data-num="3">③ 10.8%</li>
+    <li onclick="checkAnswer('card44', 4, 3)" data-num="4">④ 11.2%</li>
+    <li onclick="checkAnswer('card44', 5, 3)" data-num="5">⑤ 12.0%</li>
+    </ul>
+    <div class="answer-result" id="card44-result"></div>
+  </div>
+  <div class="explanation" id="card44-expl">
+    <div class="label">해설</div>
+    <div class="text">자본비용은 기업이 조달 운용하는 자본에 부담하는 비용으로 자기자본비용과 타인자본비용으로 분류된다. 타인자본비용은 차입금에 대한 이자, 사채 이자 등이며 자기자본비용은 주주의 요구수익률에서 나타난다. 자본비용은 기업이 외부투자가나 채권자에게 지급하는 비용 외에 자본을 보다 유리하게 운영했을 경우에 기대되는 이익으로도 본다. 자본비용을 구해보면 부채비율이 150%는 부채와 자본의 비중이 각각 60%, 40%의 비율임을 알 수 있다. 기업 전체의 자본비용은 (40% × 12%) + (60% × 10%) = 10.8%에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">45 / 107</div>
+
+<div class="card" id="card45">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1123번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">46.</div>
+    <div class="q-text">A기업은 (가)와 (나) 지점을 운영하고 있다. 각 지점의 최저투자수익률은 10%이다. 아래 정보를 토대로 올바른 설명을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:19.757544400" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:19.956443800" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:20.142107300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card45', 1, 1)" data-num="1">① ㉠, ㉢</li>
+    <li onclick="checkAnswer('card45', 2, 1)" data-num="2">② ㉠, ㉣</li>
+    <li onclick="checkAnswer('card45', 3, 1)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card45', 4, 1)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card45', 5, 1)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card45-result"></div>
+  </div>
+  <div class="explanation" id="card45-expl">
+    <div class="label">해설</div>
+    <div class="text">해설이 제공되지 않은 문제입니다.</div>
+  </div>
+</div>
+<div class="page-indicator">46 / 107</div>
+
+<div class="card" id="card46">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1124번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">47.</div>
+    <div class="q-text">아래 표를 읽고 물음에 답하시오. A기업의 2016년 유동비율과 순자산부채비율을 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:20.338962300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card46', 1, 4)" data-num="1">① 유동비율 : 40%, 순자산부채비율 : 75%</li>
+    <li onclick="checkAnswer('card46', 2, 4)" data-num="2">② 유동비율 : 40%, 순자산부채비율 : 400%</li>
+    <li onclick="checkAnswer('card46', 3, 4)" data-num="3">③ 유동비율 : 100%, 순자산부채비율 : 50%</li>
+    <li onclick="checkAnswer('card46', 4, 4)" data-num="4">④ 유동비율 : 500%, 순자산부채비율 : 25%</li>
+    <li onclick="checkAnswer('card46', 5, 4)" data-num="5">⑤ 유동비율 : 500%, 순자산부채비율 : 400%</li>
+    </ul>
+    <div class="answer-result" id="card46-result"></div>
+  </div>
+  <div class="explanation" id="card46-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 기업의 현금 유동성을 파악하는 지표로 유동자산을 유동부채로 나눈 500%( = 500÷100×100)이다. 순자산부채비율은 자기자본에서 총부채(타인자본)이 차지하는 비율 (부채비율 = 총부채÷자기자본×100)로 기업의 안정성을 평가하는 지표다. 따라서 이 기업의 부채비율은 200÷800×100 = 25%이다.</div>
+  </div>
+</div>
+<div class="page-indicator">47 / 107</div>
+
+<div class="card" id="card47">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1125번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">48.</div>
+    <div class="q-text">아래 표를 읽고 물음에 답하시오. 다음 중 이에 대한 올바른 분석은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:20.531864600" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:20.729983700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card47', 1, 3)" data-num="1">① 총부채는 증가하고 있다.</li>
+    <li onclick="checkAnswer('card47', 2, 3)" data-num="2">② 매출원가율은 증가하고 있다.</li>
+    <li onclick="checkAnswer('card47', 3, 3)" data-num="3">③ 총자산영업이익률은 증가하고 있다.</li>
+    <li onclick="checkAnswer('card47', 4, 3)" data-num="4">④ 매출액영업이익률은 감소하고 있다.</li>
+    <li onclick="checkAnswer('card47', 5, 3)" data-num="5">⑤ 판매비와관리비는 감소하고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card47-result"></div>
+  </div>
+  <div class="explanation" id="card47-expl">
+    <div class="label">해설</div>
+    <div class="text">총자산은 유동자산과 비유동자산의 합이다. 총부채는 유동부채와 비유동부채의 합이다. 매출원가는 매출액과 매출총이익의 차이이며 판매비와관리비는 매출총이익과 영업이익과의 차이다. 매출액영업이익률은 영업이익을 매출액으로 나눈 비율이다.</div>
+  </div>
+</div>
+<div class="page-indicator">48 / 107</div>
+
+<div class="card" id="card48">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1126번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">49.</div>
+    <div class="q-text">아래는 A기업의 요약 재무 자료다. 이를 바탕으로 해당 기업의 순자산부채비율과 자기자본순이익률(ROE)을 올바르게 짝지은 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:20.939641300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card48', 1, 5)" data-num="1">① 순자산부채비율 : 25%, ROE : 12.5%</li>
+    <li onclick="checkAnswer('card48', 2, 5)" data-num="2">② 순자산부채비율 : 30%, ROE : 12.5%</li>
+    <li onclick="checkAnswer('card48', 3, 5)" data-num="3">③ 순자산부채비율 : 30%, ROE : 25%</li>
+    <li onclick="checkAnswer('card48', 4, 5)" data-num="4">④ 순자산부채비율 : 50%, ROE : 12.5%</li>
+    <li onclick="checkAnswer('card48', 5, 5)" data-num="5">⑤ 순자산부채비율 : 50%, ROE : 25%</li>
+    </ul>
+    <div class="answer-result" id="card48-result"></div>
+  </div>
+  <div class="explanation" id="card48-expl">
+    <div class="label">해설</div>
+    <div class="text">순자산부채비율은 부채총액을 순자산(자기자본)으로 나눈 것으로, 기업의 안정성을 분석하는 지표다. 순자산부채비율을 계산(=부채÷자본=40÷80)하면 50%인 것을 알 수 있다. 자기자본이익률(ROE)은 경영자가 자본을 사용해 어느 정도의 이익을 올리는지를 나타내는 것으로, 주주지분에 대한 운용 성과를 나타내는 지표다. 자기자본이익률을 계산(=순이익÷자본=20÷80)하면 25%인 것을 알 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">49 / 107</div>
+
+<div class="card" id="card49">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1127번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">50.</div>
+    <div class="q-text">아래는 금속제조업체인 A기업의 재무자료다. A기업의 주가이익비율PER과 이를 고려한 적정 주가를 올바르게 짝지은 것은?(단, 이 기업은 보통주만 발행하고 있다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:21.143212900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card49', 1, 4)" data-num="1">① PER : 10, 적정 주가 : 5만 원</li>
+    <li onclick="checkAnswer('card49', 2, 4)" data-num="2">② PER : 20, 적정 주가 : 6만 원</li>
+    <li onclick="checkAnswer('card49', 3, 4)" data-num="3">③ PER : 20, 적정 주가 : 7만 원</li>
+    <li onclick="checkAnswer('card49', 4, 4)" data-num="4">④ PER : 25, 적정 주가 : 6만 원</li>
+    <li onclick="checkAnswer('card49', 5, 4)" data-num="5">⑤ PER : 25, 적정 주가 : 8만 원</li>
+    </ul>
+    <div class="answer-result" id="card49-result"></div>
+  </div>
+  <div class="explanation" id="card49-expl">
+    <div class="label">해설</div>
+    <div class="text">PER(주가이익비율)은 특정 주식의 주당시가를 주당이익(EPS)으로 나눈 수치로, 주가가 1주당 수익의 몇 배가 되는지를 나타낸다. 따라서 A기업의 EPS는 2억 원/10만주=2,000원, A기업의 PER은 5만원/2,000원=25배, A기업의 적정 주가는 2,000원×30배=6만 원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">50 / 107</div>
+
+<div class="card" id="card50">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1128번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">51.</div>
+    <div class="q-text">아래 표는 A기업의 재무 정보를 나타낸 것이다. A기업의 재무상태에 대한 올바르지 않은 분석은? (단, 자본구성항목의 변동은 없다고 가정한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:21.339390500" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:21.543278700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card50', 1, 4)" data-num="1">① A기업의 당좌비율은 산업평균보다 높다.</li>
+    <li onclick="checkAnswer('card50', 2, 4)" data-num="2">② A기업의 유동비율은 산업평균에 비해 낮다.</li>
+    <li onclick="checkAnswer('card50', 3, 4)" data-num="3">③ A기업의 운전자본은 산업평균 대비 낮은 수준이다.</li>
+    <li onclick="checkAnswer('card50', 4, 4)" data-num="4">④ 재고자산회전율이 산업평균보다 낮아 재고자산의 매각이 느리다.</li>
+    <li onclick="checkAnswer('card50', 5, 4)" data-num="5">⑤ 매출채권회전율이 산업평균보다 높아 매출채권의 회수가 신속하게 이뤄지고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card50-result"></div>
+  </div>
+  <div class="explanation" id="card50-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업의 순운전자본은 유동자산과 유동부채를 차감한 값이다. 유동비율은 유동자산을 유동부채로 나눈 것으로 기업의 유동성을 측정하는 지표 중 하나다. A기업의 재고자산회전율은 산업평균보다 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">51 / 107</div>
+
+<div class="card" id="card51">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1129번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">52.</div>
+    <div class="q-text">다음 중 A기업에 대한 올바른 분석으로 가장 거리가 먼 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:21.736139400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card51', 1, 5)" data-num="1">① 시장점유율은 1%수준에 당한다.</li>
+    <li onclick="checkAnswer('card51', 2, 5)" data-num="2">② 현재 과도한 재고자산을 보유하고 있다.</li>
+    <li onclick="checkAnswer('card51', 3, 5)" data-num="3">③ 영업이익률은 산업평균 대비 낮은 수준이다.</li>
+    <li onclick="checkAnswer('card51', 4, 5)" data-num="4">④ 기업의 부채비율은 산업평균 대비 높은 수준이다.</li>
+    <li onclick="checkAnswer('card51', 5, 5)" data-num="5">⑤ 영업이익으로 금융비용을 감당하지 못하고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card51-result"></div>
+  </div>
+  <div class="explanation" id="card51-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업의 시장점유율(=매출액÷산업평균 매출액=100÷10,000)은 1%이다. 당좌비율은 산업평균 보다 낮지만, 유동비율은 산업평균보다 높기 때문에 A기업은 재고자산이 많다는 것을 유추할 수 있다. 영업이익률은 영업이익을 매출액으로 나눈 것으로 A기업의 영업이익률은 20%이며 산업평균인 30%대비 낮은 수준이다. 또한 기업의 부채비율은 산업평균 대비 높다. 이자보상비율은 영업활동으로 벌어들인 이익으로 금융비용(이자비용)을 얼마만큼 감당할 수 있는 지를 살펴보는 지표로 1보다 낮으면 영업이익으로 금융비용을 감당하지 못한다고 볼 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">52 / 107</div>
+
+<div class="card" id="card52">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1130번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">53.</div>
+    <div class="q-text">아래 ㈜한국의 재무 정보를 읽고 총자산회전율을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:21.947783100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card52', 1, 3)" data-num="1">① 50%</li>
+    <li onclick="checkAnswer('card52', 2, 3)" data-num="2">② 100%</li>
+    <li onclick="checkAnswer('card52', 3, 3)" data-num="3">③ 125%</li>
+    <li onclick="checkAnswer('card52', 4, 3)" data-num="4">④ 150%</li>
+    <li onclick="checkAnswer('card52', 5, 3)" data-num="5">⑤ 200%</li>
+    </ul>
+    <div class="answer-result" id="card52-result"></div>
+  </div>
+  <div class="explanation" id="card52-expl">
+    <div class="label">해설</div>
+    <div class="text">ROE는 자기자본이익률(=순이익÷자기자본)이다. ROE가 100%이므로 자기자본은 100억 원이다. 총자산은 총부채+자기자본으로 400억 원이다. 총자산회전율은 매출액을 총자산으로 나눈 비율로 125%(500÷400)이다.</div>
+  </div>
+</div>
+<div class="page-indicator">53 / 107</div>
+
+<div class="card" id="card53">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1131번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">54.</div>
+    <div class="q-text">안정성지표 중 유동비율을 상승시키는 경영 활동으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card53', 1, 5)" data-num="1">① 회사채 발행을 줄인다.</li>
+    <li onclick="checkAnswer('card53', 2, 5)" data-num="2">② 종업원들의 노동생산성을 향상시킨다.</li>
+    <li onclick="checkAnswer('card53', 3, 5)" data-num="3">③ 장기차입금을 단기차입금으로 전환한다.</li>
+    <li onclick="checkAnswer('card53', 4, 5)" data-num="4">④ 보유하고 있는 현금을 이용하여 유형자산을 취득한다.</li>
+    <li onclick="checkAnswer('card53', 5, 5)" data-num="5">⑤ 일시적으로 신용조건을 완화해 매출채권 수준을 높인다.</li>
+    </ul>
+    <div class="answer-result" id="card53-result"></div>
+  </div>
+  <div class="explanation" id="card53-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 유동자산을 유동부채로 나눈 비율로, 유동비율은 기업이 보유하는 지급능력, 또는 그 신용능력을 판단하는 분석지표다. 유동자산은 1년 이내에 현금화할 수 있는 자산이며, 유동부채는 1년 이내에 갚아야 하는 부채다. 장기차입금(비유동부채)을 단기차입금(유동부채)로 전환하면 유동비율은 하락한다. 회사채(비유동부채)발행을 줄이고 종업원의 노동생산성을 향상시켜도 유동비율에는 아무 영향을 가져오지 않는다. 또한 현금(유동자산)으로 유형자산(비유동자산)을 취득하면 유동비율을 하락시킨다. 일시적으로 신용조건을 완화해 매출채권 수준을 높이면 유동자산이 증가한다. 다만 신용조건의 완화를 지속적으로 행하면 매출채권의 회수가 어려워 문제가 생길 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">54 / 107</div>
+
+<div class="card" id="card54">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1217번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">55.</div>
+    <div class="q-text">다음 중 보통주와 우선주에 대한 올바른 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card54', 1, 3)" data-num="1">① 보통주는 우선주보다 우선적으로 배당을 받는다.</li>
+    <li onclick="checkAnswer('card54', 2, 3)" data-num="2">② 일반적으로 우선주는 보통주보다 많이 발행된다.</li>
+    <li onclick="checkAnswer('card54', 3, 3)" data-num="3">③ 회사 청산 시 변제권은 보통주보다 우선주에 먼저 부여된다.</li>
+    <li onclick="checkAnswer('card54', 4, 3)" data-num="4">④ 배당 미지급에 따른 채무불이행 책임은 보통주에만 성립한다.</li>
+    <li onclick="checkAnswer('card54', 5, 3)" data-num="5">⑤ 주주의 소유권과 주주총회 의결권은 우선주만 행사할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card54-result"></div>
+  </div>
+  <div class="explanation" id="card54-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 투자자로부터 자금을 조달받고 그 증표로 유가증권을 발행하는데, 이를 주식이라고 한다. 기업이 종류가 다른 주식을 발행한다면 이익 배당, 잔여재산 분배, 주주총회 의결권 등에서 예외적인 조치를 부여한 주식을 발행할 수 있다. 보통주는 기본적 주식으로, 기업 이익에 대한 소유권과 소유 지분에 따른 주주총회 의결권이 부여된다. 반면 우선주는 배당이나 기업 청산 시 잔여재산 분배 등에서 보통주보다 우선권을 갖는 주식으로, 주주총회 의결권은 행사할 수 없다. 일반적으로 우선주는 보통주보다 발행주식 수와 거래량이 적어 현금화가 어렵다는 특징이 있다. 한편 주식은 채권과 달리 배당 미지급에 대한 채무불이행 책임은 성립하지 않는다.</div>
+  </div>
+</div>
+<div class="page-indicator">55 / 107</div>
+
+<div class="card" id="card55">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1274번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">56.</div>
+    <div class="q-text">아래와 같은 상황에서 합병에 대한 NPV는 얼마인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:49.213156300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card55', 1, 3)" data-num="1">① 5,000억원</li>
+    <li onclick="checkAnswer('card55', 2, 3)" data-num="2">② 7,000억원</li>
+    <li onclick="checkAnswer('card55', 3, 3)" data-num="3">③ 8,000억원</li>
+    <li onclick="checkAnswer('card55', 4, 3)" data-num="4">④ 1조 3,000억원</li>
+    <li onclick="checkAnswer('card55', 5, 3)" data-num="5">⑤ 2조원</li>
+    </ul>
+    <div class="answer-result" id="card55-result"></div>
+  </div>
+  <div class="explanation" id="card55-expl">
+    <div class="label">해설</div>
+    <div class="text">합병의 NPV(순현재가치)는 합병 완료 후 DH사의 기업 가치에서 합병 전의 D사의 기업 가치를 차감하여 산출한다. 합병의 NPV = 합병 후 DH사의 기업 가치 – 합병 전 D사의 기업 가치 = (DH사의 기업 가치 – 인수비용) –D사의 기업 가치 = (5조원 – 7,000억원) –3조 5,000억원 = 8,000억원 즉, NPV가 0보다 크므로 D사는 H사와의 합병을 진행할 것이며, 이때 합병의 NPV는 8,000억원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">56 / 107</div>
+
+<div class="card" id="card56">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1275번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">57.</div>
+    <div class="q-text">아래는 KOSPI에 상장된 주식 A~E의 베타( 𝛽 β )를 나타낸다. 다음 중 주식 A~E를 올바르게 분석한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:49.413503400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card56', 1, 4)" data-num="1">① 주식 C는 KOSPI 지수의 등락 여부와 상관없이 변동한다.</li>
+    <li onclick="checkAnswer('card56', 2, 4)" data-num="2">② 주식 D는 KOSPI 지수 변화에 대해 가장 민감하게 반응한다.</li>
+    <li onclick="checkAnswer('card56', 3, 4)" data-num="3">③ 주식 B는 KOSPI 지수 변화에 대해 둔감하게 반응하는 경기둔감주이다.</li>
+    <li onclick="checkAnswer('card56', 4, 4)" data-num="4">④ KOSPI 상승장에서 주식 E의 상승률은 시장지표 상승률에 미치지 못할 가능성이 크다.</li>
+    <li onclick="checkAnswer('card56', 5, 4)" data-num="5">⑤ 향후 KOSPI 지수가 하락할 것으로 예상되면 주식 A에 투자하는 것이 수익률을 높이는 데 가장 유리하다.</li>
+    </ul>
+    <div class="answer-result" id="card56-result"></div>
+  </div>
+  <div class="explanation" id="card56-expl">
+    <div class="label">해설</div>
+    <div class="text">주식의 베타(β)란 개별 주식의 수익률이 시장수익률 변동에 대해 어느 정도 민감하게 반응하는지를 측정하는 지표로, 체계적 위험에 대한 수익률의 반응을 나타낸다. 베타 값이 클수록 개별 주식이 시장수익률의 변동에 민감하게 반응한다는 의미이다. 만약, 베타 값이 마이너스를 나타내면 개별 주식이 시장수익률과 반대로 움직이는 것을 뜻하며, 베타 값이 0이면 시장과 개별 주식의 상관계수가 0인 경우를 의미한다. 따라서 시장수익률에 가장 민감하게 반응하는 주식은 베타 값이 가장 큰 주식 B이다. 포트폴리오를 구성하는 경우 베타계수는 투자 재원의 조달 비중에 따라 가중평균하여 산출한다.</div>
+  </div>
+</div>
+<div class="page-indicator">57 / 107</div>
+
+<div class="card" id="card57">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1276번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">58.</div>
+    <div class="q-text">코스닥 상장사 A사와 B사는 현재 각각 주당 5,000원, 20,000원에 거래되고 있다. 다음 해 경기 상황에 대한 주가 전망치가 아래와 같을 때, A사와 B사 주식 가운데 (가) 기대수익률이 높은 주식과 (나) 위험이 낮은 주식을 고르면? (단, 배당은 고려하지 않는다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:49.601463100" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:49.830002800" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:50.030871500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card57', 1, 1)" data-num="1">① (가) A사 주식, (나) A사 주식</li>
+    <li onclick="checkAnswer('card57', 2, 1)" data-num="2">② (가) A사 주식, (나) B사 주식</li>
+    <li onclick="checkAnswer('card57', 3, 1)" data-num="3">③ (가) B사 주식, (나) A사 주식</li>
+    <li onclick="checkAnswer('card57', 4, 1)" data-num="4">④ (가) B사 주식, (나) B사 주식</li>
+    <li onclick="checkAnswer('card57', 5, 1)" data-num="5">⑤ A사 주식과 B사 주식의 기대수익률과 위험은 동일하다.</li>
+    </ul>
+    <div class="answer-result" id="card57-result"></div>
+  </div>
+  <div class="explanation" id="card57-expl">
+    <div class="label">해설</div>
+    <div class="text">A사 주식의 현재 주가(a)가 5,000원일 때, 기대수익률(b)과 위험은 아래와 같이 구한다. 기대수익률은 (0.5×20)+[0.5×(-4)]=8%, 분산은 (0.5×144)+(0.5×144)=144%2이므로, 위험을 표준편차로 나타내면 12%가 된다. 한편, B사 주식의 현재 주가(a)가 20,000원일 때, 기대수익률(b)과 위험은 아래와 같이 구한다. 기대수익률은 (0.5×25)+[0.5×(-15)]=5%, 분산은 (0.5×400)+(0.5×400)=400%2이므로, 위험을 표준편차로 나타내면 20%가 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">58 / 107</div>
+
+<div class="card" id="card58">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1277번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">59.</div>
+    <div class="q-text">오늘 A 씨는 아래와 같은 조건의 선물 1계약을 체결했다. 다음날 선물가격이 483,000원으로 하락했을 때, A 씨가 해당 선물계약을 유지하기 위해 취해야 하는 적절한 조치는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:50.220843800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card58', 1, 2)" data-num="1">① 계좌에 추가증거금 18,000원을 납부한다.</li>
+    <li onclick="checkAnswer('card58', 2, 2)" data-num="2">② 계좌잔액을 35,000원 수준으로 회복시킨다.</li>
+    <li onclick="checkAnswer('card58', 3, 2)" data-num="3">③ 해당 선물 1계약을 신규 주문해 증거금을 높인다.</li>
+    <li onclick="checkAnswer('card58', 4, 2)" data-num="4">④ 선물계약의 평가이익인 17,000원을 계좌에서 출금한다.</li>
+    <li onclick="checkAnswer('card58', 5, 2)" data-num="5">⑤ A 씨의 조치와 상관없이 거래소가 강제로 계약을 청산한다.</li>
+    </ul>
+    <div class="answer-result" id="card58-result"></div>
+  </div>
+  <div class="explanation" id="card58-expl">
+    <div class="label">해설</div>
+    <div class="text">선물계약은 계약을 체결하는 시점에 선물가격의 7%에 해당하는 개시증거금을 납부해야 한다. 이후 일일정산을 통해 매일매일 손익을 정산하는데, 이 과정에서 계약을 계속 보유하려면 유지증거금 수준으로 증거금 잔액을 유지해야 한다. A 씨는 해당 선물 1계약을 매입했으므로, 개시증거금 35,000원(500,000×0.07)을 납부했으며, 해당 계약을 유지하기 위해 유지증거금은 20,000원을 유지해야 한다. 다음날 선물가격이 17,000원 하락했으므로, A 씨의 계좌 잔액은 18,000원(35,000-17,000)이 된다. 이때, 유지증거금보다 계좌 잔액이 낮아지므로, 마진콜이 발동한다. 마진콜이 발동하면 투자자는 개시증거금 수준으로 계좌 잔액을 회복시켜야 해당 선물계약을 유지할 수 있다. 이때, 추가로 납입하는 증거금을 추가증거금이라고 한다. 따라서 A 씨는 18,000원을 추가증거금으로 납부해 계좌 잔액을 35,000원으로 회복시켜야 한다. 만약 마진콜에 대응하지 못하면, 거래소는 해당 계약에 대한 반대매매를 통해 포지션을 강제로 청산한다. 한편, 평가이익이 발생해 증거금 수준이 올라가면, 유지증거금을 초과하는 금액은 계좌에서 인출할 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">59 / 107</div>
+
+<div class="card" id="card59">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1278번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">60.</div>
+    <div class="q-text">아래 표는 선물과 옵션의 특징을 비교한 것이다. 다음 중 선물과 비교해 옵션이 가지는 특징으로 적절하지 않은 항목을 골라 올바르게 수정한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:50.518048300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card59', 1, 4)" data-num="1">① 항목 : 거래 대상, 특징 : 기초자산</li>
+    <li onclick="checkAnswer('card59', 2, 4)" data-num="2">② 항목 : 위험 부담, 특징 : 주체 매입자</li>
+    <li onclick="checkAnswer('card59', 3, 4)" data-num="3">③ 항목 : 포지션 청산, 특징 : 권리 행사 및 포기</li>
+    <li onclick="checkAnswer('card59', 4, 4)" data-num="4">④ 항목 : 증거금 납입 주체, 특징 : 매도자</li>
+    <li onclick="checkAnswer('card59', 5, 4)" data-num="5">⑤ 항목 : 일일정산, 특징 : 존재</li>
+    </ul>
+    <div class="answer-result" id="card59-result"></div>
+  </div>
+  <div class="explanation" id="card59-expl">
+    <div class="label">해설</div>
+    <div class="text">선물은 미래의 일정 시점에 수량, 규격, 품질 등이 표준화된 대상물을 계약 체결 시 정한 가격으로 인수 및 인도하기로 약속하는 거래로, 기초자산 자체가 거래의 대상이다. 이때, 매입자와 매도자 모두 위험을 부담하며, 계약의 이행을 보증하기 위한 증거금도 매입자와 매도자 모두 납입해야 한다. 또한, 일일정산을 통해 매일매일 손익을 정산하게 된다. 반면, 옵션은 장래의 일정시점 및 기간 내에 특정 기초자산을 미리 정한 가격에 팔거나 살 수 있는 권리를 말한다. 옵션은 거래해야 하는 의무를 말하는 것이 아니라 거래할 수 있는 권리가 부여된 증권으로, 매수자는 언제든 그 권리를 포기할 수 있다. 이때, 매도자는 의무 이행의 주체로, 증거금을 납입해야 한다. 만약, 매수자가 권리를 포기할 경우에는 매도자의 의무가 소멸한다. 포지션의 청산은 반대매매나 권리 행사 혹은 포기를 통해 이뤄진다.</div>
+  </div>
+</div>
+<div class="page-indicator">60 / 107</div>
+
+<div class="card" id="card60">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1279번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">61.</div>
+    <div class="q-text">현재 KOSPI 기대수익률은 20%이고, 국고채 수익률은 10%이다. KOSPI 상장사인 A기업과 B기업 주식의 수익률은 모두 25%일 것으로 기대되며, A 기업 주식의 베타는 2.5, B 기업 주식의 베타는 1.2이다. 다음 중 자본자산가격결정모형(CAPM)을 바탕으로 시장균형포트폴리오와 비교한 A기업과 B기업 주식의 상태를 올바르게 평가한 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card60', 1, 1)" data-num="1">① A기업 주식 : 고평가, B기업 주식 : 저평가</li>
+    <li onclick="checkAnswer('card60', 2, 1)" data-num="2">② A기업 주식 : 저평가, B기업 주식 : 고평가</li>
+    <li onclick="checkAnswer('card60', 3, 1)" data-num="3">③ A기업 주식 : 고평가, B기업 주식 : 적정평가</li>
+    <li onclick="checkAnswer('card60', 4, 1)" data-num="4">④ A기업 주식 : 저평가, B기업 주식 : 적정평가</li>
+    <li onclick="checkAnswer('card60', 5, 1)" data-num="5">⑤ A기업 주식 : 적정평가, B기업 주식 : 저평가</li>
+    </ul>
+    <div class="answer-result" id="card60-result"></div>
+  </div>
+  <div class="explanation" id="card60-expl">
+    <div class="label">해설</div>
+    <div class="text">CAPM에 따르면, E(Ri)=Rf+βi×[E(Rm)–Rf]이므로, 시장이 균형 상태라면 A 기업 주식의 적정 기대수익률은 E(Ra)=0.1+2.5×(0.2–.1)=35%가 되어야 하며, B 기업 주식의 적정 기대수익률은 E(Rb)=0.1+1.2×(0.2–.1)=22%가 되어야 한다. 그런데 A 기업과 B 기업 주식의 기대수익률은 모두 25%이므로 A 기업 주식은 가격 면에서는 과대평가된 상태이고, B기업 주식은 가격 면에서 과소평가된 상태이다. 즉, A 기업 주식은 고평가되어 있으며, B기업 주식은 저평가되어 있다. 가격과 수익률은 역의 관계에 있기 때문에, 균형 대비 수익률이 낮다는 것은 가격이 비싸다는 것을 의미한다. 따라서 현재 A 기업 주식은 높은 가격에 사야 하므로 향후 기대수익률이 낮으며, B 기업 주식은 낮은 가격에 살 수 있으므로 향후 기대수익률이 높다. 즉, A 기업 주식은 고평가(과대평가)되어 있는 것이다. 따라서 투자를 고려하고 있는 투자자는 당연히 저평가된 주식을 선호한다.</div>
+  </div>
+</div>
+<div class="page-indicator">61 / 107</div>
+
+<div class="card" id="card61">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1280번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">62.</div>
+    <div class="q-text">포트폴리오 투자는 투자 대상을 여러 가지 자산으로 구성해 위험을 분산하는 것을 말한다. 아래 그림은 포트폴리오를 구성하는 종목의 수와 포트폴리오 위험 간 관계를 나타낸다. 다음 중 A에 해당하는 투자 위험으로 가장 거리가 먼 사례는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:50.715695300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card61', 1, 4)" data-num="1">① 임금협상 결렬로 인한 노사분규 사태</li>
+    <li onclick="checkAnswer('card61', 2, 4)" data-num="2">② 제품 결함으로 인한 대규모 리콜 조치</li>
+    <li onclick="checkAnswer('card61', 3, 4)" data-num="3">③ 중국 경쟁사 공세에 의한 매출액 하락</li>
+    <li onclick="checkAnswer('card61', 4, 4)" data-num="4">④ 신종 인체감염 바이러스 공포에 환율 급등</li>
+    <li onclick="checkAnswer('card61', 5, 4)" data-num="5">⑤ 전 경영진 수백억원 배임횡령 혐의로 고발</li>
+    </ul>
+    <div class="answer-result" id="card61-result"></div>
+  </div>
+  <div class="explanation" id="card61-expl">
+    <div class="label">해설</div>
+    <div class="text">투자자가 금융상품에 투자할 때 여러 종목으로 구성된 포트폴리오 투자를 하게 되면 분산효과를 통해 투자 위험을 줄일 수 있다. 이때, 분산투자를 통해 감소하는 투자 위험을 비체계적 위험이라고 하며, 분산투자로는 제거할 수 없는 투자 위험을 체계적 위험이라고 한다. 따라서 A는 비체계적 위험, B는 체계적 위험이다. 비체계적 위험은 기업 특유의 위험으로, 제품 리콜, 노사분규, 경영진 배임 횡령, 법적 소송, 매출 감소 등이 해당한다. 체계적 위험은 시장 위험으로, 환율 변동, 인플레이션, 경기침체, 이자율 변동 등이 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">62 / 107</div>
+
+<div class="card" id="card62">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1281번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">63.</div>
+    <div class="q-text">아래 표는 현재 A 기업의 재무 상태를 나타낸다. 다음 중 A 기업 전체가 부담하는 자본비용은 얼마인가? (단, 세금은 고려하지 않는다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:50.902155500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card62', 1, 3)" data-num="1">① 6.75%</li>
+    <li onclick="checkAnswer('card62', 2, 3)" data-num="2">② 9.75%</li>
+    <li onclick="checkAnswer('card62', 3, 3)" data-num="3">③ 15.75%</li>
+    <li onclick="checkAnswer('card62', 4, 3)" data-num="4">④ 16.50%</li>
+    <li onclick="checkAnswer('card62', 5, 3)" data-num="5">⑤ 17.25%</li>
+    </ul>
+    <div class="answer-result" id="card62-result"></div>
+  </div>
+  <div class="explanation" id="card62-expl">
+    <div class="label">해설</div>
+    <div class="text">자본비용은 기업이 조달 운용하는 자본에 부담하는 비용으로 자기자본비용과 타인자본비용으로 분류된다. 타인자본비용은 차입금이나 사채 이자 등을 말하며, 자기자본비용은 주주의 요구수익률에서 확인할 수 있다. 자본비용은 기업이 외부투자가나 채권자에게 지급하는 비용 외에 자본을 보다 유리하게 운영했을 경우에 기대되는 이익으로도 본다. A 기업의 재무 상태를 보면, 부채비율(타인자본/자기자본)이 300%이므로, 부채와 자본의 비중이 각각 75%, 25%임을 알 수 있다. 따라서 기업 전체의 자본비용은 (75%×15%)+(25%×18%)=15.75%이다.</div>
+  </div>
+</div>
+<div class="page-indicator">63 / 107</div>
+
+<div class="card" id="card63">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1282번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">64.</div>
+    <div class="q-text">아래 기사에서 A사가 자금조달 수단을 변화한 이유를 올바르게 추론한 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:51.117519300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card63', 1, 2)" data-num="1">① 증권사를 통한 수요 예측 없이 발행할 수 있다.</li>
+    <li onclick="checkAnswer('card63', 2, 2)" data-num="2">② 3년 이상의 장기자금을 안정적으로 사용할 수 있다.</li>
+    <li onclick="checkAnswer('card63', 3, 2)" data-num="3">③ 이사회 결의 없이 대표이사 직권으로 발행할 수 있다.</li>
+    <li onclick="checkAnswer('card63', 4, 2)" data-num="4">④ 회사채는 어음법에 구속되므로 발행 비용을 줄일 수 있다.</li>
+    <li onclick="checkAnswer('card63', 5, 2)" data-num="5">⑤ 담보나 보증 없이 기업의 자기신용을 바탕으로 발행할 수 있다.</li>
+    </ul>
+    <div class="answer-result" id="card63-result"></div>
+  </div>
+  <div class="explanation" id="card63-expl">
+    <div class="label">해설</div>
+    <div class="text">주식 공모, 회사채, 기업어음(CP) 발행 등은 기업의 대표적인 자금조달 수단이다. CP는 기업이 단기자금을 조달하기 위해 발행하는 융통어음으로, 만기 1년 이내인 경우가 대부분이다. 주로 신용상태가 우수한 기업이 자기신용을 바탕으로 발행하므로 기업이 담보나 보증을 제공할 필요가 없다. 반면, 회사채는 기업이 시설투자나 운영 등 장기자금을 조달하기 위해 발행하는 채권을 말한다. 회사채는 자본시장통합법의 적용을 받는 만큼 어음법에 구속되는 CP에 비해 발행 절차가 까다롭다. CP는 기업 대표이사의 직권으로 발행할 수 있으나, 회사채는 이사회 결의가 필요하며, 신용평가기관으로부터 신용평가도 받아야 한다. 보통 증권사를 통해 회사채를 발행하는데, 증권사에서는 기관과 같은 투자자들을 대상으로 수요를 예측한다. 또한, 회사채는 선순위채권에 해당해 투자자들이 우선적으로 변제를 받을 수 있지만, CP는 상대적으로 후순위이므로 회사채를 보유한 투자자들이 자금을 회수한 다음 변제받을 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">64 / 107</div>
+
+<div class="card" id="card64">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1283번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">65.</div>
+    <div class="q-text">투자자 A는 2020년 연말 배당을 받기 위해 주식을 매수하려 한다. 2020년 12월 달력 이 아래와 같을 때, 투자자 A가 주식을 매수하여 2020년 배당을 받을 수 있는 마지막 날짜는 언제인가?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:51.345611800" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card64', 1, 2)" data-num="1">① 12월 24일</li>
+    <li onclick="checkAnswer('card64', 2, 2)" data-num="2">② 12월 28일</li>
+    <li onclick="checkAnswer('card64', 3, 2)" data-num="3">③ 12월 29일</li>
+    <li onclick="checkAnswer('card64', 4, 2)" data-num="4">④ 12월 30일</li>
+    <li onclick="checkAnswer('card64', 5, 2)" data-num="5">⑤ 12월 31일</li>
+    </ul>
+    <div class="answer-result" id="card64-result"></div>
+  </div>
+  <div class="explanation" id="card64-expl">
+    <div class="label">해설</div>
+    <div class="text">투자자 A가 주식을 매수하여 2020년 연말 배당을 받으려면 배당락일 직전 영업일까지는 주식을 매수하여 주주명부에 등록되어야 한다. 주식을 매수한 경우, 매수 당일 해당 주식이 투자자의 계좌에 들어오는 것이 아니다. 매수일을 기준으로 2영업일 후에 거래가 완료되며, 주주명부에 등록된다. 따라서 2020년 연말 배당을 받기 위해서는 2020년 마지막 영업일에는 주주명부에 등록되어 있어야 한다. 매년 마지막 날은 주식시장 휴장이므로 거래소가 영업하지 않는다. 따라서 마지막 영업일은 12월 30일이 되므로, 해당일 주주명부에 등록이 되려면 2영업일 전에 주식을 매수해야 한다. 즉, 12월 28일 월요일까지는 주식을 매수해야 한다. 다음날인 12월 29일은 배당락일이다. 해당일 주식을 매수하면, 다음 해인 2021년에 주주명부에 등록되므로, 2020년 배당을 받을 수 있는 권리는 사라진다.</div>
+  </div>
+</div>
+<div class="page-indicator">65 / 107</div>
+
+<div class="card" id="card65">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1284번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">66.</div>
+    <div class="q-text">아래 Q&amp;A의 내용을 바탕으로 2019년 A사와 B사가 달성한 초과이익을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:51.562197600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card65', 1, 4)" data-num="1">① A사 : 94억원, B사 : 30억원</li>
+    <li onclick="checkAnswer('card65', 2, 4)" data-num="2">② A사 : 102억원, B사 : 30억원</li>
+    <li onclick="checkAnswer('card65', 3, 4)" data-num="3">③ A사 : 104억원, B사 : 32억원</li>
+    <li onclick="checkAnswer('card65', 4, 4)" data-num="4">④ A사 : 106억원, B사 : 32억원</li>
+    <li onclick="checkAnswer('card65', 5, 4)" data-num="5">⑤ A사 : 106억원, B사 : 34억원</li>
+    </ul>
+    <div class="answer-result" id="card65-result"></div>
+  </div>
+  <div class="explanation" id="card65-expl">
+    <div class="label">해설</div>
+    <div class="text">A기업의 기대이익은 144억원(1,200억원 X 12%)으로 초과이익은 106억원(=순이익 250억원 – 기대이익 144억원)이다. B기업의 기대이익은 18억원(120억원 X 15%)으로 초과이익은 32억원(=순이익 50억원 – 기대이익 18억원)이다.</div>
+  </div>
+</div>
+<div class="page-indicator">66 / 107</div>
+
+<div class="card" id="card66">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1285번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">67.</div>
+    <div class="q-text">아래 〈표〉에서 A사와 2019년 유동비율과 순자산부채비율을 올바르게 짝지은 것은? (단, 소수점 넷째 자리에서 반올림해서 세 번째 자리까지 표시한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:35:19.716323" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card66', 1, 3)" data-num="1">① 유동비율 68.4%, 순자산부채비율 55.2%</li>
+    <li onclick="checkAnswer('card66', 2, 3)" data-num="2">② 유동비율 75.2%, 순자산부채비율 58.5%</li>
+    <li onclick="checkAnswer('card66', 3, 3)" data-num="3">③ 유동비율 91.5%, 순자산부채비율 61.6%</li>
+    <li onclick="checkAnswer('card66', 4, 3)" data-num="4">④ 유동비율 115.6%, 순자산부채비율 66.9%</li>
+    <li onclick="checkAnswer('card66', 5, 3)" data-num="5">⑤ 유동비율 120.1%, 순자산부채비율 68.0%</li>
+    </ul>
+    <div class="answer-result" id="card66-result"></div>
+  </div>
+  <div class="explanation" id="card66-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 기업의 현금 유동성을 파악하는 지표로 유동자산을 유동부채로 나눈 91.5%( = 750÷820×100)이다. 순자산부채비율은 총부채를 자기자본으로 나눈 비율( = 총부채÷자기자본×100)로 기업의 안정성을 평가하는 지표다. 2019년 자기자본(=순자산)은 자산총계에서 부채총계를 차감한 금액인 2,630억원이다. 따라서 이 기업의 부채비율은 1,620÷2,630×100 = 61.6%이다.</div>
+  </div>
+</div>
+<div class="page-indicator">67 / 107</div>
+
+<div class="card" id="card67">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1286번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">68.</div>
+    <div class="q-text">아래 〈표〉를 보고 2019년 A사의 올바른 재무분석은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T20:35:19.716323" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card67', 1, 5)" data-num="1">① 자본총계는 전년 대비 감소했다.</li>
+    <li onclick="checkAnswer('card67', 2, 5)" data-num="2">② 이자보상배율은 전년 대비 상승했다.</li>
+    <li onclick="checkAnswer('card67', 3, 5)" data-num="3">③ 유동비율이 상승해 유동성이 개선됐다.</li>
+    <li onclick="checkAnswer('card67', 4, 5)" data-num="4">④ 매출원가의 상승으로 원가절감 노력이 필요하다.</li>
+    <li onclick="checkAnswer('card67', 5, 5)" data-num="5">⑤ 자기자본순이익률ROE이 전년 대비 하락해 수익성이 악화됐다.</li>
+    </ul>
+    <div class="answer-result" id="card67-result"></div>
+  </div>
+  <div class="explanation" id="card67-expl">
+    <div class="label">해설</div>
+    <div class="text">재무상태표 등식에 따르면 ‘자산=부채+자본’이므로 자본총계는 자산총계에서 부채총계를 빼면 된다. 따라서 자본총계는 2018년 1,750억원, 2019년 2,630억원으로 증가했다. 대표적인 기업의 안전성 지표로, 이자보상비율과 유동비율이 있다. A사의 이자보상비율(영업이익÷이자비용)은 전년 대비 하락(1.57배→0.8배)했으며, 2019년 이자보상비율은 1보다 작아 기업이 영업활동으로 번 이익으로 금융비용을 감당할 수 없는 상태인 것을 알 수 있다. 유동비율(유동자산÷유동부채)은 기업의 단기부채 상환능력을 측정하는 지표로 전년 대비 하락해 유동성이 악화됐다. 수익성 지표인 자기자본순이익률(=순이익÷자기자본)은 전년 대비 하락해 수익성이 악화됐다. 손익계산서상 ‘매출액-매출원가=매출총이익’이므로 매출원가는 2018년 420억원, 2019년 390억원으로 증가했다.</div>
+  </div>
+</div>
+<div class="page-indicator">68 / 107</div>
+
+<div class="card" id="card68">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1287번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">69.</div>
+    <div class="q-text">EBITDA는 기업이 영업활동으로 창출한 현금수준을 보여주는 지표로 사용되며 기업인수 시 투자비를 회수할 수 있는 기간을 가늠하는 척도로도 사용된다. 아래 자료를 토대로 EBITDA를 계산하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:52.246651400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card68', 1, 2)" data-num="1">① 3,990억원</li>
+    <li onclick="checkAnswer('card68', 2, 2)" data-num="2">② 2조1,030억원</li>
+    <li onclick="checkAnswer('card68', 3, 2)" data-num="3">③ 2조1,080억원</li>
+    <li onclick="checkAnswer('card68', 4, 2)" data-num="4">④ 2조2,000억원</li>
+    <li onclick="checkAnswer('card68', 5, 2)" data-num="5">⑤ 3조9,040억원</li>
+    </ul>
+    <div class="answer-result" id="card68-result"></div>
+  </div>
+  <div class="explanation" id="card68-expl">
+    <div class="label">해설</div>
+    <div class="text">EBITDA는 일반적으로 ‘영업이익+감가상각비(무형자산상각비 포함)’으로 산출할 수 있다. 손익계산서상 영업이익을 산출하는 단계에는 이자비용이나 세금을 반영하지 않는다. 따라서 간단하게 영업이익에다 감가상각비를 더하면 EBITDA가 된다. 감가상각비는 실제 현금유출과는 무관하다. 따라서 영업이익에 비현금유출비용인 감가상각비를 더하면 그 회사가 영업활동으로 얼마만큼의 현금을 창출했는지를 알 수 있다. 따라서 EBITDA는 영업이익(1조2,510억원)+감가상각비 5,460억원+무형자산상각비 3,060억원 =2조1,030억원이다.</div>
+  </div>
+</div>
+<div class="page-indicator">69 / 107</div>
+
+<div class="card" id="card69">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1288번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">70.</div>
+    <div class="q-text">아래는 단일 제품을 제조하는 A사의 재무자료다. A사의 주가이익비율(PER)과 이를 고려한 적정 주가를 올바르게 짝지은 것은? (단, 이 기업은 보통주만 발행하고 있다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:52.529091" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card69', 1, 1)" data-num="1">① PER : 20, 적정 주가 : 1만원</li>
+    <li onclick="checkAnswer('card69', 2, 1)" data-num="2">② PER : 20, 적정 주가 : 2만원</li>
+    <li onclick="checkAnswer('card69', 3, 1)" data-num="3">③ PER : 25, 적정 주가 : 1만원</li>
+    <li onclick="checkAnswer('card69', 4, 1)" data-num="4">④ PER : 35, 적정 주가 : 2만원</li>
+    <li onclick="checkAnswer('card69', 5, 1)" data-num="5">⑤ PER : 35, 적정 주가 : 3만원</li>
+    </ul>
+    <div class="answer-result" id="card69-result"></div>
+  </div>
+  <div class="explanation" id="card69-expl">
+    <div class="label">해설</div>
+    <div class="text">PER(주가이익비율)은 특정 주식의 주당 시가를 주당이익EPS으로 나눈 수치로, 주가가 1주당 수익의 몇 배가 되는지를 나타낸다. 따라서 A사의 EPS는 2억원/20만 주=1,000원, A기업의 PER은 20,000원/1,000원=20배, A사의 적정 주가는 1,000원×10배=10,000원으로 A사의 주식은 동종산업 평균 대비 고평가돼 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">70 / 107</div>
+
+<div class="card" id="card70">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1289번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">71.</div>
+    <div class="q-text">아래 표는 A사의 재무정보를 나타낸 것이다. A사의 재무 상태에 대한 올바르지 않은 분석은? (단, 자본구성항목의 변동은 없다고 가정한다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:52.851222800" alt="문제 이미지" loading="lazy">
+<img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:53.076331600" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card70', 1, 4)" data-num="1">① A사의 당좌비율은 산업 평균보다 높다.</li>
+    <li onclick="checkAnswer('card70', 2, 4)" data-num="2">② A사의 유동비율은 산업 평균에 비해 낮다.</li>
+    <li onclick="checkAnswer('card70', 3, 4)" data-num="3">③ A사의 순운전자본은 산업 평균 대비 낮은 수준이다.</li>
+    <li onclick="checkAnswer('card70', 4, 4)" data-num="4">④ 재고자산회전율이 산업 평균보다 낮아 재고자산의 매각이 느리다.</li>
+    <li onclick="checkAnswer('card70', 5, 4)" data-num="5">⑤ 매출채권회전율이 산업 평균보다 높아 매출채권의 회수가 신속하게 이뤄지고 있다.</li>
+    </ul>
+    <div class="answer-result" id="card70-result"></div>
+  </div>
+  <div class="explanation" id="card70-expl">
+    <div class="label">해설</div>
+    <div class="text">A사의 순운전자본은 유동자산과 유동부채를 차감한 값이다. 유동비율은 유동자산을 유동부채로 나눈 것으로 기업의 유동성을 측정하는 지표 중 하나다. A사의 재고자산회전율은 산업 평균보다 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">71 / 107</div>
+
+<div class="card" id="card71">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1290번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">72.</div>
+    <div class="q-text">투자자 A는 보유하고 있던 주식 100주에 대해 2020년 9월 29일 화요일에 주당 5,000원에 매도하는 주문을 체결했다. 아래 나타난 2020년 10월 달력을 바탕으로 투자자 A의 거래 결과 입금되는 날짜와 입금액으로 올바른 것은? (단, 수수료는 0.015%, 세금은 0.25%이다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:53.464119200" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card71', 1, 4)" data-num="1">① 입금일 : 9월 30일, 입금액 : 498,675원</li>
+    <li onclick="checkAnswer('card71', 2, 4)" data-num="2">② 입금일 : 10월 2일, 입금액 : 498,750원</li>
+    <li onclick="checkAnswer('card71', 3, 4)" data-num="3">③ 입금일 : 10월 5일, 입금액 : 499,250원</li>
+    <li onclick="checkAnswer('card71', 4, 4)" data-num="4">④ 입금일 : 10월 6일, 입금액 : 498,675원</li>
+    <li onclick="checkAnswer('card71', 5, 4)" data-num="5">⑤ 입금일 : 10월 7일, 입금액 : 499,250원</li>
+    </ul>
+    <div class="answer-result" id="card71-result"></div>
+  </div>
+  <div class="explanation" id="card71-expl">
+    <div class="label">해설</div>
+    <div class="text">투자자 A가 9월 29일 주식의 매도주문을 체결했으나, 체결일에 즉시 거래가 종료되는 것이 아니다. 주문체결은 거래에 대한 약정(주식과 대금을 맞바꾸기로 계약)한 것에 불과하고, 거래가 종료되기 위해서는 해당 주문의 약정일을 기준으로 매매일을 포함한 3거래일(증시가 열리는 날)이 소요된다. 따라서 9월 29일 주식 매도주문이 체결되었으니, 바로 이날이 약정일이 되며, 이를 기준으로 3거래일 이후인 10월 6일 화요일에 결제가 이루어져 투자자 A의 계좌에 498,675원(매도 수수료와 세금이 제외된 금액) 이 입금된다.</div>
+  </div>
+</div>
+<div class="page-indicator">72 / 107</div>
+
+<div class="card" id="card72">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1291번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">73.</div>
+    <div class="q-text">안정성 지표 중 유동비율을 상승시키는 경영 활동으로 올바른 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card72', 1, 2)" data-num="1">① 장기차입금을 줄인다.</li>
+    <li onclick="checkAnswer('card72', 2, 2)" data-num="2">② 노후화된 차량운반구를 매각한다.</li>
+    <li onclick="checkAnswer('card72', 3, 2)" data-num="3">③ 종업원들의 노동생산성을 향상시킨다.</li>
+    <li onclick="checkAnswer('card72', 4, 2)" data-num="4">④ 만기가 1년 이내가 된 장기차입금을 유동성 대체한다.</li>
+    <li onclick="checkAnswer('card72', 5, 2)" data-num="5">⑤ 보유하고 있는 현금을 이용하여 기계장치를 취득한다.</li>
+    </ul>
+    <div class="answer-result" id="card72-result"></div>
+  </div>
+  <div class="explanation" id="card72-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 유동자산을 유동부채로 나눈 비율로, 유동비율은 기업이 보유하는 지급능력, 또는 그 신용능력을 판단하는 분석지표다. 유동자산은 1년 이내에 현금화할 수 있는 자산이며, 유동부채는 1년 이내에 갚아야 하는 부채다. 장기차입금(비유동부채)의 경우, 만기가 1년 이내가 되면 유동성장기부채로 유동성대체(유동부채)가 된다. 이렇게 되면 유동비율은 하락한다. 단기차입금(유동부채)로 전환하면 유동비율은 하락한다. 장기차입금(비유동부채)발행을 줄이고 종업원의 노동생산성을 향상시켜도 유동비율에는 아무 영향을 가져오지 않는다. 또한 현금(유동자산)으로 기계장치(비유동자산)를 취득하면 유동비율을 하락시킨다. 노후화된 차량운반구(유형자산)를 매각하면 현금(유동자산)이 유입돼 유동비율을 상승시킨다.</div>
+  </div>
+</div>
+<div class="page-indicator">73 / 107</div>
+
+<div class="card" id="card73">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1292번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">74.</div>
+    <div class="q-text">아래 재무활동이 해당 기업의 재무지표에 미치는 영향을 올바르게 추론하지 않은 것은? (단, 자금 차입과 같은 다른 재무활동의 변화는 없다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:53.696062700" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card73', 1, 4)" data-num="1">① 자본금은 변동이 없다.</li>
+    <li onclick="checkAnswer('card73', 2, 4)" data-num="2">② 주당순이익은 감소한다.</li>
+    <li onclick="checkAnswer('card73', 3, 4)" data-num="3">③ 발행주식 수가 증가한다.</li>
+    <li onclick="checkAnswer('card73', 4, 4)" data-num="4">④ 순자산부채비율이 하락한다.</li>
+    <li onclick="checkAnswer('card73', 5, 4)" data-num="5">⑤ 자기자본이익률ROE은 변동이 없다.</li>
+    </ul>
+    <div class="answer-result" id="card73-result"></div>
+  </div>
+  <div class="explanation" id="card73-expl">
+    <div class="label">해설</div>
+    <div class="text">액면분할이란 액면가를 낮추는 것을 의미한다. 예를 들어 액면가가 5,000원인 주식을 500원으로 조정하는 대신 발행주식 수가 10배로 늘어나는 것을 의미한다. 기업의 자본금은 액면가에 발행주식 수를 곱한 금액인데, 액면분할은 자본금과 순자산에는 변동이 없다. 또한, 자금 차입과 같은 다른 재무활동이 없기 때문에 순자산부채비율과 자기자본이익률도 변동이 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">74 / 107</div>
+
+<div class="card" id="card74">
+  <div class="card-header">
+    <span class="test-num">매경TEST 1293번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">75.</div>
+    <div class="q-text">다음에서 설명하는 재무비율은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:16:54.077123400" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card74', 1, 2)" data-num="1">① 부채비율</li>
+    <li onclick="checkAnswer('card74', 2, 2)" data-num="2">② 유동비율</li>
+    <li onclick="checkAnswer('card74', 3, 2)" data-num="3">③ 이자보상비율</li>
+    <li onclick="checkAnswer('card74', 4, 2)" data-num="4">④ 총자산회전율</li>
+    <li onclick="checkAnswer('card74', 5, 2)" data-num="5">⑤ 총자산이익률</li>
+    </ul>
+    <div class="answer-result" id="card74-result"></div>
+  </div>
+  <div class="explanation" id="card74-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 유동부채 대비 유동자산의 비율(=유동자산÷유동부채)로 기업의 단기부채에 대한 지급능력을 평가하는 대표적인 안정성 지표이다. 유동자산은 1년 이내에 현금화되는 자산으로 매출채권과 재고자산이 포함되며 유동부채는 1년 이내에 갚아야 할 부채이다. 이 비율이 100% 미만인 기업은 유동성 위험을 보일 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">75 / 107</div>
+
+<div class="card" id="card75">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3002번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">76.</div>
+    <div class="q-text">A기업은 2009년 5월 말 열린 기업설명회(IR)에서 2009년 2분기에 25%의 순수익 증가가 예측된다고 발표했다. 그러나 2009년 7월 2분기 실제 실적 발표에서 확인된 2분기 순수익은 예측치보다 낮지만, A기업 창업 이래 최대 수준인 20% 증가를 기록했다. 효율적 시장 가설에 따르고 다른 모든 조건들은 변하지 않았다면, 실제 순수익 변화가 확인된 시점의 주식시장에서는 어떤 변화가 일어나겠는가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card75', 1, 4)" data-num="1">① A기업 주식 가격이 상승한다.</li>
+    <li onclick="checkAnswer('card75', 2, 4)" data-num="2">② A기업과 경쟁 관계에 있는 B기업 주식 가격이 하락한다.</li>
+    <li onclick="checkAnswer('card75', 3, 4)" data-num="3">③ 실적 발표 직후에는 A기업 주식 가격이 하락하다가 일정 시간이 흐른 후에 다시 상승한다.</li>
+    <li onclick="checkAnswer('card75', 4, 4)" data-num="4">④ A기업 주식 가격이 하락한다.</li>
+    <li onclick="checkAnswer('card75', 5, 4)" data-num="5">⑤ A기업 주식 가격은 변화하지 않는다.</li>
+    </ul>
+    <div class="answer-result" id="card75-result"></div>
+  </div>
+  <div class="explanation" id="card75-expl">
+    <div class="label">해설</div>
+    <div class="text">효율적 시장 가설에 따르면 어떤 자산의 가격은 가능한 한 모든 정보를 동원한 최선의 예측과 동일한 수준에서 결정되고, 형성된 가격은 새로운 정보가 추가될 때 즉각적으로 추가된 정보를 반영해서 변화한다. 문제에서 A기업이 2009년 5월 말에 개최한 기업설명회에서 2분기에 25%의 순수익 증가가 예측된다고 발표했기 때문에 5월 말 A기업 주식 가격은 25% 순수익 증가가 반영돼 형성된다. 하지만 실제 확인된 순수익 증가가 20%였다면, 이미 주식 가격에 반영돼 있는 25% 순수익 증가에 미치지 못하기 때문에 실적 발표 이후 A기업 주식 가격은 하락하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">76 / 107</div>
+
+<div class="card" id="card76">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3012번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">77.</div>
+    <div class="q-text">주가수익비율(PER)은 특정 주식 또는 주식시장 전체의 과대 또는 과소 평가의 지표로 사용된다. 다음 &lt;보기&gt; 중 PER에 대한 설명으로 옳은 것을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T10:47:25.354551" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card76', 1, 3)" data-num="1">① a,b,c</li>
+    <li onclick="checkAnswer('card76', 2, 3)" data-num="2">② a,b,d</li>
+    <li onclick="checkAnswer('card76', 3, 3)" data-num="3">③ a,d,e</li>
+    <li onclick="checkAnswer('card76', 4, 3)" data-num="4">④ b,c,e</li>
+    <li onclick="checkAnswer('card76', 5, 3)" data-num="5">⑤ c,d,e</li>
+    </ul>
+    <div class="answer-result" id="card76-result"></div>
+  </div>
+  <div class="explanation" id="card76-expl">
+    <div class="label">해설</div>
+    <div class="text">주가수익비율(PER)은 현재 주가를 주당순이익으로 나눈 것으로 투자지표 중 하나로 사용되고 있다. PER가 높으면 기업이 영업활동으로부터 벌어들인 이익에 비해 주가가 높게 형성되었으며 PER가 낮으면 이익 대비 주가가 낮게 형성되었다고 해석할 수 있다. 따라서 개별주식의 경우는 해당 산업 평균 PER와의 비교를 통해 주가의 과대, 과소여부를 판단할 수 있으며 전체 주식시장의 경우는 국가 산업의 발전정도에 따른 적정 PER를 산정해 과열여부를 알 수 있다. PER에 영향을 미치는 요인은 상당히 많다. 먼저 자기자본이익률이 높으면 기업의 성장에 좋은 기회를 제공하는 것이므로 PER는 증가한다. 또한 발생한 이익에 대한 유보율이 높을수록 PER는 증가한다. 단 자기자본이익률이 자본조달비용보다 높은 경우에 한해 이 관계가 성립한다. 즉 자기자본이익률이 자본조달비용보다 낮은 경우에는 유보율이 높아져 재투자를 할수록 손해를 보게 되므로 기업의 가치는 오히려 하락하게 된다. 이와 같은 논리로 시중금리가 상승하면 자본조달 비용이 높아져 PER는 낮아지게 된다. 한편 성장가능성이 높은 벤처기업의 경우 성장률이 자본비용에 비해 상대적으로 빨리 증가하기 때문에 PER는 낮게 된다. 또한 PER는 일반적으로 배당금이나 이익의 기대 성장률을 나타내는 대용치로도 사용된다.</div>
+  </div>
+</div>
+<div class="page-indicator">77 / 107</div>
+
+<div class="card" id="card77">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3013번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">78.</div>
+    <div class="q-text">다음 &lt;보기&gt; 중 공매도에 대한 설명 중 옳은 것을 모두 고른다면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T10:47:58.525004" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card77', 1, 2)" data-num="1">① a,b</li>
+    <li onclick="checkAnswer('card77', 2, 2)" data-num="2">② a,c</li>
+    <li onclick="checkAnswer('card77', 3, 2)" data-num="3">③ a,d</li>
+    <li onclick="checkAnswer('card77', 4, 2)" data-num="4">④ b,c</li>
+    <li onclick="checkAnswer('card77', 5, 2)" data-num="5">⑤ b,d</li>
+    </ul>
+    <div class="answer-result" id="card77-result"></div>
+  </div>
+  <div class="explanation" id="card77-expl">
+    <div class="label">해설</div>
+    <div class="text">공매도(short sale)란 먼저 주식을 빌려 매도한 후에 해당 주식을 매입하여 되갚아 이익을 시현하는 투자전략이다. 예를 들어 A주식의 현재가치가 1만원이고 주가하락이 예상되는 경우 투자자는 A주식을 빌려 매도한다. 이후 예상대로 8000원으로 하락했다면 시장에서 A주식을 매입해 증권사에 주식을 상환하면 2000원의 이익을 시현할 수 있는 것이다. 공매도는 크게 주식을 차입한 후에 매도주문을 내는 차입공매도(covered short selling)와 주식을 보유하고 있지 않은 상태에서 매도주문을 내는 무차입공매도(naked short selling)로 구분할 수 있는데 국내에서는 차입공매도만을 허용하고 있다. 한편 실무에서는 대주 또는 대차거래와 혼용해서 사용되는데 정확하게는 기관과 개인투자자 간의 주식 대여는 대주거래로, 기관 간 주식대여는 대차거래로 불린다. 공매도는 이같이 대여한 주식을 실제로 주식시장에서 매도하는 행위를 일컫는 것으로 단순히 주식대여 관계를 나타내는 대주, 대차거래와는 엄밀한 의미에서는 다른 개념이다. 2006년부터 지난해 9월 말까지 총공매도금액 62조원 중 외국인투자자의 거래규모가 55조원으로 나타났다.</div>
+  </div>
+</div>
+<div class="page-indicator">78 / 107</div>
+
+<div class="card" id="card78">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3032번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">79.</div>
+    <div class="q-text">선물에 투자한 A의 증거금 수준이 아래와 같을 때, 계좌 잔액이 1500만원이 될 경우 A가 취해야 하는 올바른 조치는?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:04.405111300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card78', 1, 5)" data-num="1">① 포지션이 강제적으로 청산된다.</li>
+    <li onclick="checkAnswer('card78', 2, 5)" data-num="2">② 신규주문을 통해 증거금을 높인다.</li>
+    <li onclick="checkAnswer('card78', 3, 5)" data-num="3">③ 현금 2천만원을 추가로 입금한다.</li>
+    <li onclick="checkAnswer('card78', 4, 5)" data-num="4">④ 계좌잔액을 2천만원으로 회복시킨다.</li>
+    <li onclick="checkAnswer('card78', 5, 5)" data-num="5">⑤ 계좌잔액을 3천만원으로 회복시킨다.</li>
+    </ul>
+    <div class="answer-result" id="card78-result"></div>
+  </div>
+  <div class="explanation" id="card78-expl">
+    <div class="label">해설</div>
+    <div class="text">선물계약 당시 지불해야 하는 증거금을 개시증거금이라고 하며, 일일정산 과정에서 손익을 정산한 후 포지션을 유지하기 위해 요구되는 증거금을 유지증거금이라고 한다. 평가손익이 발생해 계좌 잔액이 유지증거금 이하로 떨어지게 되면 마진콜이 발동하고, 포지션 유지를 위해 추가로 증거금을 납부해야 한다. 이때 투자자는 계좌 잔액을 개시증거금 수준으로 회복시켜야 포지션을 유지할 수 있으며, 청산주문이라 할지라도 증거금을 증가시키는 신규주문은 제한된다. 만약 마진콜에 즉시 대응하지 못할 경우 거래소는 반대매매를 통해 투자자의 포지션을 청산하게 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">79 / 107</div>
+
+<div class="card" id="card79">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3035번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">80.</div>
+    <div class="q-text">A사의 2017년, 2018년 재무제표의 일부이다. 이에 대한 올바른 분석은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:05.051657100" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card79', 1, 3)" data-num="1">① (가)보다 (나)가 더 크다.</li>
+    <li onclick="checkAnswer('card79', 2, 3)" data-num="2">② 이자보상배율은 전년 대비 상승했다.</li>
+    <li onclick="checkAnswer('card79', 3, 3)" data-num="3">③ 유동비율이 하락해 유동성이 악화됐다.</li>
+    <li onclick="checkAnswer('card79', 4, 3)" data-num="4">④ 순자산부채비율은 전년 대비 하락해 재정 건전성이 개선됐다.</li>
+    <li onclick="checkAnswer('card79', 5, 3)" data-num="5">⑤ 자기자본영업이익률(ROE)이 전년 대비 하락해 수익성이 악화됐다.</li>
+    </ul>
+    <div class="answer-result" id="card79-result"></div>
+  </div>
+  <div class="explanation" id="card79-expl">
+    <div class="label">해설</div>
+    <div class="text">재무상태표 등식에 따르면 &#39;자산=부채+자본&#39;이므로 자본총계는 자산총계에서 부채총계를 빼면 된다. 따라서 (가)는 2000억원, (나)는 1500억원이다. 대표적인 기업의 안전성 지표로, 이자보상비율과 순자산부채비율, 유동비율이 있다. A사의 이자보상비율(영업이익/이자비용)은 전년 대비 하락했으며, 2018년 이자보상비율은 1보다 작아 기업이 영업활동으로 번 이익으로 금융비용을 감당할 수 없는 상태인 것을 알 수 있다. 순자산부채비율(부채/자본)은 전년 대비 상승해 기업의 건전성이 악화됐다. 유동비율(유동자산/유동부채)은 기업의 단기부채 상환 능력을 측정하는 지표로 전년 대비 하락해 유동성이 악화됐다. 수익성 지표인 자기자본영업이익률(=영업이익/자기자본)은 전년 대비 상승했다.</div>
+  </div>
+</div>
+<div class="page-indicator">80 / 107</div>
+
+<div class="card" id="card80">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3041번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">81.</div>
+    <div class="q-text">다음에서 설명하는 재무비율은? 기업의 안정성을 분석하는 비율로, 1년 이내에 현금화되는 자산이 갚아야 할 부채보다 많으면 단기지급능력이 양호하다고 판단함. 단, 매출채권 회수와 재고자산 판매가 부진하면 이 비율이 높아도 유동성에 문제가 생길 수 있음.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card80', 1, 2)" data-num="1">① 부채비율</li>
+    <li onclick="checkAnswer('card80', 2, 2)" data-num="2">② 유동비율</li>
+    <li onclick="checkAnswer('card80', 3, 2)" data-num="3">③ 이자보상비율</li>
+    <li onclick="checkAnswer('card80', 4, 2)" data-num="4">④ 총자산회전율</li>
+    <li onclick="checkAnswer('card80', 5, 2)" data-num="5">⑤ 총자산이익률</li>
+    </ul>
+    <div class="answer-result" id="card80-result"></div>
+  </div>
+  <div class="explanation" id="card80-expl">
+    <div class="label">해설</div>
+    <div class="text">유동비율은 유동부채 대비 유동자산의 비율(=유동자산÷유동부채)로 기업의 단기부채에 대한 지급능력을 평가하는 대표적인 안정성 지표이다. 유동자산은 1년 이내에 현금화되는 자산으로 매출채권과 재고자산이 포함되며 유동부채는 1년 이내에 갚아야 할 부채이다. 이 비율이 100% 미만인 기업은 유동성 위험을 보일 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">81 / 107</div>
+
+<div class="card" id="card81">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3046번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">82.</div>
+    <div class="q-text">다음 중 주당순이익에 대한 올바르지 않은 설명은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card81', 1, 3)" data-num="1">① 무상증자는 주당순이익을 감소시킨다.</li>
+    <li onclick="checkAnswer('card81', 2, 3)" data-num="2">② 유상증자는 주당순이익을 감소시킨다.</li>
+    <li onclick="checkAnswer('card81', 3, 3)" data-num="3">③ 주식배당은 주당순이익을 증가시킨다.</li>
+    <li onclick="checkAnswer('card81', 4, 3)" data-num="4">④ 당기순이익의 증가는 주당순이익을 증가시킨다.</li>
+    <li onclick="checkAnswer('card81', 5, 3)" data-num="5">⑤ 전환사채의 주식 전환은 주당순이익을 감소시킨다.</li>
+    </ul>
+    <div class="answer-result" id="card81-result"></div>
+  </div>
+  <div class="explanation" id="card81-expl">
+    <div class="label">해설</div>
+    <div class="text">주당순이익(EPS)은 당기순이익을 발행 주식 수로 나눈 것으로 주식 1주당 얼마만큼의 이익을 창출했는지 측정하는 지표이다. 무상증자와 유상증자는 모두 발행 주식 수를 증가시켜 주당순이익을 감소시킨다. 전환사채의 주식 전환과 주식배당 또한 발행 주식 수가 증가해 주당순이익을 감소시키게 된다. 주당순이익의 분자인 당기순이익의 증가는 EPS를 높이는 효과가 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">82 / 107</div>
+
+<div class="card" id="card82">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3049번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">83.</div>
+    <div class="q-text">아래 사례를 읽고 A사의 재무활동 이후 순자산 부채비율을 구하면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:07.778369500" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card82', 1, 3)" data-num="1">① 20%</li>
+    <li onclick="checkAnswer('card82', 2, 3)" data-num="2">② 25%</li>
+    <li onclick="checkAnswer('card82', 3, 3)" data-num="3">③ 40%</li>
+    <li onclick="checkAnswer('card82', 4, 3)" data-num="4">④ 45%</li>
+    <li onclick="checkAnswer('card82', 5, 3)" data-num="5">⑤ 50%</li>
+    </ul>
+    <div class="answer-result" id="card82-result"></div>
+  </div>
+  <div class="explanation" id="card82-expl">
+    <div class="label">해설</div>
+    <div class="text">자산총계(=유동자산+비유동자산)는 100억원이고 부채총계는 50억원으로 회계등식(자산=부채+자본)에 의해 자본총계는 50억원으로 구할 수 있다. 이 회사가 유상증자 25억원을 실행하면 자기자본은 75억원으로 증가하며, 유입된 현금 25억원으로 차입금 20억원을 상환하면 부채는 30억원이 되며, 순자산 부채비율은 40%(=30억원/75억원)가 된다.</div>
+  </div>
+</div>
+<div class="page-indicator">83 / 107</div>
+
+<div class="card" id="card83">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3050번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">84.</div>
+    <div class="q-text">유상증자 활동이 A사에 미치는 영향 중 가장 거리가 먼 것은? (단, 이외의 수익·주가 흐름은 고려하지 않는다.)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card83', 1, 4)" data-num="1">① 현금이 유입된다.</li>
+    <li onclick="checkAnswer('card83', 2, 4)" data-num="2">② 자본금이 증가한다.</li>
+    <li onclick="checkAnswer('card83', 3, 4)" data-num="3">③ 발행주식 수가 증가한다.</li>
+    <li onclick="checkAnswer('card83', 4, 4)" data-num="4">④ 주당순이익(EPS)이 상승한다.</li>
+    <li onclick="checkAnswer('card83', 5, 4)" data-num="5">⑤ 기존 주주의 지분이 희석된다.</li>
+    </ul>
+    <div class="answer-result" id="card83-result"></div>
+  </div>
+  <div class="explanation" id="card83-expl">
+    <div class="label">해설</div>
+    <div class="text">유상증자란 기업이 신주를 발행해 자금을 조달하는 것을 의미한다. 유상증자는 자본금이 증가할 뿐만 아니라 자본총계도 증가한다. 현금 유입으로 차입금의 상환 또는 설비투자를 위한 자금 확보가 가능해진다. 반면 신주 발행을 통해 발행주식 수가 증가해 기존 주주의 지분이 희석되며 주당순이익(EPS)은 하락한다.</div>
+  </div>
+</div>
+<div class="page-indicator">84 / 107</div>
+
+<div class="card" id="card84">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3056번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">85.</div>
+    <div class="q-text">아래와 같은 재무활동이 해당 기업의 재무지표에 미치는 영향에 대한 추론으로 올바르지 않은 것은? (단, 자금 차입과 같은 다른 재무활동의 변화는 없다.)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:09.095255300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card84', 1, 4)" data-num="1">① 자본금은 변동이 없다.</li>
+    <li onclick="checkAnswer('card84', 2, 4)" data-num="2">② 주당순이익은 감소한다.</li>
+    <li onclick="checkAnswer('card84', 3, 4)" data-num="3">③ 발행 주식 수가 증가한다.</li>
+    <li onclick="checkAnswer('card84', 4, 4)" data-num="4">④ 순자산부채비율이 하락한다.</li>
+    <li onclick="checkAnswer('card84', 5, 4)" data-num="5">⑤ 자기자본이익률(ROE)은 변동이 없다.</li>
+    </ul>
+    <div class="answer-result" id="card84-result"></div>
+  </div>
+  <div class="explanation" id="card84-expl">
+    <div class="label">해설</div>
+    <div class="text">액면분할이란 액면가를 낮추는 것을 의미한다. 예를 들어 액면가가 5000원인 주식을 500원으로 조정하는 대신 발행 주식 수가 10배로 늘어나는 것을 의미한다. 기업의 자본금은 액면가에 발행 주식 수를 곱한 금액인데, 액면분할은 자본금과 순자산에는 변동이 없다. 또한 자금 차입과 같은 다른 재무활동이 없기 때문에 순자산부채비율과 자기자본이익률도 변동이 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">85 / 107</div>
+
+<div class="card" id="card85">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3059번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">86.</div>
+    <div class="q-text">다음 중 회사채를 발행해 자금 조달을 할 때 해당 기업에 미치는 영향 중 올바르지 않은 것은? (단, 회사채는 일반 채권만 해당한다.)</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card85', 1, 3)" data-num="1">① 자기자본부채비율이 상승함</li>
+    <li onclick="checkAnswer('card85', 2, 3)" data-num="2">② 재무 활동에 따른 현금 유입이 증가함</li>
+    <li onclick="checkAnswer('card85', 3, 3)" data-num="3">③ 과세소득의 증가로 법인세 상승 효과가 있음</li>
+    <li onclick="checkAnswer('card85', 4, 3)" data-num="4">④ 자기자본 조달과 달리 이자비용이 발생해 손익 변화가 있음</li>
+    <li onclick="checkAnswer('card85', 5, 3)" data-num="5">⑤ 과도한 자금 조달 시 향후 신용평가에 부정적인 평가를 받을 수 있음</li>
+    </ul>
+    <div class="answer-result" id="card85-result"></div>
+  </div>
+  <div class="explanation" id="card85-expl">
+    <div class="label">해설</div>
+    <div class="text">회사채로 자금을 조달하면 기업 입장에서는 현금이 유입돼 자산이 증가하지만 부채도 증가해 자기자본부채비율(=부채/자기자본)이 상승한다. 여기서 자기자본은 자본을 의미하며 부채는 타인 자본이라고도 부른다. 또 은행 차입으로 인한 현금 유입, 회사채나 주식 발행으로 인한 현금 유입은 현금흐름표상 &#39;재무 활동에 따른 현금 흐름&#39;을 변동시킨다. 또 주식 발행으로 자금을 조달하는 유상증자와 달리 회사채 발행은 이자비용이 발생해 손익 변화가 있다. 부채 조달은 이자비용 증가로 과세소득이 감소해 법인세가 절감되는 효과가 있다. 하지만 과도한 부채 조달은 향후 기업의 신용평가에 부정적인 평가를 불러올 수 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">86 / 107</div>
+
+<div class="card" id="card86">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3073번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">87.</div>
+    <div class="q-text">기업공개(IPO)란 기업이 처음으로 거래소에 주식을 상장시키는 재무활동을 말한다. 다음 중 IPO에 대한 올바른 설명을 |보기|에서 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:11.282092300" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card86', 1, 5)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card86', 2, 5)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card86', 3, 5)" data-num="3">③ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card86', 4, 5)" data-num="4">④ ㉢, ㉤</li>
+    <li onclick="checkAnswer('card86', 5, 5)" data-num="5">⑤ ㉣, ㉤</li>
+    </ul>
+    <div class="answer-result" id="card86-result"></div>
+  </div>
+  <div class="explanation" id="card86-expl">
+    <div class="label">해설</div>
+    <div class="text">기업은 IPO를 통해 주식시장에서 자기자본을 조달할 수 있다. 자기자본은 기업이 장기적으로 활용할 수 있는 자금으로 자기자본 증가는 기업의 재무 건전성을 강화시킨다. IPO 후에는 지배구조가 폐쇄적인 구조에서 소유와 경영이 분리되는 개방적인 형태로 전환되므로 전문 경영인에 의한 효율적인 조직 운영이 가능하다. 또 발행 주식을 스톡옵션으로 활용할 수 있어 우수인력 유치가 가능하다. 하지만 소유권이 분산됨에 따라 대주주 경영권이 약해지고, 의사결정 속도가 더뎌질 수 있다. 지분 구조가 취약한 기업이 IPO를 하면 적대적 인수·합병(M&amp;A) 위험에 노출될 수도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">87 / 107</div>
+
+<div class="card" id="card87">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3079번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">88.</div>
+    <div class="q-text">자기자본이익률(ROE)과 총자산순이익률(ROA)은 기업 수익성을 측정하는 대표적인 재무분석 지표다. 어떤 상장기업의 재무분석 결과 ROE가 ROA보다 훨씬 크게 나타날 때 이를 올바르게 분석한 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card87', 1, 4)" data-num="1">① 현재 기업의 주가는 고평가됐다.</li>
+    <li onclick="checkAnswer('card87', 2, 4)" data-num="2">② 수익성 둔화가 나타나고 있다.</li>
+    <li onclick="checkAnswer('card87', 3, 4)" data-num="3">③ 낮은 부채비율로 안정적인 재무구조를 가진다.</li>
+    <li onclick="checkAnswer('card87', 4, 4)" data-num="4">④ 타인자본의 레버리지 효과를 활용해 수익을 내고 있다.</li>
+    <li onclick="checkAnswer('card87', 5, 4)" data-num="5">⑤ 기업이 창출한 영업이익으로 이자비용을 충당하기 어렵다.</li>
+    </ul>
+    <div class="answer-result" id="card87-result"></div>
+  </div>
+  <div class="explanation" id="card87-expl">
+    <div class="label">해설</div>
+    <div class="text">ROE(Return On Equity)는 순이익을 자본으로 나눈 비율이고, ROA(Return On Assets)는 순이익을 총자산(타인자본과 자기자본의 합계)으로 나눈 비율이다. 두 지표 분자에 공통적으로 들어가는 당기순이익은 자기자본뿐만 아니라 타인자본을 활용해서 증가시킬 수 있다. 즉 자기자본이 적은 기업이라도 타인자본을 활용하면 많은 수익을 내는 것이 가능하다. 이러한 효과는 ROA와 ROE를 통해 확인할 수 있다. 문제와 같이 ROE가 ROA에 비해 훨씬 크게 나타나는 경우가 이에 해당한다.</div>
+  </div>
+</div>
+<div class="page-indicator">88 / 107</div>
+
+<div class="card" id="card88">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3089번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">89.</div>
+    <div class="q-text">다음에서 설명하는 이 제도는? 이 제도는 의결정족수 미달로 인해 주주총회가 무산되는 것을 막기 위해 도입됐다. 주주 100명 중 40명이 주총에 참석해 찬반 7대3으로 표결했다면 불참한 60명도 찬반 7대3으로 투표했다고 간주한다.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card88', 1, 2)" data-num="1">① 오픈보팅(Open Voting)</li>
+    <li onclick="checkAnswer('card88', 2, 2)" data-num="2">② 섀도보팅(Shadow Voting)</li>
+    <li onclick="checkAnswer('card88', 3, 2)" data-num="3">③ 클로즈드보팅(Closed Voting)</li>
+    <li onclick="checkAnswer('card88', 4, 2)" data-num="4">④ 어프루벌보팅(Approval Voting)</li>
+    <li onclick="checkAnswer('card88', 5, 2)" data-num="5">⑤ 프레퍼렌셜보팅(Preferential Voting)</li>
+    </ul>
+    <div class="answer-result" id="card88-result"></div>
+  </div>
+  <div class="explanation" id="card88-expl">
+    <div class="label">해설</div>
+    <div class="text">주주총회에 참여하지 않아도 투표한 것으로 간주해 정족수를 채우고 다른 주주들의 투표 비율을 의안 결의에 그대로 적용하는 제도를 섀도보팅(Shadow Voting)이라고 한다. 이 제도는 주주총회의 원활한 진행을 위해 1991년 도입됐다.</div>
+  </div>
+</div>
+<div class="page-indicator">89 / 107</div>
+
+<div class="card" id="card89">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3092번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">90.</div>
+    <div class="q-text">작년 배럴당 100달러를 넘었던 유가가 최근에는 배럴당 50달러 이하로 급락했다. 이러한 유가 하락의 영향이 기업의 재무 상황에 미치는 가능성을 유추해 볼 때 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card89', 1, 5)" data-num="1">① 해운사의 영업이익 증가</li>
+    <li onclick="checkAnswer('card89', 2, 5)" data-num="2">② 항공사의 영업이익 증가</li>
+    <li onclick="checkAnswer('card89', 3, 5)" data-num="3">③ 발전회사의 생산원가 하락</li>
+    <li onclick="checkAnswer('card89', 4, 5)" data-num="4">④ 완성차 제조사의 매출 증가</li>
+    <li onclick="checkAnswer('card89', 5, 5)" data-num="5">⑤ 정유회사의 재고 평가이익 증가</li>
+    </ul>
+    <div class="answer-result" id="card89-result"></div>
+  </div>
+  <div class="explanation" id="card89-expl">
+    <div class="label">해설</div>
+    <div class="text">국제 유가가 하락하면 석유를 연료로 사용하는 해운·항공사는 운행 비용이 줄어 영업이익이 증가하며, 발전회사 역시 유가 하락으로 생산원가가 감소한다. 자동차 산업에서는 유가가 하락하면 차량 유지비가 감소해 자동차 구매량이 전보다 늘어 매출이 증가한다. 반면 미리 원유를 구매하는 정유사의 경우 재고자산의 평가이익보다는 오히려 평가손실 가능성이 높다.</div>
+  </div>
+</div>
+<div class="page-indicator">90 / 107</div>
+
+<div class="card" id="card90">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3103번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">91.</div>
+    <div class="q-text">주주와 전문경영인 사이에 정보비대칭과 이해상충으로 발생하는 대리인 문제의 해결방안이 아닌 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card90', 1, 2)" data-num="1">① 스톡옵션 체계 강화</li>
+    <li onclick="checkAnswer('card90', 2, 2)" data-num="2">② 주식의 분산소유 활성화</li>
+    <li onclick="checkAnswer('card90', 3, 2)" data-num="3">③ 채권단에 의한 기업 감시</li>
+    <li onclick="checkAnswer('card90', 4, 2)" data-num="4">④ 적대적 M&amp;A시장의 활성화</li>
+    <li onclick="checkAnswer('card90', 5, 2)" data-num="5">⑤ 회계정보 공시 및 투명성 강화</li>
+    </ul>
+    <div class="answer-result" id="card90-result"></div>
+  </div>
+  <div class="explanation" id="card90-expl">
+    <div class="label">해설</div>
+    <div class="text">대리인 문제는 회사의 주주와 실제 경영인 서로 달라 발생하는 문제이다. 이를 해결하는 방법으로는 우선 정보비대칭을 줄이는 방법이 있다. 회계정보 공시를 강화하거나 기업 정보의 투명성을 높이는 것이다. 적대적 M&amp;A 시장을 활성화시킨다든지 채권단 등과 같은 자본시장의 제도적 장치를 이용해 경영진의 도덕적 해이를 방지하는 방법도 있다. 또 견제 대신 당근을 활용할 수도 있다. 대표적인 것이 스톡옵션이다. 스톡옵션은 주주와 경영자의 이해를 서로 일치시키는 일종의 성과급과 같다. 하지만 분산된 주주들은 경영진을 엄격하게 감독할 유인을 갖지 못한다.</div>
+  </div>
+</div>
+<div class="page-indicator">91 / 107</div>
+
+<div class="card" id="card91">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3113번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">92.</div>
+    <div class="q-text">다음에서 설명하는 이것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:27:47.346197" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card91', 1, 3)" data-num="1">① 배심원제</li>
+    <li onclick="checkAnswer('card91', 2, 3)" data-num="2">② 단체소송제</li>
+    <li onclick="checkAnswer('card91', 3, 3)" data-num="3">③ 집단소송제</li>
+    <li onclick="checkAnswer('card91', 4, 3)" data-num="4">④ 선정당사자제</li>
+    <li onclick="checkAnswer('card91', 5, 3)" data-num="5">⑤ 소송대리인제</li>
+    </ul>
+    <div class="answer-result" id="card91-result"></div>
+  </div>
+  <div class="explanation" id="card91-expl">
+    <div class="label">해설</div>
+    <div class="text">해설이 제공되지 않은 문제입니다.</div>
+  </div>
+</div>
+<div class="page-indicator">92 / 107</div>
+
+<div class="card" id="card92">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3123번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">93.</div>
+    <div class="q-text">회사가 청산할 경우 관련 경제 주체들은 해당 회사의 잔여재산에 청구권을 행사할 수 있는데, 다음 중 청구권이 가장 후순위인 주체는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card92', 1, 1)" data-num="1">① 주주</li>
+    <li onclick="checkAnswer('card92', 2, 1)" data-num="2">② 채권자</li>
+    <li onclick="checkAnswer('card92', 3, 1)" data-num="3">③ 세무당국</li>
+    <li onclick="checkAnswer('card92', 4, 1)" data-num="4">④ 회사직원</li>
+    <li onclick="checkAnswer('card92', 5, 1)" data-num="5">⑤ 원료공급업체</li>
+    </ul>
+    <div class="answer-result" id="card92-result"></div>
+  </div>
+  <div class="explanation" id="card92-expl">
+    <div class="label">해설</div>
+    <div class="text">회사가 파산을 할 때 법정관리 신청을 하거나 청산 절차를 밟을 수 있는데, 청산을 할 경우 남은 재산에 대해 청구하는 경제 주체는 세금당국, 회사근로자, 원료나 부품 공급업체, 채권자, 주주 등이 있다. 이들 가운데 상법상 청구권이 가장 후순위인 주체는 주주다. 일반적으로 주주는 회사의 채무에 대해서 책임을 지지 않는 대신 회사의 청산 후 잔여재산에 대해서는 가장 나중의 권리를 갖는다.</div>
+  </div>
+</div>
+<div class="page-indicator">93 / 107</div>
+
+<div class="card" id="card93">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3140번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">94.</div>
+    <div class="q-text">기업의 채권단이 부도 위기에 처한 기업을 회생시키기 위해 해당 기업과의 합의를 통해 출자전환, 이자감면, 상환유예와 같은 지원을 해주는 제도는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card93', 1, 3)" data-num="1">① 법정관리</li>
+    <li onclick="checkAnswer('card93', 2, 3)" data-num="2">② 인수합병</li>
+    <li onclick="checkAnswer('card93', 3, 3)" data-num="3">③ 워크아웃</li>
+    <li onclick="checkAnswer('card93', 4, 3)" data-num="4">④ 리엔지니어링</li>
+    <li onclick="checkAnswer('card93', 5, 3)" data-num="5">⑤ 리스트럭처링</li>
+    </ul>
+    <div class="answer-result" id="card93-result"></div>
+  </div>
+  <div class="explanation" id="card93-expl">
+    <div class="label">해설</div>
+    <div class="text">&#39;워크아웃&#39;은 1997년 말 한국 경제를 강타한 외환위기를 계기로 우리에게 익숙해진 용어다. 이후 한국 경제가 2000년대 초 침체에서 벗어나 회복 국면에 접어들면서 자취를 감춘 듯했다. 하지만 최근 가계 부채가 증가함에 따라 정부 차원에서 개인워크아웃을 활성화시키고 대형 건설사가 워크아웃을 신청하면서 워크아웃이라는 용어가 다시 세간의 주목을 받고 있다. 워크아웃의 어원은 1980년대 초 미국의 한 여배우가 다이어트 프로그램의 일환으로 만든 에어로빅 댄스 명칭이라고 한다. 이를 GE 최고경영자였던 잭 웰치가 기업 구조조정을 지칭하는 용어로 사용하면서 경영학계에서 대중화되었다. 웰치 회장은 워크아웃을 통해 비대한 GE의 효율성을 높이려고 노력했다. 웰치 회장은 구체적인 방안으로 3S를 모토로 삼았다. 기업을 단순화(Simplicity)시키고, 업무 처리에 신속성(Speed)을 높이며, 자신감(Self-confidence)을 가지고 추진해야 한다는 것이다. 한편 국내에서 워크아웃 개념은 주로 유동성 부족으로 부도 위기에 처한 기업을 회생시키는 구조조정 작업을 지칭해 사용되고 있다. 워크아웃 시행 여부는 기업에 자금을 대출해준 은행들과 채권자들의 합의를 통해 결정한다. 워크아웃 시행이 결정되면 채권단은 협의를 통해 기업의 회생을 위한 지원으로 대출금을 출자금으로 전환하거나 이자 및 원금상환을 유예 또는 상황에 따라 이자뿐만 아니라 원금을 삭감해주기도 한다. 그러나 워크아웃은 채권단의 자발적의 동의와 합의가 이루어져야 가능하다. 채권단들이 의견 조율에 실패하여 법적으로 합의 요건을 충족하지 못하면 해당 기업은 법원에 의해 청산 절차를 받거나 &#39;법정관리&#39;를 받게 된다. 만일 채권자들의 합의로 기업이 워크아웃이라는 새로운 기회를 얻게 되면 경영진은 사업을 정상적으로 회복하기 위한 노력을 이행해야 한다. 계열사를 정리하고 자산을 매각하며, 주력 사업을 정비하는 것과 같은 실질적인 구조조정 구체안을 실행에 옮겨야 한다.</div>
+  </div>
+</div>
+<div class="page-indicator">94 / 107</div>
+
+<div class="card" id="card94">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3146번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">95.</div>
+    <div class="q-text">다음 표는 (주)ABC의 유동자산과 관련한 재무비율이다. 표를 보고 분석한 내용으로 올바르지 않은 설명은? (단, 이 기업 자산 규모와 매출액은 산업평균 수준이다)</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:16.671127900" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card94', 1, 5)" data-num="1">① 재고자산을 비교적 많이 갖고 있다.</li>
+    <li onclick="checkAnswer('card94', 2, 5)" data-num="2">② 재고자산회전율이 산업평균보다 낮을 것이다.</li>
+    <li onclick="checkAnswer('card94', 3, 5)" data-num="3">③ 현금과 유가증권 보유 비중이 산업평균보다 낮다.</li>
+    <li onclick="checkAnswer('card94', 4, 5)" data-num="4">④ 자기자본부채비율이 산업평균 이상인지 알 수 없다.</li>
+    <li onclick="checkAnswer('card94', 5, 5)" data-num="5">⑤ 보수적으로 보면 산업평균 이상의 부채상환 능력을 가졌다.</li>
+    </ul>
+    <div class="answer-result" id="card94-result"></div>
+  </div>
+  <div class="explanation" id="card94-expl">
+    <div class="label">해설</div>
+    <div class="text">기업의 유동자산 구성 항목에 대한 분석력을 측정하는 문제다. 유동자산은 크게 현금과 예금, 유가증권 등 당좌자산과 반제품, 상품 등을 포함한 재고자산으로 구성돼 있다. 표를 보면 (주)ABC 유동비율은 산업평균보다 높지만 당좌비율은 더 낮다. 이는 (주)ABC 유동자산 항목 중 재고자산이 차지하는 비중이 높고 현금이나 유가증권 비중이 낮다는 것을 의미한다. (주)ABC 유동비율은 산업평균보다 높지만 당좌비율은 더 낮다. 현금 등 자산은 산업평균에 미치지 못해 보수적인 관점에서 볼 땐 부채상환 능력이 산업평균 이하임을 알 수 있다. 이 표에 자본규모에 대한 정보는 없다.</div>
+  </div>
+</div>
+<div class="page-indicator">95 / 107</div>
+
+<div class="card" id="card95">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3149번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">96.</div>
+    <div class="q-text">기업이 다수의 투자자로부터 자금을 조달할 목적으로 주식을 발행해 증권시장에 처음 상장시키는 과정을 가리키는 용어는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card95', 1, 1)" data-num="1">① 기업공개</li>
+    <li onclick="checkAnswer('card95', 2, 1)" data-num="2">② 직접공개</li>
+    <li onclick="checkAnswer('card95', 3, 1)" data-num="3">③ 우회상장</li>
+    <li onclick="checkAnswer('card95', 4, 1)" data-num="4">④ 주식공개매수</li>
+    <li onclick="checkAnswer('card95', 5, 1)" data-num="5">⑤ 디스클로저(disclosure)</li>
+    </ul>
+    <div class="answer-result" id="card95-result"></div>
+  </div>
+  <div class="explanation" id="card95-expl">
+    <div class="label">해설</div>
+    <div class="text">기업을 설립하거나 운영하려면 대규모 자금이 필요하다. 기업은 필요한 자금을 조달하기 위해 주로 증권시장을 이용하는데, 이 과정에서 기업 주식이 처음으로 증권시장에 상장되는 것을 기업공개라 한다. 기업공개는 개인이나 소수 주주로 구성된 폐쇄적인 소유구조인 기업이 일반 대중에게 주식을 공개하고 기업 재무내용을 공시하는 것으로 영어로는 IPO(Initial Public Offering)라고 부른다. 우리나라에서는 주로 거래소 시장이나 코스닥에 등록한다는 의미로 많이 쓰인다. 기업공개(IPO)는 단순히 주식을 증권거래소나 코스닥에 상장해 유통시키는 것 이상 의미를 지닌다. 상장하기 전 기업은 한정된 특정 개인들의 소유물이지만 상장된 이후 그 기업은 다수의 대중이 주식을 거래하는 공공 회사로 성격이 바뀐다. 이러한 공공성 때문에 기업을 상장하려면 재무 상태뿐만 아니라 기업의 총괄적인 사항을 심사받는다. 그뿐만 아니라 상장 후에는 모니터링 대상이 된다. 상장이 결정되면 기업 재정상태, 영업력 등을 반영한 주식 가격을 산정해 투자자를 공모한다. 신규 상장 기업의 공모가격은 일반적으로 시장 적정 가격보다 낮은 가격에 발행된다. 이 때문에 상장 초기에 단기 시세차익을 노리는 투자자들이 몰려 과열현상을 보이기도 한다. 주식을 발행하는 기업에는 자금 조달을 위해 공모가격이 높은 것이 유리할 수 있다. 그러나 지나치게 공모가격이 높으면 발행 주식이 시장에서 거래되지 않아 오히려 자금조달 비용이 증가하거나 기업공개를 주간한 증권사가 피해를 볼 수도 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">96 / 107</div>
+
+<div class="card" id="card96">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3168번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">97.</div>
+    <div class="q-text">기업들은 해외 채권발행 시 세계 각국 금융시장의 금리와 환율 등을 분석해 가장 유리한 조건으로 발행하고자 한다. 만약 한국 기업이 영국에서 미 달러화 표시채권을 발행하였다면 이를 무엇이라고 하는가?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card96', 1, 4)" data-num="1">① 김치본드</li>
+    <li onclick="checkAnswer('card96', 2, 4)" data-num="2">② 불독본드</li>
+    <li onclick="checkAnswer('card96', 3, 4)" data-num="3">③ 양키본드</li>
+    <li onclick="checkAnswer('card96', 4, 4)" data-num="4">④ 유로달러본드</li>
+    <li onclick="checkAnswer('card96', 5, 4)" data-num="5">⑤ 유로파운드본드</li>
+    </ul>
+    <div class="answer-result" id="card96-result"></div>
+  </div>
+  <div class="explanation" id="card96-expl">
+    <div class="label">해설</div>
+    <div class="text">유로본드란 발행기업이 소재 국가가 아닌 곳에서 발행하는 국제채권 중 하나로 발행기업이 외국에서 해당 국가의 통화가 아닌 제3국의 통화표시로 발행하는 채권을 일컫는데, 유로달러본드란 표시통화가 미 달러화인 경우를 의미한다.</div>
+  </div>
+</div>
+<div class="page-indicator">97 / 107</div>
+
+<div class="card" id="card97">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3183번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">98.</div>
+    <div class="q-text">최근 저금리 시대를 맞아 채권이 주목을 받고 있다. 다음 중 채권 가격 결정에 영향을 미치는 요인과 가장 거리가 먼 것을 고르시오.</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card97', 1, 5)" data-num="1">① 채권 액면가</li>
+    <li onclick="checkAnswer('card97', 2, 5)" data-num="2">② 표면금리</li>
+    <li onclick="checkAnswer('card97', 3, 5)" data-num="3">③ 시장금리</li>
+    <li onclick="checkAnswer('card97', 4, 5)" data-num="4">④ 채권 만기</li>
+    <li onclick="checkAnswer('card97', 5, 5)" data-num="5">⑤ 채권 발행 시점</li>
+    </ul>
+    <div class="answer-result" id="card97-result"></div>
+  </div>
+  <div class="explanation" id="card97-expl">
+    <div class="label">해설</div>
+    <div class="text">채권이란 정부, 공공기관, 특수법인과 주식회사 형태를 갖춘 기업 등이 투자자들에게서 비교적 장기로 자금을 조달하기 위해 발행한다. 채권 가격은 사람들이 생각하는 금리 수준에 따라 크게 달라진다. 예를 들어 채권 액면에 표시된 표면금리 10%짜리 채권이 있다고 하자. 만약 돈을 빌려줄 시점에 시장금리가 연 20%여서 그 정도 이자는 받아야 한다고 사람들이 생각한다면 채권 액면에 표시된 표면금리 10%는 지나치게 낮은 셈이다. 그렇다면 이 채권 가격을 매우 낮게 매길 것이다. 반대로 만약 시장금리를 고려할 때 이자는 연 5%면 충분하다고 생각한다면 표면금리 10%짜리 채권은 몸값이 큰 폭으로 뛸 것이다. 이처럼 적정하다고 생각하는 이자율(금리)이 높을수록 채권 가격은 하락하게 된다. 반대로 이자율이 낮을수록 채권 가격은 상승하게 된다. 흔히 채권 금리라고 하면 표면금리를 말하지 않는다. 시장에서 이 채권에 대해 적정하다고 생각하는 금리를 뜻한다. 신문에 보도되는 채권 금리도 표면금리가 아닌 시장금리다. 채권에는 정부가 발행하는 국채가 있고, 기업이 발행하는 회사채가 있다. 국채와 회사채의 가장 큰 차이점은 부도 가능성이다. 국채는 회사채에 비해 돈을 돌려받지 못할 가능성이 일반적으로 낮다고 평가된다. 국가도 파산할 가능성이 없지는 않지만 사기업에 비해서는 안전한 편으로 분류된다. 회사채는 발행한 기업이 부도가 나면 이자는 물론 원금도 돌려받지 못하는 사례가 있다. 회사채보다 국채를 사려는 사람들이 몰리면 국채 가격은 올라간다. 국채 가격이 오르면 당연히 국채의 시장금리는 하락한다. 따라서 국채는 회사채보다 가격이 비싸고 시장금리는 낮게 된다. 국채는 안전한 투자를 하고 싶어하는 투자자들이 거래한다.</div>
+  </div>
+</div>
+<div class="page-indicator">98 / 107</div>
+
+<div class="card" id="card98">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3192번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">99.</div>
+    <div class="q-text">스스로 상장폐지를 선언한 기업들은 상장으로 인한 혜택보다 손해가 크다고 판단했기 때문이다. 이러한 판단의 근거로 볼 수 없는 것을 고르면?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card98', 1, 4)" data-num="1">① 기업의 공시의무가 넓고 광범위하다.</li>
+    <li onclick="checkAnswer('card98', 2, 4)" data-num="2">② 사업보고서를 분기별로 공시해야 한다.</li>
+    <li onclick="checkAnswer('card98', 3, 4)" data-num="3">③ 기업 지배구조에 대해 구체적으로 밝혀야 한다.</li>
+    <li onclick="checkAnswer('card98', 4, 4)" data-num="4">④ 기업의 손익과 무관하게 배당금을 지급해야 한다.</li>
+    <li onclick="checkAnswer('card98', 5, 4)" data-num="5">⑤ 기업 경영과 관련된 중요한 정보를 공개해야 한다.</li>
+    </ul>
+    <div class="answer-result" id="card98-result"></div>
+  </div>
+  <div class="explanation" id="card98-expl">
+    <div class="label">해설</div>
+    <div class="text">상장폐지라는 단어는 일반인에게는 &#39;부정적&#39;인 의미로 알려져 있다. 폐지라는 단어 자체가 시장에서 쫓겨난다는 느낌을 주기 때문이다. 그러나 자발적으로 회사를 상장폐지하는 사례도 있다. 기업을 일반 투자자들에게 공개해서 얻는 이점보다 비공개로 유지해서 얻는 이점이 더 크다고 경영진이 판단했기 때문이다. 기업은 상장을 통해 여러 혜택을 얻기는 한다. 발행된 주식의 가격이 상승해 큰돈을 벌거나 자금 조달이 용이하다는 장점이 있다. 하지만 상장하게 되면 기업이 부담해야 하는 의무도 있다. 누구나 상장사 주식을 사고팔 수 있기 때문에 기업은 투명하게 경영상황을 밝혀야 한다. 공적으로 알리는 것이기 때문에 공시의무를 가진다고 한다. 비상장 기업에도 공시의무가 있지만 상장사는 밝혀야 하는 범위도 넓고 더 엄격하다. 대표적인 공시사항이 분기별 사업보고서다. 분기별로 어느 정도 실적을 거뒀는지, 재무제표상 어떤 변화가 생겼는지 밝혀야 한다. 비상장 기업이 1년에 한 번만 감사보고서를 제출하면 되는 것에 비하면 큰 차이다. 상장사는 기업 지배구조에 대해서도 구체적으로 밝혀야 한다. 대주주가 보유한 지분은 얼마나 되고, 대주주 외에 5% 이상 보유한 주요 주주는 누가 있는지 알려야 한다. 회사를 경영하는 이사진에 대한 정보와 주주총회 내용도 공시 대상이다. 기업 경영과 관련된 중요한 정보도 공시해야 한다. 다른 회사를 인수ㆍ합병(M&amp;A)하거나 보유하고 있는 자산을 팔 때도 공시해야 한다. 언론을 통해 기업에 대한 중요한 정보가 보도됐을 때도 이것이 사실인지 아닌지를 답해야 하는 의무가 있다. 이처럼 기업을 공개한다는 것은 대주주가 가진 지분 일부를 불특정 다수에게 파는 것으로 끝나는 것이 아니다. 누구든 이 회사 주식을 사고팔 수 있다는 것은 회사가 일정 부분 공공의 영역에 속하게 된다는 것을 의미한다. 상장사 경영진과 대주주에게 엄격한 도덕성이 요구되는 이유다. &#39;배당&#39;이란 기업이 일정 기간 영업활동을 해 발생한 이익 중 일부를 주주들에게 나눠 주는 것으로, 기업은 배당 가능 이익이 있을 때만 배당할 수 있다. 그러므로 기업이 지속적으로 손해가 났을 경우 배당금을 지급해야 할 의무는 갖고 있지 않다.</div>
+  </div>
+</div>
+<div class="page-indicator">99 / 107</div>
+
+<div class="card" id="card99">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3195번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">100.</div>
+    <div class="q-text">파생상품인 주가지수선물, 주가지수옵션, 개별주식옵션의 만기가 겹치는 날에는 주식시장의 변동 폭이 커지고 예측도 어렵다는 것을 가리키는 용어는?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card99', 1, 3)" data-num="1">① 트라이 오프(tri-off)</li>
+    <li onclick="checkAnswer('card99', 2, 3)" data-num="2">② 트리플 악셀(triple axel)</li>
+    <li onclick="checkAnswer('card99', 3, 3)" data-num="3">③ 트리플 위칭(triple witching)</li>
+    <li onclick="checkAnswer('card99', 4, 3)" data-num="4">④ 트리플 카오스(triple chaos)</li>
+    <li onclick="checkAnswer('card99', 5, 3)" data-num="5">⑤ 트라이 몬스터(tri-monsters)</li>
+    </ul>
+    <div class="answer-result" id="card99-result"></div>
+  </div>
+  <div class="explanation" id="card99-expl">
+    <div class="label">해설</div>
+    <div class="text">이 용어는 미국 월스트리트 트레이더들이 파생상품, 즉 주가지수선물, 주가지수옵션, 개별주식옵션의 만기가 겹치는 날에는 특히 주식시장의 변동 폭이 크고 예측이 힘들다는 사실을 경험한 후 마녀가 요술을 부리는 것 같다며 &#39;위칭데이(Witching Day)&#39;라는 명칭을 붙여 유명해졌다.</div>
+  </div>
+</div>
+<div class="page-indicator">100 / 107</div>
+
+<div class="card" id="card100">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3245번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">101.</div>
+    <div class="q-text">최근 국민연금이 주주권 행사를 확대하면서 논란이 일고 있다. 다음 보기 중 국민연금의 주주권 행사를 반대하는 측 주장을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T11:56:23.055257" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card100', 1, 2)" data-num="1">① ㉠, ㉡</li>
+    <li onclick="checkAnswer('card100', 2, 2)" data-num="2">② ㉠, ㉢</li>
+    <li onclick="checkAnswer('card100', 3, 2)" data-num="3">③ ㉡, ㉢</li>
+    <li onclick="checkAnswer('card100', 4, 2)" data-num="4">④ ㉡, ㉣</li>
+    <li onclick="checkAnswer('card100', 5, 2)" data-num="5">⑤ ㉢, ㉣</li>
+    </ul>
+    <div class="answer-result" id="card100-result"></div>
+  </div>
+  <div class="explanation" id="card100-expl">
+    <div class="label">해설</div>
+    <div class="text">국민연금은 연금 가입자 노후 소득을 일정 부분 보장해 주기 위해 국가가 도입한 것으로, 자영업자나 특수연금 가입자가 아니면 의무적으로 국민연금에 가입하도록 되어 있는 사회복지제도다. 국민연금은 가입자가 매달 일정 금액을 납부하기 때문에 엄청난 기금이 모인다. 1988년부터 쌓기 시작한 국민연금 기금은 2011년 말 349조원에 이른다. 하지만 사람들이 점점 더 오래 살게 되어 연금 수령기간은 늘어나는 데 비해 출산율이 떨어지면서 일할 사람은 줄어들어 연금이 빠르게 고갈되어 간다는 것이 국민연금의 큰 고민거리다. 결국 중요한 것은 이 기금이 고갈되지 않도록 투자구조를 짜고 효과적으로 굴려 투자 수익률을 높이는 것이라 할 수 있다. 이런 이유로 국민연금은 전체 기금 348조원 중 61조원을 주식에 투자하고 있다. 그러나 주식 투자는 단순히 시세차액을 통한 수익 증대만이 전부는 아니다. 주식에는 주주 권리라는 것이 포함되어 있다. 많은 기업에 적잖은 지분을 보유한 국민연금이 최근 주주 권리를 주장해 의결권을 행사하면서 국민연금의 주주 권리가 논란거리로 떠올랐다. 주주는 회사가 잘못된 방향으로 가고 있다면 이를 거부할 수 있는 권리가 있다. 따라서 국민연금은 주주로 있는 회사와 관련한 중요한 안건에 의결권을 행사하는 것은 일반적인 일이라고 할 수 있다. 하지만 국민연금이 주주권을 행사하는 데 대해 걱정하는 목소리도 크다. 우선 국민연금이 정부기관이기 때문에 국민연금을 통해 정부 입김이 기업에 작용할 수 있다는 점이다. 정부 입맛에 맞는 인사로 사회이사로 만들어 경영 간섭을 할 수 있다는 염려다. 이로 인해 회사의 기존 최대주주와 충돌할 가능성도 있는데 국민연금이 우호적인 지분을 확보해 경영진을 교체할 수도 있어서 궁극적으로 기업가 정신을 해치고 기업 가치를 저해한다는 주장이다. 하지만 국민연금이 투명하게 운용되고 언론 등을 통해 제대로 감시하면 문제가 되지 않고 오히려 재벌 총수일가가 회사를 멋대로 경영하지 않도록 견제할 수 있어서 사회에 기여하는 부분이 많다는 의견도 많다.</div>
+  </div>
+</div>
+<div class="page-indicator">101 / 107</div>
+
+<div class="card" id="card101">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3261번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">102.</div>
+    <div class="q-text">다섯 회사가 발행한 회사채의 발행조건이 표와 같을 때 시장금리 변화에 따른 채권 간 비교 설명으로 가장 올바른 것은?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/hwp/2024-02-13T16:25:24.526569" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card101', 1, 1)" data-num="1">① 금리가 1% 상승할 때 채권들의 가격하락폭은 1% 하락할 때의 가격 상승폭보다 작다.</li>
+    <li onclick="checkAnswer('card101', 2, 1)" data-num="2">② 금리 1% 하락때 채권 A의 가격은 채권 B의 가격보다 더 많이 상승한다.</li>
+    <li onclick="checkAnswer('card101', 3, 1)" data-num="3">③ 금리 1% 상승때 채권 B의 가격은 채권 C의 가격보다 더 많이 하락한다.</li>
+    <li onclick="checkAnswer('card101', 4, 1)" data-num="4">④ 금리 1% 하락때 채권 C의 가격은 채권 D의 가격보다 더 많이 상승한다.</li>
+    <li onclick="checkAnswer('card101', 5, 1)" data-num="5">⑤ 금리 1% 상승때 채권 AㆍB의 가격 차는 채권 BㆍE의 가격차 보다 더 작다.</li>
+    </ul>
+    <div class="answer-result" id="card101-result"></div>
+  </div>
+  <div class="explanation" id="card101-expl">
+    <div class="label">해설</div>
+    <div class="text">채권 가격은 이자율과 반비례 관계에 있다. 즉 이자율이 상승하면 채권 가격은 하락하고, 이자율이 하락하면 채권 가격은 상승한다. 그런데 채권의 발행조건에 따라 이자율 변화에 따른 가격 변화 폭은 달라진다. ①의 경우 채권 가격은 이자율 상승에 대해 체감적으로 감소하고 이자율 하락에 대해서는 체증적으로 증가한다. 즉 이자율의 변화에 대한 채권가격 변동은 볼록한 비선형적 관계를 가지고 있다. 이에 따라 채권 가격은 이자율의 상승보다 하락에 더 민감하게 변동한다. ②의 경우 채권 가격은 만기가 길수록(B) 이자율 변화에 더 민감하게 반응한다. 이는 만기가 길수록 채무 불이행에 대한 불확실성이 커지기 때문이다. ③의 경우 표면이자율이 낮을수록 (C) 이자율 변동에 더 민감하게 반응한다. 이는 표면이자율이 낮은 경우 상대적으로 만기에 더 많은 자금이 지급되기 때문이다. ④는 시장 이자율의 변화 폭이 만기 수익률에서 차지하는 비율을 고려할 때 D가 C보다 더 크므로 D가 이자율 변화에 대해 더 민감하게 반응한다. ⑤는 만기가 길수록 채권 가격은 이자율 변화에 체감적으로 변동하므로 채권 A와 B의 차이가 B와 E의 차이보다 더 크다.</div>
+  </div>
+</div>
+<div class="page-indicator">102 / 107</div>
+
+<div class="card" id="card102">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3262번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">103.</div>
+    <div class="q-text">다음 중 적대적 M&amp;A에 대한 방어전략으로 맞지 않는 것만을 짝지은 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card102', 1, 3)" data-num="1">① 황금낙하산(golden parachute)-자기공개매수(self tender offer)</li>
+    <li onclick="checkAnswer('card102', 2, 3)" data-num="2">② 역공개매수(counter tender offer)-백기사(white knight)</li>
+    <li onclick="checkAnswer('card102', 3, 3)" data-num="3">③ 흑기사(black knight)-그린메일(green mail)</li>
+    <li onclick="checkAnswer('card102', 4, 3)" data-num="4">④ 플립인필(flip-in pill)-황금알(crown jewel) 매각</li>
+    <li onclick="checkAnswer('card102', 5, 3)" data-num="5">⑤ 황금주(golden share)-자사주 매입(stock repurchase)</li>
+    </ul>
+    <div class="answer-result" id="card102-result"></div>
+  </div>
+  <div class="explanation" id="card102-expl">
+    <div class="label">해설</div>
+    <div class="text">먼저 황금낙하산이란 최고경영자가 퇴임할 때 거액의 퇴직금과 스톡옵션을 부여해 M&amp;A 관련 비용을 높여 M&amp;A 의지를 약화시키는 방법이다. 자기공개매수란 적대적 인수자가 공개매수를 통해 지분 매입을 할 때 주주들에게 이보다 더 비싼 가격을 제시해 지분을 먼저 매입하는 것을 말한다. 백기사란 인수 대상 기업이 우호적인 제3세력 자본을 활용해 경영권을 보호하는 것으로 이 우호적인 세력을 백기사라고 한다. 이와는 반대로 적대적 인수자가 단독으로 필요한 주식을 취득하기 어렵다고 판단될 때 자기에게 우호적인 제3자를 찾아 도움을 구하는데 이를 흑기사라고 부른다. 그린메일은 기업사냥꾼이 경영권을 위협할 정도로 주식을 매수해 현 경영진을 위협하여 매수한 주식을 비싼 가격으로 되팔거나 현 경영진이 요청 가격에 주식을 매입하지 않을 때 경영권 획득을 시도하는 것을 말한다. 플립인필은 포이즌필의 한 종류로 적대적 인수자가 인수 대상 기업 주식을 일정 비율 이상 취득할 때 해당 기업 주주들에게 주식을 매수할 수 있는 콜옵션을 부여하는 것이고 황금알 매각이란 인수 대상 기업이 가치 있는 사업 부문이나 자산을 우호적인 3자에게 매각하여 M&amp;A 의지를 약화시키는 것이다. 황금주는 주식 보유량과 관계없이 합병 등 특정 안건에 대해 거부권을 행사할 수 있는 주식이다.</div>
+  </div>
+</div>
+<div class="page-indicator">103 / 107</div>
+
+<div class="card" id="card103">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3282번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">104.</div>
+    <div class="q-text">주식시장 &#39;1월 효과&#39; 왜 나타나나 주식 투자자들이 1월 효과(January effect)를 기대하고 있다. 1월 효과란 1월의 주가상승률이 다른 달에 비해 상대적으로 더 높게 나타나는 현상이다. 이같이 모든 시장 참여자들이 관련 정보를 인지하고 있지만 반복적으로 초과수익이 발생하는 것을 자본시장의 이상현상(market anomalies)이라고 한다. 이에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card103', 1, 2)" data-num="1">① 고PER주가 저PER주에 비해 더 낮은 초과수익을 달성한다.</li>
+    <li onclick="checkAnswer('card103', 2, 2)" data-num="2">② 시장가치에 비해 장부가치가 낮은 경우는 높은 경우보다 초과수익을 창출한다.</li>
+    <li onclick="checkAnswer('card103', 3, 2)" data-num="3">③ 이익발표 후에도 주가가 지속적으로 상승하는 것도 이상현상이라고 할 수 있다.</li>
+    <li onclick="checkAnswer('card103', 4, 2)" data-num="4">④ 이상현상은 공적인 정보가 주식가격에 제대로 반영되지 못한다는 것을 의미한다.</li>
+    <li onclick="checkAnswer('card103', 5, 2)" data-num="5">⑤ 보다 정교한 요인을 가지고 분석한다면 초과수익은 이상현상이 아닐 수도 있다.</li>
+    </ul>
+    <div class="answer-result" id="card103-result"></div>
+  </div>
+  <div class="explanation" id="card103-expl">
+    <div class="label">해설</div>
+    <div class="text">효율적 시장가설(efficient market hypotheses)과 관련된 문제이다. 효율적 시장가설이란 자본시장의 가격이 이용 가능한 정보를 즉시, 그리고 완전히 반영한다는 것을 의미한다. 즉 시장이 효율적이라면 투자자들은 초과수익을 얻을 수 없게 된다. 효율적 시장을 지지하는 실증연구들은 많지만 시장이 비효율적인 현상들도 많이 나타나고 있다. 특히 모든 사람이 인지할 수 있는 공적인 정보가 이미 가격에 반영되었음에도 불구하고 동일한 초과수익이 반복적으로 발생하는 현상을 시장의 이상현상이라고 한다. 이는 공적인 정보는 이미 가격에 반영된다는 준강형의 효율적 시장가설과 정면으로 배치되는 것으로 이미 공표된 재무자료를 통해 주식의 가치를 분석하는 기본적 분석(fundamental analysis)도 이에 해당한다. 시장 이상현상은 실제로는 이상현상이 아닐 수도 있다는 주장도 제기된다. 즉 시장의 이상이라고 하는 현상들을 주식가격의 결정요인으로 포함시키는 경우 시장은 효율적이 된다. 예를 들어 주식 가격분석 시 기업규모나 장부가/시가비율을 가격결정 요인에 포함시킨다면 이 효과들은 더 이상 이상현상이라고 볼 수 없는 것이다.</div>
+  </div>
+</div>
+<div class="page-indicator">104 / 107</div>
+
+<div class="card" id="card104">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3283번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">105.</div>
+    <div class="q-text">2009년 12월에는 연말을 앞두고 배당을 겨냥한 주식투자가 많았다. 다음 중 배당에 대한 설명으로 가장 잘못된 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card104', 1, 1)" data-num="1">① 12월 결산 법인의 경우 2009년 12월 29일에 해당 주식을 매입했다면 배당을 받을 수 있다.</li>
+    <li onclick="checkAnswer('card104', 2, 1)" data-num="2">② 비상장법인으로부터 받은 현금배당은 15.4%의 배당소득세를 납부해야 한다.</li>
+    <li onclick="checkAnswer('card104', 3, 1)" data-num="3">③ 배당은 이사회에서 결의한 후 주주총회 의결을 통해 결정되며 분기별 배당도 가능하다.</li>
+    <li onclick="checkAnswer('card104', 4, 1)" data-num="4">④ 배당 성향은 순이익 중 배당금이 차지하는 비율을, 배당수익률은 배당금을 시가로 나눈 것을 의미한다.</li>
+    <li onclick="checkAnswer('card104', 5, 1)" data-num="5">⑤ 주식배당의 경우 재원은 이익잉여금이다.</li>
+    </ul>
+    <div class="answer-result" id="card104-result"></div>
+  </div>
+  <div class="explanation" id="card104-expl">
+    <div class="label">해설</div>
+    <div class="text">배당 절차는 배당락일→배당기준일→배당발표일→배당기준일 순서로 이루어진다. 배당기준일이란 배당을 받기 위해 해당 주식을 보유하고 있어야 하는 마지막 일자로 대개 사업연도 말일이 해당된다. 회사는 배당기준일로부터 주총마감일까지 주주명부를 폐쇄하여 주주의 소유권을 형식적으로 이전시키지 못하게 하고 있다. 따라서 12월 결산법인의 경우 2009년 12월 31일이 배당기준일이 되는데 일반적으로 마지막 날은 주식시장이 폐장하므로 실제 배당기준일은 12월 30일이 된다. 배당락(ex-dividend)이란 배당기준일 하루 전으로 배당기준일 현재 주주로 주주명부에 등재될 수 없어 배당을 받지 못하는 첫 번째 날짜가 된다. 즉 우리나라의 경우 거래 2일 후에 결제가 이루어지므로 12월 30일 현재 주주명부에 기재되기 위해서는 28일 마감 시까지 주식을 보유해야 하며 배당락인 29일에 주식을 매입하는 경우에는 배당을 받을 수 없다. 배당은 주총 의결을 거쳐 발표하며 주총 후 1개월 안에 지급하도록 되어 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">105 / 107</div>
+
+<div class="card" id="card105">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3290번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">106.</div>
+    <div class="q-text">다음은 투자 부문의 단기적 성과평가에 사용하는 측정방법에 관한 설명이다. 타당한 설명을 모두 고르면?</div>
+    <img class="q-image" src="https://storage.googleapis.com/machuda/problem/0-2024-02-15T12:09:55.793865" alt="문제 이미지" loading="lazy">
+
+    <ul class="choices">
+    <li onclick="checkAnswer('card105', 1, 4)" data-num="1">① ㄱ</li>
+    <li onclick="checkAnswer('card105', 2, 4)" data-num="2">② ㄱ. ㄴ</li>
+    <li onclick="checkAnswer('card105', 3, 4)" data-num="3">③ ㄴ, ㄷ</li>
+    <li onclick="checkAnswer('card105', 4, 4)" data-num="4">④ ㄱ. ㄷ</li>
+    <li onclick="checkAnswer('card105', 5, 4)" data-num="5">⑤ ㄱ, ㄴ, ㄷ</li>
+    </ul>
+    <div class="answer-result" id="card105-result"></div>
+  </div>
+  <div class="explanation" id="card105-expl">
+    <div class="label">해설</div>
+    <div class="text">기업의 투자 부문(investment center)별 단기 성과평가에 사용 가능한 지표는 투자수익률(return on investment), 잔여이익(residual income), 경제적 부가가치(economic value added) 등이 있다. 투자수익률은 &#39;이익/투자자본&#39;으로 계산되며, 투자자본이 얼마나 효과적으로 운용되었는지 나타낸다. 그러나 투자수익률은 계산식에서 투자자본의 자본비용을 직접적으로 고려하지 않음으로써 경영자가 의사결정 시 투자자본의 자본비용이 아닌 투자 부문의 현재투자수익률을 평가기준으로 사용하는 문제를 발생시킬 수 있다. 잔여이익은 &#39;이익-(투자자본×최소필수자본비용)&#39;으로 계산되므로 최소필수자본비용이 계산에 포함돼 있어 위에 설명한 투자수익률과 같은 문제는 발생하지 않는다. 경제적 부가가치는 &#39;세후 이익-(투자자본×가중평균세후자본비용)&#39;으로 계산되며, 특히 다른 평가지표와는 달리 투자자본의 결정시 총자산에서 (이자 미발생) 단기부채를 차감하여 계산한다.</div>
+  </div>
+</div>
+<div class="page-indicator">106 / 107</div>
+
+<div class="card" id="card106">
+  <div class="card-header">
+    <span class="test-num">매경TEST 3300번 · 경영</span>
+    <span class="badge">경영</span>
+  </div>
+  <div class="card-body">
+    <div class="q-number">107.</div>
+    <div class="q-text">채권 포트폴리오에서 가장 중요한 개념 중 하나인 듀레이션(duration)은 투자금액을 회수할 수 있는 가중평균 상환기간을 말한다. 이에 대한 설명으로 가장 거리가 먼 것은?</div>
+    
+    <ul class="choices">
+    <li onclick="checkAnswer('card106', 1, 3)" data-num="1">① 채권 만기가 길수록 듀레이션은 길어진다.</li>
+    <li onclick="checkAnswer('card106', 2, 3)" data-num="2">② 채권 표면이자가 많을수록 듀레이션은 짧아진다.</li>
+    <li onclick="checkAnswer('card106', 3, 3)" data-num="3">③ 채권 수익률이 높을수록 듀레이션은 길어진다.</li>
+    <li onclick="checkAnswer('card106', 4, 3)" data-num="4">④ 듀레이션은 이자율 변화에 대한 면역전략을 수립하는 데 사용된다.</li>
+    <li onclick="checkAnswer('card106', 5, 3)" data-num="5">⑤ 듀레이션은 채권 수익률 변화에 따른 가격 변화량을 선형으로 파악한다.</li>
+    </ul>
+    <div class="answer-result" id="card106-result"></div>
+  </div>
+  <div class="explanation" id="card106-expl">
+    <div class="label">해설</div>
+    <div class="text">채권에 대한 포트폴리오 관리에서 듀레이션이 중요한 이유는 이자율 변화에 대한 채권 가격 변동성을 나타내 주기 때문이다. 따라서 듀레이션을 이용해 이자율 변화에 따른 가격 변화량을 추정할 수 있다. 듀레이션은 이자율 변화에 대한 면역전략을 수립하는 데도 사용된다. 즉 투자자산으로 보유하고 있는 채권과 회사 채무로서 발행한 채권의 듀레이션을 일치시키면 이자율 변화에 따른 손익을 상쇄시켜 이자율 위험을 제거할 수 있는 것이다. 듀레이션은 채권 만기, 표면이자, 채권 수익률에 따라 달라진다. 채권 만기가 길어질수록 회수되는 기간이 장기화되므로 듀레이션은 길어지고, 표면이자가 많을수록 회수가 빨리 진행되므로 듀레이션은 짧아진다. 채권 수익률이 높을수록 장기에 회수될 금액이 전체 금액에서 차지하는 비율이 상대적으로 낮아지므로 듀레이션은 짧아진다. 이같이 채권 포트폴리오에서 듀레이션이 활용되지만 듀레이션은 채권 수익률 변화에 따른 가격 변화량을 선형으로 파악해 실제 곡률(curvature) 관계를 제대로 설명하지 못하는 단점이 있다.</div>
+  </div>
+</div>
+<div class="page-indicator">107 / 107</div>
+
+<script>
+function checkAnswer(cardId, selected, correct) {
+  const card = document.getElementById(cardId);
+  const items = card.querySelectorAll('.choices li');
+  const result = document.getElementById(cardId + '-result');
+  const expl = document.getElementById(cardId + '-expl');
+
+  const circleNums = {1:'\u2460',2:'\u2461',3:'\u2462',4:'\u2463',5:'\u2464'};
+
+  if (card.dataset.answered) {
+    if (selected === correct) {
+      delete card.dataset.answered;
+      items.forEach(li => {
+        li.classList.remove('correct', 'wrong', 'dimmed');
+      });
+      result.textContent = '';
+      result.classList.remove('show', 'correct-msg', 'wrong-msg');
+      expl.classList.remove('show');
+    }
+    return;
+  }
+
+  card.dataset.answered = 'true';
+
+  items.forEach(li => {
+    const num = parseInt(li.dataset.num);
+    if (num === correct) {
+      li.classList.add('correct');
+    } else if (num === selected && selected !== correct) {
+      li.classList.add('wrong');
+    } else {
+      li.classList.add('dimmed');
+    }
+  });
+
+  if (selected === correct) {
+    result.textContent = '정답입니다!';
+    result.classList.add('show', 'correct-msg');
+  } else {
+    result.textContent = '오답! 정답은 ' + circleNums[correct] + '번입니다. (정답 번호를 누르면 초기화)';
+    result.classList.add('show', 'wrong-msg');
+  }
+
+  expl.classList.add('show');
+}
+</script>
+</body>
+</html>
